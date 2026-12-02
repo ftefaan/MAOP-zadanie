@@ -1,0 +1,8 @@
+streamlit>=1.40,<2
+rdflib>=7,<8
+pypdf>=5,<8
+numpy>=1.26,<3
+requests>=2.31,<3
+google-genai>=1.0,<3
+python-dotenv>=1.0,<2
+graphviz>=0.20,<1

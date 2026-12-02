@@ -1,0 +1,1038 @@
+[
+  {
+    "time": "2026-12-02T01:43:30",
+    "question": "odporuc mi gitaru do 100 eur",
+    "mode": "OWL + PDF",
+    "provider": "Gemini API",
+    "model": "gemini-3.5-flash-lite",
+    "answer": "Na základe poskytnutých zdrojov vám môžem odporučiť nasledujúci model gitary, ktorého cena nepresahuje 100 EUR:\n\n* **Yamaha C40** – ide o klasickú gitaru s nylonovými strunami, ktorá stojí 89 EUR [S1, S2]. Je vhodná pre začiatočníkov a je vhodná na žáner klasická hudba [S2]. Na sklade je 8 kusov (ceny a zásoby sú modelové školské údaje) [S1, S2].\n\nŽiadne iné gitary v cenovej kategórii do 100 EUR sa v poskytnutých zdrojoch nenachádzajú (napr. Demo akustická gitara stojí 159 EUR a Fender Stratocaster stojí 1199 EUR) [S1].",
+    "generation_s": 2.52,
+    "retrieval_s": 2.19,
+    "sources": [
+      {
+        "source": "OWL:katalóg (SPARQL)",
+        "text": "[{\"Produkt\": \"Demo nylonové struny\", \"Typ\": \"nylonové struny\", \"Cena EUR\": 9.0, \"Sklad\": 20}, {\"Produkt\": \"Demo oceľové struny\", \"Typ\": \"oceľové struny\", \"Cena EUR\": 12.0, \"Sklad\": 18}, {\"Produkt\": \"Demo chromatická ladička\", \"Typ\": \"ladička\", \"Cena EUR\": 15.0, \"Sklad\": 12}, {\"Produkt\": \"Demo sustain pedál\", \"Typ\": \"pedál\", \"Cena EUR\": 25.0, \"Sklad\": 8}, {\"Produkt\": \"Demo puzdro na klasickú gitaru\", \"Typ\": \"puzdro\", \"Cena EUR\": 29.0, \"Sklad\": 6}, {\"Produkt\": \"Demo štúdiové slúchadlá\", \"Typ\": \"slúchadlá\", \"Cena EUR\": 59.0, \"Sklad\": 7}, {\"Produkt\": \"Demo dynamický mikrofón\", \"Typ\": \"dynamický mikrofón\", \"Cena EUR\": 69.0, \"Sklad\": 9}, {\"Produkt\": \"Demo cajon\", \"Typ\": \"cajón\", \"Cena EUR\": 79.0, \"Sklad\": 0}, {\"Produkt\": \"Yamaha C40\", \"Typ\": \"Yamaha C40\", \"Cena EUR\": 89.0, \"Sklad\": 8}, {\"Produkt\": \"Demo MIDI klaviatúra\", \"Typ\": \"MIDI kontrolér\", \"Cena EUR\": 109.0, \"Sklad\": 5}, {\"Produkt\": \"Demo USB zvuková karta\", \"Typ\": \"zvuková karta\", \"Cena EUR\": 129.0, \"Sklad\": 4}, {\"Produkt\": \"Demo gitarový zosilňovač\", \"Typ\": \"zosilňovač\", \"Cena EUR\": 149.0, \"Sklad\": 3}, {\"Produkt\": \"Demo akustická gitara\", \"Typ\": \"akustická gitara\", \"Cena EUR\": 159.0, \"Sklad\": 5}, {\"Produkt\": \"Demo priečna flauta\", \"Typ\": \"flauta\", \"Cena EUR\": 199.0, \"Sklad\": 3}, {\"Produkt\": \"Demo basgitara\", \"Typ\": \"basová gitara\", \"Cena EUR\": 249.0, \"Sklad\": 3}, {\"Produkt\": \"Demo elektronické bicie\", \"Typ\": \"elektronické bicie\", \"Cena EUR\": 499.0, \"Sklad\": 2}, {\"Produkt\": \"Roland FP-30X\", \"Typ\": \"Roland FP-30X\", \"Cena EUR\": 799.0, \"Sklad\": 4}, {\"Produkt\": \"Fender Stratocaster\", \"Typ\": \"Fender Stratocaster\", \"Cena EUR\": 1199.0, \"Sklad\": 2}]",
+        "score": null,
+        "id": "S1"
+      },
+      {
+        "source": "OWL:p_c40",
+        "text": "Yamaha C40 | cena: 89; je modelový údaj: true; krajina pôvodu: Indonézia; kód produktu: P_C40; mena: EUR; má značku: Yamaha; názov: Yamaha C40; patrí do kategórie: Gitary; popis produktu: Klasická gitara s nylonovými strunami.; počet na sklade: 8; počet strún: 6; prichádzajúci vzťah je kompatibilný s od Demo chromatická ladička; prichádzajúci vzťah je kompatibilný s od Demo nylonové struny; prichádzajúci vzťah je kompatibilný s od Demo puzdro na klasickú gitaru; prichádzajúci vzťah je recenziou produktu od Modelová recenzia C40; prichádzajúci vzťah odkazuje na produkt od položka 001; type: Yamaha C40; vhodný na žáner: Klasická hudba; vhodný pre: Začiatočník",
+        "score": 0.5686454176902771,
+        "id": "S2"
+      },
+      {
+        "source": "OWL:p_amp",
+        "text": "Demo gitarový zosilňovač | cena: 149; je modelový údaj: true; kód produktu: P_AMP; mena: EUR; má značku: Demo Music; názov: Demo gitarový zosilňovač; patrí do kategórie: Audio; popis produktu: Zosilňovač elektrickej gitary.; počet na sklade: 3; type: zosilňovač; vhodný pre: Začiatočník",
+        "score": 0.5528333187103271,
+        "id": "S3"
+      },
+      {
+        "source": "OWL:p_acoustic",
+        "text": "Demo akustická gitara | cena: 159; je modelový údaj: true; kód produktu: P_ACOUSTIC; mena: EUR; má značku: Demo Music; názov: Demo akustická gitara; patrí do kategórie: Gitary; popis produktu: Akustická gitara s oceľovými strunami.; počet na sklade: 5; počet strún: 6; prichádzajúci vzťah je kompatibilný s od Demo oceľové struny; type: akustická gitara; vhodný pre: Začiatočník",
+        "score": 0.549146294593811,
+        "id": "S4"
+      },
+      {
+        "source": "OWL:p_case",
+        "text": "Demo puzdro na klasickú gitaru | cena: 29; je kompatibilný s: Yamaha C40; je modelový údaj: true; kód produktu: P_CASE; mena: EUR; má značku: Demo Music; názov: Demo puzdro na klasickú gitaru; patrí do kategórie: Príslušenstvo; popis produktu: Ochrana pri prenášaní.; počet na sklade: 6; type: puzdro; vhodný pre: Začiatočník",
+        "score": 0.5400660037994385,
+        "id": "S5"
+      },
+      {
+        "source": "PDF:3675-WoodSteel-Product-Guide-2023.pdf, str. 28, úryvok 1",
+        "text": "100 100 SERIES Designed to produce rich acoustic tone at an accessible price, the 100 Series combines great value and signature Taylor craftsmanship. Every 100 Series guitar boasts a solid spruce top that serves up bold, assertive acoustic tone with strong projection, clarity between notes, and a dynamic response, making these models a fit with strummers, flatpickers and fingerpickers alike. A slightly narrower fretboard makes these guitars feel comfortable and inviting for every skill level, and onboard ES2 electronics let you plug in and play on the fly. With Grand Auditorium and Dreadnought models available — including the popular 12-string 150e — the 100 Series delivers everything a developing player could need and robust tone to satisfy seasoned musicians. Available Models 110e | 114e | 114ce | 150e Specifications Back/Sides: Layered Walnut Top: Sitka Spruce Finish: Matte Rosette: Three-Ring White Fretboard Inlay: Italian Acrylic 4mm Dots Body Edge Treatment: Black Binding 114e 28 www.taylorguitars.comTaylor Guitars Product Guide",
+        "score": 0.6478573083877563,
+        "id": "S6"
+      },
+      {
+        "source": "PDF:leg_gtr_2013_Fender_Electric_Guitars_Owners_Manual_(English).pdf, str. 21, úryvok 1",
+        "text": "ELECTRIC GUITAR SET-UP To put your guitar in top playing shape, follow the five steps presented here. First, you’ll need the right tools: • Set of automotive feeler gauges (.002-.025) • 6” ruler (with 1/64” increments) and tape measure • Set of Allen wrenches • Phillips head screwdriver • Electronic tuner • Wire cutters • String winder • Light machine oil (3-in-1, model train or gun oil) • Polish and cloth • Capo Note: The following factory specifications are median specs and are meant only as guidelines. They should not be taken as hard-and-fast rules. If you prefer slightly higher or lower action, adjust it as you like, but please be aware that higher action will make the instrument physically more difficult to play, while lower action may result in excessive fret buzz, depending on your technique or playing style. 21",
+        "score": 0.560732364654541,
+        "id": "S7"
+      },
+      {
+        "source": "PDF:10_SymptomsofaDryGuitar.pdf, str. 2, úryvok 3",
+        "text": "people. The relative humidity within your store will vary from area to area, accord- ing to changes in temperature. If you have high ceilings, do not display your solid-wood acoustic guitars up there, where heat accumulates. Instead, put them lower, where the temperature is more normal. Keeping them away from outside doors will help protect them from the drying effects of weather. There are inexpensive ways to de-stratify the temperature layers in your building. Feel free to call us for advice on this matter. One final note: Please instruct your customers to store their guitars in their cases. The case will protect the guitar from most of the ravages of low humidity. Copyright 2010 Taylor Guitars. All Rights Reserved. 1980 Gi l l e s p i e Wa y • el Ca j o n , Ca 92020-1096 • 800-943-6782 1 7 3 4 5 2 A dry guitar can exhibit some or all of the following symptoms: 1. Low action. Strings are very close to the fret- board. 2. Hump on fretboard where neck joins body. 3. On",
+        "score": 0.5482746362686157,
+        "id": "S8"
+      },
+      {
+        "source": "PDF:Safety-Instructions-Acoustic_EN.pdf, str. 1, úryvok 2",
+        "text": "ideal ambient temperature and humidity for the instrument is 21 degrees Celsius and 45-55 percent relative humidity. • To avoid string breakage, do not tune more than one whole step above standard tuning. • Take care when changing strings. • Store in original case and check that the case latches or gig bag zippers are secure. • This instrument may have small removable parts that may be a choking hazard. Imported and Distributed by: Westside Distribution Ltd. | 100 Fifty Pitches Road | Glasgow G51 4EB | United Kingdon | westsidedistribution.com",
+        "score": 0.5405056476593018,
+        "id": "S9"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-02T01:44:11",
+    "question": "odporuc mi klavir",
+    "mode": "OWL + PDF",
+    "provider": "Gemini API",
+    "model": "gemini-3.5-flash-lite",
+    "answer": "Na základe poskytnutých zdrojov vám odporúčam nasledujúce možnosti patriace medzi klávesové nástroje:\n\n* **Roland FP-30X** – ide o digitálny klavír [S3, S5], ktorého cena v katalógu je 799,00 EUR a na sklade sú 4 kusy [S1].\n* **Demo MIDI klaviatúra** (MIDI kontrolér) – tento produkt patrí taktiež medzi klávesové nástroje [S4], stojí 109,00 EUR a na sklade je 5 kusov [S1].\n\nV katalógu sa nachádzajú aj všeobecné triedy ako *klavír* [S2] alebo *digitálny klavír* [S3], avšak konkrétny produkt na predaj s označením „klavír“ sa v cenníku [S1] nenachádza.",
+    "generation_s": 1.6,
+    "retrieval_s": 2.2,
+    "sources": [
+      {
+        "source": "OWL:katalóg (SPARQL)",
+        "text": "[{\"Produkt\": \"Demo nylonové struny\", \"Typ\": \"nylonové struny\", \"Cena EUR\": 9.0, \"Sklad\": 20}, {\"Produkt\": \"Demo oceľové struny\", \"Typ\": \"oceľové struny\", \"Cena EUR\": 12.0, \"Sklad\": 18}, {\"Produkt\": \"Demo chromatická ladička\", \"Typ\": \"ladička\", \"Cena EUR\": 15.0, \"Sklad\": 12}, {\"Produkt\": \"Demo sustain pedál\", \"Typ\": \"pedál\", \"Cena EUR\": 25.0, \"Sklad\": 8}, {\"Produkt\": \"Demo puzdro na klasickú gitaru\", \"Typ\": \"puzdro\", \"Cena EUR\": 29.0, \"Sklad\": 6}, {\"Produkt\": \"Demo štúdiové slúchadlá\", \"Typ\": \"slúchadlá\", \"Cena EUR\": 59.0, \"Sklad\": 7}, {\"Produkt\": \"Demo dynamický mikrofón\", \"Typ\": \"dynamický mikrofón\", \"Cena EUR\": 69.0, \"Sklad\": 9}, {\"Produkt\": \"Demo cajon\", \"Typ\": \"cajón\", \"Cena EUR\": 79.0, \"Sklad\": 0}, {\"Produkt\": \"Yamaha C40\", \"Typ\": \"Yamaha C40\", \"Cena EUR\": 89.0, \"Sklad\": 8}, {\"Produkt\": \"Demo MIDI klaviatúra\", \"Typ\": \"MIDI kontrolér\", \"Cena EUR\": 109.0, \"Sklad\": 5}, {\"Produkt\": \"Demo USB zvuková karta\", \"Typ\": \"zvuková karta\", \"Cena EUR\": 129.0, \"Sklad\": 4}, {\"Produkt\": \"Demo gitarový zosilňovač\", \"Typ\": \"zosilňovač\", \"Cena EUR\": 149.0, \"Sklad\": 3}, {\"Produkt\": \"Demo akustická gitara\", \"Typ\": \"akustická gitara\", \"Cena EUR\": 159.0, \"Sklad\": 5}, {\"Produkt\": \"Demo priečna flauta\", \"Typ\": \"flauta\", \"Cena EUR\": 199.0, \"Sklad\": 3}, {\"Produkt\": \"Demo basgitara\", \"Typ\": \"basová gitara\", \"Cena EUR\": 249.0, \"Sklad\": 3}, {\"Produkt\": \"Demo elektronické bicie\", \"Typ\": \"elektronické bicie\", \"Cena EUR\": 499.0, \"Sklad\": 2}, {\"Produkt\": \"Roland FP-30X\", \"Typ\": \"Roland FP-30X\", \"Cena EUR\": 799.0, \"Sklad\": 4}, {\"Produkt\": \"Fender Stratocaster\", \"Typ\": \"Fender Stratocaster\", \"Cena EUR\": 1199.0, \"Sklad\": 2}]",
+        "score": null,
+        "id": "S1"
+      },
+      {
+        "source": "OWL:Klavir",
+        "text": "klavír; nadradené triedy: klávesový nástroj",
+        "score": 0.6123096942901611,
+        "id": "S2"
+      },
+      {
+        "source": "OWL:DigitalnyKlavir",
+        "text": "digitálny klavír; nadradené triedy: klávesový nástroj",
+        "score": 0.5928001403808594,
+        "id": "S3"
+      },
+      {
+        "source": "OWL:MidiKontroler",
+        "text": "MIDI kontrolér; nadradené triedy: klávesový nástroj",
+        "score": 0.5549012422561646,
+        "id": "S4"
+      },
+      {
+        "source": "OWL:Roland_FP-30X",
+        "text": "Roland FP-30X; nadradené triedy: digitálny klavír",
+        "score": 0.5341603755950928,
+        "id": "S5"
+      },
+      {
+        "source": "PDF:microKEY3761_OM_EFGSC2.pdf, str. 1, úryvok 24",
+        "text": "Windows XP SP3 (32 bits) ou plus récent, Microsoft Windows Vista SP2 (32 bits, 64 bits) ou Windows 7 SP1 (32 bits, 64 bits). Mac OS X Ordinateur: Apple Macintosh avec processeur Intel doté d’une prise USB et tournant sous Mac OS X. Système d’exploitation: Mac OS X 10.5 voire plus récent. Même si votre ordinateur répond aux exigences citées plus haut, il peut arriver que le clavier ne fonctionne pas. * Les caractéristiques et l’aspect du produit sont susceptibles d’être modi és sans avis préalable en vue d’une amélioration. Precautions Location Using the unit in the following locations can result in a malfunction. • In direct sunlight • Locations of extreme temperature or humidity • Excessively dusty or dirty locations • Locations of excessive vibration • Close to magnetic fields Handling To avoid breakage, do not apply excessive force to the switches or controls. Care If the exterior becomes dirty, wipe it with a clean, dry cloth. Do not use liquid cleaners such as benzene or thinner, or cleaning compounds or flammable polishes. Keep this manual After reading this",
+        "score": 0.5472821593284607,
+        "id": "S6"
+      },
+      {
+        "source": "PDF:AG General Owner's Manual_1407.pdf, str. 1, úryvok 5",
+        "text": "smoothly. This adjustment is normally unneces- sary, and excessive tightening can lead to premature tuning machine wear. La mécanique d’accordage comporte des dispositifs à ressort des- tiné à compenser l’usure et à rattraper le jeu. La force à exercer pour régler tourner ces dispositifs peut être réglée, chacun dispo- sant pour cela d’une vis, comme le montre l’illustration ci-dessous. ● En tournant la vis dans le sens des aiguilles d’une montre, la force à exercer devra augmenter. Le bon réglage est tel qu’il faille exercer une certaine force pour tourner le bouton mais que la rotation puisse se faire sans à-coup. Ce réglage est en prin- cipe inutile ; un serrage trop important conduit le plus souvent à l’usure prématurée de la mécanique d’accordage. Die Stimmwirbel sind mit einem Federmechanismus ausgestattet, der sie automatisch gespannt hält und Spiel beseitigt. Der Wirbel- Drehwiderstand, d.h. die zum Drehen des Wirbels erforderliche Kraft, kann jedoch eingestellt werden. Jeder einzelne Wirbel ver- fügt über eine Einstellschraube, wie in der Abbildung dargestellt. Drehen nach rechts erhöht den Drehwiderstand. Die Wirbel sollten so eingestellt werden, dass",
+        "score": 0.5428940057754517,
+        "id": "S7"
+      },
+      {
+        "source": "PDF:AG General Owner's Manual_1407.pdf, str. 2, úryvok 4",
+        "text": "essere leggermente concava. La rotazione in senso orario del dado apposito stringe il truss rod e compensa una concavità eccessiva. La rotazione in senso antiora- rio del dado invece allenta il truss rod e compensa una convessità eccessiva. Lasciare riposare lo strumento per circa dieci minuti e controllare la curvatura del manico dopo ogni mezzo giro del dado del truss rod. Гриф всегда должен иметь слегка вогнутую форму. При повороте гайки по часовойстрелке анкер натягивается, и гриф принимает более выпуклую форму. Приповороте гайки против часовой стрелки анкер ослабляется, и гриф принимаетболее вогнутую форму. Регулировку следует выполнять постепенно. Подождите 5–10 минут, пока гриф не примет окончательную форму, и проверяйте изгиб послекаждого полуоборота анкерной гайки. 琴颈的曲度应略微凹入。顺时针旋转螺母可调紧桁架杆，纠正凹 入过度。逆时针旋转螺母可调松桁架杆，纠正凸出过度。应逐步 进行调整。请留出五到十分钟的稳定时间，并在每转动桁架杆螺 母 1/2 转之后检查曲度。 네크의 굴곡은 약간 오목해야 합니다 . 너트를 시계 방향으로 돌 리면 로드가 조여지고 심한 오목형 커브를 보정합니다 . 너트를 시계 반대 방향으로 돌리면 로드가 풀어지고 심한 볼록형 커브 를 보정합니다 . 조절은 점차적으로 하십시오 . 5 분에서 10 분 간 설정하고 트러스 로드 너트를 각 1/2 방향대로 돌렸을 때의 굴곡 을 확인하십시오 . cóncavo Concavo вогнутая 凹入 오목형 convexo Convesso выпуклая",
+        "score": 0.5239935517311096,
+        "id": "S8"
+      },
+      {
+        "source": "PDF:AG General Owner's Manual_1407.pdf, str. 2, úryvok 1",
+        "text": "Ajuste de la tensión de las clavijas de afinación Regolazione della tensione delle meccaniche delle corde Регулировка натяжения колковых механизмов 调弦器张力调整 튜닝 머신 장력 조절 Las clavijas de afinación tienen mecanismos de carga de resorte que retienen la tensión para evitar el contragolpe. Sin embargo, es posible ajustar la cantidad de presión necesaria para girar las clavijas. Cada clavija tiene un tornillo de ajuste de la tensión, como se ilustra. ● La rotación hacia la derecha del tornillo aprieta la clavija. Las clavijas de afinación deben ajustarse hasta el punto en que que- den firmen, pero que puedan girarse con suavidad. Este ajuste normalmente no es necesario, porque el ajuste excesivo puede ocasionar el desgaste prematuro de las clavijas de afinación. Le meccaniche delle corde possiedono molle che automaticamente ne compensano l’usura, evitandone il lasco. È tuttavia possibile re- golare la pressione richiesta per far girare la meccanica. Ciascuna meccanica ha una vite di regolazione della tensione come quella vista nella figura che segue. ● Girando la vite in senso orario si aumenta la pressione richiesta. Le meccaniche devono venire",
+        "score": 0.5213601589202881,
+        "id": "S9"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-02T01:45:52",
+    "question": "Aké hudobné nástroje máš v ponuke?",
+    "mode": "OWL + PDF",
+    "provider": "Gemini API",
+    "model": "gemini-3.5-flash-lite",
+    "answer": "Na základe poskytnutých zdrojov sa v ponuke (katalógu) nachádzajú nasledujúce hudobné nástroje a produkty [S1]:\n\n* **Demo cajon** (typ: cajón) – cena 79.0 EUR, na sklade: 0 [S1]\n* **Yamaha C40** (typ: Yamaha C40) – cena 89.0 EUR, na sklade: 8 [S1]\n* **Demo akustická gitara** (typ: akustická gitara) – cena 159.0 EUR, na sklade: 5 [S1]\n* **Demo priečna flauta** (typ: flauta) – cena 199.0 EUR, na sklade: 3 [S1]\n* **Demo basgitara** (typ: basová gitara) – cena 249.0 EUR, na sklade: 3 [S1]\n* **Demo elektronické bicie** (typ: elektronické bicie) – cena 499.0 EUR, na sklade: 2 [S1]\n* **Roland FP-30X** (typ: Roland FP-30X) – cena 799.0 EUR, na sklade: 4 [S1]\n* **Fender Stratocaster** (typ: Fender Stratocaster) – cena 1199.0 EUR, na sklade: 2 [S1]\n\nV katalógu sú okrem hudobných nástrojov uvedené aj ďalšie súvisiace produkty a príslušenstvo (napr. struny, ladičky, pedále, puzdrá, slúchadlá, mikrofóny, MIDI kontroléry, zvukové karty a zosilňovače) [S1].",
+    "generation_s": 1.88,
+    "retrieval_s": 2.31,
+    "sources": [
+      {
+        "source": "OWL:katalóg (SPARQL)",
+        "text": "[{\"Produkt\": \"Demo nylonové struny\", \"Typ\": \"nylonové struny\", \"Cena EUR\": 9.0, \"Sklad\": 20}, {\"Produkt\": \"Demo oceľové struny\", \"Typ\": \"oceľové struny\", \"Cena EUR\": 12.0, \"Sklad\": 18}, {\"Produkt\": \"Demo chromatická ladička\", \"Typ\": \"ladička\", \"Cena EUR\": 15.0, \"Sklad\": 12}, {\"Produkt\": \"Demo sustain pedál\", \"Typ\": \"pedál\", \"Cena EUR\": 25.0, \"Sklad\": 8}, {\"Produkt\": \"Demo puzdro na klasickú gitaru\", \"Typ\": \"puzdro\", \"Cena EUR\": 29.0, \"Sklad\": 6}, {\"Produkt\": \"Demo štúdiové slúchadlá\", \"Typ\": \"slúchadlá\", \"Cena EUR\": 59.0, \"Sklad\": 7}, {\"Produkt\": \"Demo dynamický mikrofón\", \"Typ\": \"dynamický mikrofón\", \"Cena EUR\": 69.0, \"Sklad\": 9}, {\"Produkt\": \"Demo cajon\", \"Typ\": \"cajón\", \"Cena EUR\": 79.0, \"Sklad\": 0}, {\"Produkt\": \"Yamaha C40\", \"Typ\": \"Yamaha C40\", \"Cena EUR\": 89.0, \"Sklad\": 8}, {\"Produkt\": \"Demo MIDI klaviatúra\", \"Typ\": \"MIDI kontrolér\", \"Cena EUR\": 109.0, \"Sklad\": 5}, {\"Produkt\": \"Demo USB zvuková karta\", \"Typ\": \"zvuková karta\", \"Cena EUR\": 129.0, \"Sklad\": 4}, {\"Produkt\": \"Demo gitarový zosilňovač\", \"Typ\": \"zosilňovač\", \"Cena EUR\": 149.0, \"Sklad\": 3}, {\"Produkt\": \"Demo akustická gitara\", \"Typ\": \"akustická gitara\", \"Cena EUR\": 159.0, \"Sklad\": 5}, {\"Produkt\": \"Demo priečna flauta\", \"Typ\": \"flauta\", \"Cena EUR\": 199.0, \"Sklad\": 3}, {\"Produkt\": \"Demo basgitara\", \"Typ\": \"basová gitara\", \"Cena EUR\": 249.0, \"Sklad\": 3}, {\"Produkt\": \"Demo elektronické bicie\", \"Typ\": \"elektronické bicie\", \"Cena EUR\": 499.0, \"Sklad\": 2}, {\"Produkt\": \"Roland FP-30X\", \"Typ\": \"Roland FP-30X\", \"Cena EUR\": 799.0, \"Sklad\": 4}, {\"Produkt\": \"Fender Stratocaster\", \"Typ\": \"Fender Stratocaster\", \"Cena EUR\": 1199.0, \"Sklad\": 2}]",
+        "score": null,
+        "id": "S1"
+      },
+      {
+        "source": "OWL:HudobnyNastroj",
+        "text": "hudobný nástroj; nadradené triedy: produkt",
+        "score": 0.5849782228469849,
+        "id": "S2"
+      },
+      {
+        "source": "OWL:KlavesovyNastroj",
+        "text": "klávesový nástroj; nadradené triedy: hudobný nástroj",
+        "score": 0.5485862493515015,
+        "id": "S3"
+      },
+      {
+        "source": "OWL:BicieNastroje",
+        "text": "bicí nástroj; nadradené triedy: hudobný nástroj",
+        "score": 0.547545313835144,
+        "id": "S4"
+      },
+      {
+        "source": "OWL:zaciatocnik",
+        "text": "Začiatočník | prichádzajúci vzťah vhodný pre od Demo akustická gitara; prichádzajúci vzťah vhodný pre od Demo basgitara; prichádzajúci vzťah vhodný pre od Demo cajon; prichádzajúci vzťah vhodný pre od Demo chromatická ladička; prichádzajúci vzťah vhodný pre od Demo dynamický mikrofón; prichádzajúci vzťah vhodný pre od Demo elektronické bicie; prichádzajúci vzťah vhodný pre od Demo gitarový zosilňovač; prichádzajúci vzťah vhodný pre od Demo nylonové struny; prichádzajúci vzťah vhodný pre od Demo priečna flauta; prichádzajúci vzťah vhodný pre od Demo puzdro na klasickú gitaru; prichádzajúci vzťah vhodný pre od Demo sustain pedál; prichádzajúci vzťah vhodný pre od Demo štúdiové slúchadlá; prichádzajúci vzťah vhodný pre od Roland FP-30X; prichádzajúci vzťah vhodný pre od Yamaha C40; type: úroveň hráča",
+        "score": 0.5414643883705139,
+        "id": "S5"
+      },
+      {
+        "source": "PDF:leg_gtr_2013_Fender_Electric_Guitars_Owners_Manual_(English).pdf, str. 6, úryvok 1",
+        "text": "CONGRATULATIONS … On your new Fender® electric instrument. You’re now part of a worldwide family of Fender musicians inspired by an expansive musical future and connected to more than half a century of heritage. The sound of Fender is heard everywhere. It’s the culmination of musical expression that drives the sound of modern music. You can now contribute your sound with unlimited musical imagination and creativity. Pick up your instrument and let it take you where you want to go. Connect with us and other Fender players worldwide by becoming part of the Fender online community. Create your own profile and receive updates on music news, new products, events, promotions and more. Visit www.fender.com for more information. Thank you, and enjoy your new Fender instrument! 6",
+        "score": 0.58872389793396,
+        "id": "S6"
+      },
+      {
+        "source": "PDF:KATANA_e02_W.pdf, str. 13, úryvok 5",
+        "text": "NICARAGUA Bansbach Instrumentos Musicales Nicaragua Altamira D'Este Calle Principal de la Farmacia 5ta.Avenida 1 Cuadra al Lago.#503 Managua, NICARAGUA TEL: (505) 277-2557 PANAMA SUPRO MUNDIAL, S.A. Boulevard Andrews, Albrook, Panama City, REP. DE PANAMA TEL: 315-0101 PARAGUAY WORLD MUSIC Jebai Center 2018, Centro CIUDAD DE ESTE, PARAGUAY TEL: (595) 615 059 PERU Audiomusica Peru SAC Av.Angamos Oeste 737 Piso 3 Mira/f_l ors Lima, PERU TEL: (+57) 1 2557005 URUGUAY Todo Musica S.A. Francisco Acuna de Figueroa 1771 C.P.: 11.800 Montevideo, URUGUAY TEL: (02) 924-2335 VENEZUELA Instrumentos Musicales Allegro,C.A. Av.las industrias edf.Guitar import #7 zona Industrial de Turumo Caracas, VENEZUELA TEL: (212) 244-1122 EUROPE BELGIUM/FRANCE/ HOLLAND/ LUXEMBOURG Roland Central Europe N.V. Houtstraat 3, B-2260, Oevel (Westerlo) BELGIUM TEL: (014) 575811 BOSNIA AND HERZEGOVINA Mix-AP Music 78000 Banja Luka, Veselina Maslese 3, BOSNIA AND HERZEGOVINA TEL: 65 403 168 CROATIA ART-CENTAR Degenova 3. HR - 10000 Zagreb, CROATIA TEL: (1) 466 8493 EUROMUSIC AGENCY K. Racina 1/15 HR - 40000 CAKOVEC, CROATIA Tel: 40-370-841 CZECH REPUBLIC CZECH REPUBLIC DISTRIBUTOR s.r.o Pod Bání 8 180 00 Praha 8, CZECH REP. TEL: 266 312",
+        "score": 0.5792038440704346,
+        "id": "S7"
+      },
+      {
+        "source": "PDF:KATANA_e02_W.pdf, str. 13, úryvok 3",
+        "text": "TAIWAN ENTERPRISE CO., LTD. 9F-5, No. 112 Chung Shan North Road Sec. 2 Taipei 104, TAIWAN TEL: (02) 2561 3339 THAILAND Theera Music Co. , Ltd. 100-108 Soi Verng Nakornkasem, New Road, Sumpantawong, Bangkok 10100, THAILAND TEL: (02) 224-8821 VIET NAM VIET THUONG CORPORATION 386 CACH MANG THANG TAM ST. DIST.3, HO CHI MINH CITY, VIET NAM TEL: (08) 9316540 CARIBBEAN BARBADOS A&B Music Supplies LTD 12 Webster Industrial Park Wildey, St.Michael, BARBADOS TEL: (246) 430-1100 CURACAO Zeelandia Music Center Inc. Orionweg 30 Curacao, Netherland Antilles TEL: (305) 5926866 DOMINICAN REPUBLIC Instrumentos Fernando Giraldez Calle Roberto Pastoriza #325 Sanchez Naco Santo Domingo, DOMINICAN REPUBLIC TEL: (809) 683 0305 MARTINIQUE Musique & Son Z.I.Les Mangle 97232 Le Lamentin, MARTINIQUE F.W.I. TEL: 596 596 426860 TRINIDAD AMR Ltd Ground Floor Maritime Plaza Barataria TRINIDAD W.I. TEL: (868) 638 6385 CENTRAL / SOUTH AMERICA ARGENTINA Instrumentos Musicales S.A. Av.Santa Fe 2055 (1123) Buenos Aires, ARGENTINA TEL: (011) 4508-2700 BRAZIL Roland Brasil Ltda. Rua San Jose, 211 Parque Industrial San Jose Cotia - Sao Paulo - SP, BRAZIL TEL: (011) 4615 5666 CHILE Audiomusica",
+        "score": 0.5755528807640076,
+        "id": "S8"
+      },
+      {
+        "source": "PDF:3675-WoodSteel-Product-Guide-2023.pdf, str. 2, úryvok 1",
+        "text": "H Hello! Thanks for your interest in the Taylor guitar line. We created this guitar guide with one overarching goal: to help you find a guitar that fits your needs and inspires you to play. With so many brands, models and price points to choose from, how do you find the right guitar? That’s what our guide is for. Whether you’re a beginner or a sea- soned player, in the pages ahead, we’ll share helpful tips on what qualities to look for in an acoustic guitar. We’ll explain how our different acoustic body styles and the woods used for them help create the musical personality of a guitar. We’ll also walk you through the framework of our guitar line. But ultimately, nothing beats the experience of seeing, holding and playing a guitar in person — of paying atten- tion to how it feels and sounds in your hands, and how it invites you to express yourself musically. So we highly encourage you to play and compare different Taylor mod- els at your favorite Taylor dealer. And don’t be shy about",
+        "score": 0.5750727653503418,
+        "id": "S9"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-02T01:46:55",
+    "question": "Ktoré produkty sú vhodné pre začiatočníkov?",
+    "mode": "OWL + PDF",
+    "provider": "Gemini API",
+    "model": "gemini-3.5-flash-lite",
+    "answer": "Na základe poskytnutých zdrojov sú pre začiatočníkov (úroveň hráča „Začiatočník“) vhodné tieto produkty [S3]:\n\n* Demo nylonové struny [S3]\n* Demo oceľové struny [S3]\n* Demo chromatická ladička [S3]\n* Demo sustain pedál [S3]\n* Demo puzdro na klasickú gitaru [S3]\n* Demo štúdiové slúchadlá [S3]\n* Demo dynamický mikrofón [S3]\n* Demo cajon [S3]\n* Yamaha C40 [S3]\n* Demo priečna flauta [S3]\n* Demo basgitara [S3]\n* Demo elektronické bicie [S3]\n* Roland FP-30X [S3]\n* Demo akustická gitara [S3]\n* Demo gitarový zosilňovač [S3]",
+    "generation_s": 1.51,
+    "retrieval_s": 2.24,
+    "sources": [
+      {
+        "source": "OWL:katalóg (SPARQL)",
+        "text": "[{\"Produkt\": \"Demo nylonové struny\", \"Typ\": \"nylonové struny\", \"Cena EUR\": 9.0, \"Sklad\": 20}, {\"Produkt\": \"Demo oceľové struny\", \"Typ\": \"oceľové struny\", \"Cena EUR\": 12.0, \"Sklad\": 18}, {\"Produkt\": \"Demo chromatická ladička\", \"Typ\": \"ladička\", \"Cena EUR\": 15.0, \"Sklad\": 12}, {\"Produkt\": \"Demo sustain pedál\", \"Typ\": \"pedál\", \"Cena EUR\": 25.0, \"Sklad\": 8}, {\"Produkt\": \"Demo puzdro na klasickú gitaru\", \"Typ\": \"puzdro\", \"Cena EUR\": 29.0, \"Sklad\": 6}, {\"Produkt\": \"Demo štúdiové slúchadlá\", \"Typ\": \"slúchadlá\", \"Cena EUR\": 59.0, \"Sklad\": 7}, {\"Produkt\": \"Demo dynamický mikrofón\", \"Typ\": \"dynamický mikrofón\", \"Cena EUR\": 69.0, \"Sklad\": 9}, {\"Produkt\": \"Demo cajon\", \"Typ\": \"cajón\", \"Cena EUR\": 79.0, \"Sklad\": 0}, {\"Produkt\": \"Yamaha C40\", \"Typ\": \"Yamaha C40\", \"Cena EUR\": 89.0, \"Sklad\": 8}, {\"Produkt\": \"Demo MIDI klaviatúra\", \"Typ\": \"MIDI kontrolér\", \"Cena EUR\": 109.0, \"Sklad\": 5}, {\"Produkt\": \"Demo USB zvuková karta\", \"Typ\": \"zvuková karta\", \"Cena EUR\": 129.0, \"Sklad\": 4}, {\"Produkt\": \"Demo gitarový zosilňovač\", \"Typ\": \"zosilňovač\", \"Cena EUR\": 149.0, \"Sklad\": 3}, {\"Produkt\": \"Demo akustická gitara\", \"Typ\": \"akustická gitara\", \"Cena EUR\": 159.0, \"Sklad\": 5}, {\"Produkt\": \"Demo priečna flauta\", \"Typ\": \"flauta\", \"Cena EUR\": 199.0, \"Sklad\": 3}, {\"Produkt\": \"Demo basgitara\", \"Typ\": \"basová gitara\", \"Cena EUR\": 249.0, \"Sklad\": 3}, {\"Produkt\": \"Demo elektronické bicie\", \"Typ\": \"elektronické bicie\", \"Cena EUR\": 499.0, \"Sklad\": 2}, {\"Produkt\": \"Roland FP-30X\", \"Typ\": \"Roland FP-30X\", \"Cena EUR\": 799.0, \"Sklad\": 4}, {\"Produkt\": \"Fender Stratocaster\", \"Typ\": \"Fender Stratocaster\", \"Cena EUR\": 1199.0, \"Sklad\": 2}]",
+        "score": null,
+        "id": "S1"
+      },
+      {
+        "source": "OWL:ProduktPreZaciatocnika",
+        "text": "produkt pre začiatočníka; nadradené triedy: produkt",
+        "score": 0.7121008038520813,
+        "id": "S2"
+      },
+      {
+        "source": "OWL:zaciatocnik",
+        "text": "Začiatočník | prichádzajúci vzťah vhodný pre od Demo akustická gitara; prichádzajúci vzťah vhodný pre od Demo basgitara; prichádzajúci vzťah vhodný pre od Demo cajon; prichádzajúci vzťah vhodný pre od Demo chromatická ladička; prichádzajúci vzťah vhodný pre od Demo dynamický mikrofón; prichádzajúci vzťah vhodný pre od Demo elektronické bicie; prichádzajúci vzťah vhodný pre od Demo gitarový zosilňovač; prichádzajúci vzťah vhodný pre od Demo nylonové struny; prichádzajúci vzťah vhodný pre od Demo priečna flauta; prichádzajúci vzťah vhodný pre od Demo puzdro na klasickú gitaru; prichádzajúci vzťah vhodný pre od Demo sustain pedál; prichádzajúci vzťah vhodný pre od Demo štúdiové slúchadlá; prichádzajúci vzťah vhodný pre od Roland FP-30X; prichádzajúci vzťah vhodný pre od Yamaha C40; type: úroveň hráča",
+        "score": 0.5403298735618591,
+        "id": "S3"
+      },
+      {
+        "source": "OWL:LacnyProdukt",
+        "text": "lacný produkt; nadradené triedy: produkt",
+        "score": 0.5138996839523315,
+        "id": "S4"
+      },
+      {
+        "source": "OWL:Prislusenstvo",
+        "text": "príslušenstvo; nadradené triedy: produkt",
+        "score": 0.48389551043510437,
+        "id": "S5"
+      },
+      {
+        "source": "PDF:3675-WoodSteel-Product-Guide-2023.pdf, str. 7, úryvok 1",
+        "text": "The more you understand about your preferences as a player the better. If you’re a beginner and don’t have a defined playing style, that’s OK. Think about playing comfort and your musical interests. Here are some questions to help you. Will you be strumming, flatpicking, fingerpicking? A mix? This will help you decide whether you need a versatile, general-purpose instrument like our Grand Auditorium body style or a guitar that suits a more specialized playing style. If you’re a novice and don’t have a clearly defined playing style, leaning toward versatility will give you the most latitude to explore different techniques and musical genres. Also, if you play with a pick, keep in mind that its shape, thickness and material can influence the tonal response, so feel free to experiment with different picks. Do you have a light, medium or heavy picking/strumming attack, and how much dynamic range do you want? This will help you choose the right body style to accom- modate the amount of energy you’ll be applying to the guitar. Generally speaking, the stronger and louder the",
+        "score": 0.5007032155990601,
+        "id": "S6"
+      },
+      {
+        "source": "PDF:Scarlett 2i2 2nd Gen User Guide v1.1 English - EN.pdf, str. 2, úryvok 1",
+        "text": "2 TABLE OF CONTENTS OVERVIEW . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3 Introduction .................................................................3 Features . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3 Box Contents ................................................................4 System requirements .........................................................4 Mac OS & Windows .............................................................4 GETTING STARTED . . . . . . . . . . . . . . . . . . . .",
+        "score": 0.49328452348709106,
+        "id": "S7"
+      },
+      {
+        "source": "PDF:3675-WoodSteel-Product-Guide-2023.pdf, str. 29, úryvok 1",
+        "text": "Academy 20e Academy 12e Academy 22e ACADEMY ACADEMY SERIES We built our Academy Series guitars around the needs of entry-level players, with the goal of creating an inspiring first-guitar experience that clears obstacles that can frustrate new learners. Comfort is tantamount, and for this beginner- focused family of guitars, we’ve distilled the experience down to the essential ingredients for a smooth introduction to playing guitar: easy-playing necks, rich sound and an accessible price. Steel-string models feature a narrower 1-11/16-inch nut width paired with light-gauge strings and a slightly shorter-than-standard scale length of 24-7/8-inches, adding up to low action, a slinky handfeel and easy fretting while players learn to navigate the neck. All models feature a built-in armrest, a comfort-enhancing feature usually reserved for higher-priced guitars, and acoustic-electric models include an onboard digital tuner. This year, we’ve added more tonal and aesthetic options to the mix with a pair of walnut-topped models that offer a duskier sonic flavor compared to the vibrant sound of spruce. Whichever you choose, you’re guaranteed a solid-wood top for clear, punchy tone that’s sure to provide",
+        "score": 0.4879019856452942,
+        "id": "S8"
+      },
+      {
+        "source": "PDF:Scarlett 2i2 2nd Gen User Guide v1.1 English - EN.pdf, str. 7, úryvok 2",
+        "text": "start using the Scarlett 2i2 with the DAW of your choice. To allow you to get started if you do not already have a DAW application installed on your computer, both Pro Tools | First and Ableton Live Lite are included; these will be available to you once you’ve downloaded and activated your software on-line. To install either DAW, download and save the desired installer file from your registered Focusrite “My Products” page as described on page 5, and then run it, following all on-screen instructions. Operating instructions for both Pro Tools | First and Ableton Live Lite are beyond the scope of this User Guide, but both applications include a full set of Help files. Please note - your DAW may not automatically select the Scarlett 2i2 as its default I/O device. In this case, you must manually select ‘Scarlett 2i2’ as the driver on your DAW’s Audio Setup* page. Please refer to your DAW’s documentation (or Help files) if you are unsure where to select the ASIO or Core Audio driver. The following example shows the correct configuration",
+        "score": 0.4834939241409302,
+        "id": "S9"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-02T01:50:34",
+    "question": "Odporuč mi gitaru do 100 eur.",
+    "mode": "OWL + PDF",
+    "provider": "Gemini API",
+    "model": "gemini-3.5-flash-lite",
+    "answer": "Na základe poskytnutých zdrojov vám do sumy 100 EUR odporúčam nasledovný model gitary:\n\n* **Yamaha C40** – Ide o klasickú gitaru s nylonovými strunami [S2], ktorá stojí 89 EUR (respektíve 89,0 EUR) [S1, S2]. Je vhodná pre začiatočníkov a do kategórie gitár [S2]. Na sklade je v počte 8 kusov [S1, S2].",
+    "generation_s": 2.14,
+    "retrieval_s": 4.1,
+    "sources": [
+      {
+        "source": "OWL:katalóg (SPARQL)",
+        "text": "[{\"Produkt\": \"Demo nylonové struny\", \"Typ\": \"nylonové struny\", \"Cena EUR\": 9.0, \"Sklad\": 20}, {\"Produkt\": \"Demo oceľové struny\", \"Typ\": \"oceľové struny\", \"Cena EUR\": 12.0, \"Sklad\": 18}, {\"Produkt\": \"Demo chromatická ladička\", \"Typ\": \"ladička\", \"Cena EUR\": 15.0, \"Sklad\": 12}, {\"Produkt\": \"Demo sustain pedál\", \"Typ\": \"pedál\", \"Cena EUR\": 25.0, \"Sklad\": 8}, {\"Produkt\": \"Demo puzdro na klasickú gitaru\", \"Typ\": \"puzdro\", \"Cena EUR\": 29.0, \"Sklad\": 6}, {\"Produkt\": \"Demo štúdiové slúchadlá\", \"Typ\": \"slúchadlá\", \"Cena EUR\": 59.0, \"Sklad\": 7}, {\"Produkt\": \"Demo dynamický mikrofón\", \"Typ\": \"dynamický mikrofón\", \"Cena EUR\": 69.0, \"Sklad\": 9}, {\"Produkt\": \"Demo cajon\", \"Typ\": \"cajón\", \"Cena EUR\": 79.0, \"Sklad\": 0}, {\"Produkt\": \"Yamaha C40\", \"Typ\": \"Yamaha C40\", \"Cena EUR\": 89.0, \"Sklad\": 8}, {\"Produkt\": \"Demo MIDI klaviatúra\", \"Typ\": \"MIDI kontrolér\", \"Cena EUR\": 109.0, \"Sklad\": 5}, {\"Produkt\": \"Demo USB zvuková karta\", \"Typ\": \"zvuková karta\", \"Cena EUR\": 129.0, \"Sklad\": 4}, {\"Produkt\": \"Demo gitarový zosilňovač\", \"Typ\": \"zosilňovač\", \"Cena EUR\": 149.0, \"Sklad\": 3}, {\"Produkt\": \"Demo akustická gitara\", \"Typ\": \"akustická gitara\", \"Cena EUR\": 159.0, \"Sklad\": 5}, {\"Produkt\": \"Demo priečna flauta\", \"Typ\": \"flauta\", \"Cena EUR\": 199.0, \"Sklad\": 3}, {\"Produkt\": \"Demo basgitara\", \"Typ\": \"basová gitara\", \"Cena EUR\": 249.0, \"Sklad\": 3}, {\"Produkt\": \"Demo elektronické bicie\", \"Typ\": \"elektronické bicie\", \"Cena EUR\": 499.0, \"Sklad\": 2}, {\"Produkt\": \"Roland FP-30X\", \"Typ\": \"Roland FP-30X\", \"Cena EUR\": 799.0, \"Sklad\": 4}, {\"Produkt\": \"Fender Stratocaster\", \"Typ\": \"Fender Stratocaster\", \"Cena EUR\": 1199.0, \"Sklad\": 2}]",
+        "score": null,
+        "id": "S1"
+      },
+      {
+        "source": "OWL:p_c40",
+        "text": "Yamaha C40 | cena: 89; je modelový údaj: true; krajina pôvodu: Indonézia; kód produktu: P_C40; mena: EUR; má značku: Yamaha; názov: Yamaha C40; patrí do kategórie: Gitary; popis produktu: Klasická gitara s nylonovými strunami.; počet na sklade: 8; počet strún: 6; prichádzajúci vzťah je kompatibilný s od Demo chromatická ladička; prichádzajúci vzťah je kompatibilný s od Demo nylonové struny; prichádzajúci vzťah je kompatibilný s od Demo puzdro na klasickú gitaru; prichádzajúci vzťah je recenziou produktu od Modelová recenzia C40; prichádzajúci vzťah odkazuje na produkt od položka 001; type: Yamaha C40; vhodný na žáner: Klasická hudba; vhodný pre: Začiatočník",
+        "score": 0.5625905990600586,
+        "id": "S2"
+      },
+      {
+        "source": "OWL:p_amp",
+        "text": "Demo gitarový zosilňovač | cena: 149; je modelový údaj: true; kód produktu: P_AMP; mena: EUR; má značku: Demo Music; názov: Demo gitarový zosilňovač; patrí do kategórie: Audio; popis produktu: Zosilňovač elektrickej gitary.; počet na sklade: 3; type: zosilňovač; vhodný pre: Začiatočník",
+        "score": 0.5556089878082275,
+        "id": "S3"
+      },
+      {
+        "source": "OWL:p_acoustic",
+        "text": "Demo akustická gitara | cena: 159; je modelový údaj: true; kód produktu: P_ACOUSTIC; mena: EUR; má značku: Demo Music; názov: Demo akustická gitara; patrí do kategórie: Gitary; popis produktu: Akustická gitara s oceľovými strunami.; počet na sklade: 5; počet strún: 6; prichádzajúci vzťah je kompatibilný s od Demo oceľové struny; type: akustická gitara; vhodný pre: Začiatočník",
+        "score": 0.553492546081543,
+        "id": "S4"
+      },
+      {
+        "source": "OWL:ElektrickaGitara",
+        "text": "elektrická gitara; nadradené triedy: gitara",
+        "score": 0.5445828437805176,
+        "id": "S5"
+      },
+      {
+        "source": "PDF:3675-WoodSteel-Product-Guide-2023.pdf, str. 28, úryvok 1",
+        "text": "100 100 SERIES Designed to produce rich acoustic tone at an accessible price, the 100 Series combines great value and signature Taylor craftsmanship. Every 100 Series guitar boasts a solid spruce top that serves up bold, assertive acoustic tone with strong projection, clarity between notes, and a dynamic response, making these models a fit with strummers, flatpickers and fingerpickers alike. A slightly narrower fretboard makes these guitars feel comfortable and inviting for every skill level, and onboard ES2 electronics let you plug in and play on the fly. With Grand Auditorium and Dreadnought models available — including the popular 12-string 150e — the 100 Series delivers everything a developing player could need and robust tone to satisfy seasoned musicians. Available Models 110e | 114e | 114ce | 150e Specifications Back/Sides: Layered Walnut Top: Sitka Spruce Finish: Matte Rosette: Three-Ring White Fretboard Inlay: Italian Acrylic 4mm Dots Body Edge Treatment: Black Binding 114e 28 www.taylorguitars.comTaylor Guitars Product Guide",
+        "score": 0.6299192309379578,
+        "id": "S6"
+      },
+      {
+        "source": "PDF:10_SymptomsofaDryGuitar.pdf, str. 2, úryvok 3",
+        "text": "people. The relative humidity within your store will vary from area to area, accord- ing to changes in temperature. If you have high ceilings, do not display your solid-wood acoustic guitars up there, where heat accumulates. Instead, put them lower, where the temperature is more normal. Keeping them away from outside doors will help protect them from the drying effects of weather. There are inexpensive ways to de-stratify the temperature layers in your building. Feel free to call us for advice on this matter. One final note: Please instruct your customers to store their guitars in their cases. The case will protect the guitar from most of the ravages of low humidity. Copyright 2010 Taylor Guitars. All Rights Reserved. 1980 Gi l l e s p i e Wa y • el Ca j o n , Ca 92020-1096 • 800-943-6782 1 7 3 4 5 2 A dry guitar can exhibit some or all of the following symptoms: 1. Low action. Strings are very close to the fret- board. 2. Hump on fretboard where neck joins body. 3. On",
+        "score": 0.5753343105316162,
+        "id": "S7"
+      },
+      {
+        "source": "PDF:leg_gtr_2013_Fender_Electric_Guitars_Owners_Manual_(English).pdf, str. 21, úryvok 1",
+        "text": "ELECTRIC GUITAR SET-UP To put your guitar in top playing shape, follow the five steps presented here. First, you’ll need the right tools: • Set of automotive feeler gauges (.002-.025) • 6” ruler (with 1/64” increments) and tape measure • Set of Allen wrenches • Phillips head screwdriver • Electronic tuner • Wire cutters • String winder • Light machine oil (3-in-1, model train or gun oil) • Polish and cloth • Capo Note: The following factory specifications are median specs and are meant only as guidelines. They should not be taken as hard-and-fast rules. If you prefer slightly higher or lower action, adjust it as you like, but please be aware that higher action will make the instrument physically more difficult to play, while lower action may result in excessive fret buzz, depending on your technique or playing style. 21",
+        "score": 0.5551538467407227,
+        "id": "S8"
+      },
+      {
+        "source": "PDF:3675-WoodSteel-Product-Guide-2023.pdf, str. 2, úryvok 1",
+        "text": "H Hello! Thanks for your interest in the Taylor guitar line. We created this guitar guide with one overarching goal: to help you find a guitar that fits your needs and inspires you to play. With so many brands, models and price points to choose from, how do you find the right guitar? That’s what our guide is for. Whether you’re a beginner or a sea- soned player, in the pages ahead, we’ll share helpful tips on what qualities to look for in an acoustic guitar. We’ll explain how our different acoustic body styles and the woods used for them help create the musical personality of a guitar. We’ll also walk you through the framework of our guitar line. But ultimately, nothing beats the experience of seeing, holding and playing a guitar in person — of paying atten- tion to how it feels and sounds in your hands, and how it invites you to express yourself musically. So we highly encourage you to play and compare different Taylor mod- els at your favorite Taylor dealer. And don’t be shy about",
+        "score": 0.552826464176178,
+        "id": "S9"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-02T01:50:53",
+    "question": "Koľko stojí Yamaha C40?",
+    "mode": "OWL + PDF",
+    "provider": "Gemini API",
+    "model": "gemini-3.5-flash-lite",
+    "answer": "Yamaha C40 stojí 89 EUR [S1], [S2].",
+    "generation_s": 1.27,
+    "retrieval_s": 2.32,
+    "sources": [
+      {
+        "source": "OWL:katalóg (SPARQL)",
+        "text": "[{\"Produkt\": \"Demo nylonové struny\", \"Typ\": \"nylonové struny\", \"Cena EUR\": 9.0, \"Sklad\": 20}, {\"Produkt\": \"Demo oceľové struny\", \"Typ\": \"oceľové struny\", \"Cena EUR\": 12.0, \"Sklad\": 18}, {\"Produkt\": \"Demo chromatická ladička\", \"Typ\": \"ladička\", \"Cena EUR\": 15.0, \"Sklad\": 12}, {\"Produkt\": \"Demo sustain pedál\", \"Typ\": \"pedál\", \"Cena EUR\": 25.0, \"Sklad\": 8}, {\"Produkt\": \"Demo puzdro na klasickú gitaru\", \"Typ\": \"puzdro\", \"Cena EUR\": 29.0, \"Sklad\": 6}, {\"Produkt\": \"Demo štúdiové slúchadlá\", \"Typ\": \"slúchadlá\", \"Cena EUR\": 59.0, \"Sklad\": 7}, {\"Produkt\": \"Demo dynamický mikrofón\", \"Typ\": \"dynamický mikrofón\", \"Cena EUR\": 69.0, \"Sklad\": 9}, {\"Produkt\": \"Demo cajon\", \"Typ\": \"cajón\", \"Cena EUR\": 79.0, \"Sklad\": 0}, {\"Produkt\": \"Yamaha C40\", \"Typ\": \"Yamaha C40\", \"Cena EUR\": 89.0, \"Sklad\": 8}, {\"Produkt\": \"Demo MIDI klaviatúra\", \"Typ\": \"MIDI kontrolér\", \"Cena EUR\": 109.0, \"Sklad\": 5}, {\"Produkt\": \"Demo USB zvuková karta\", \"Typ\": \"zvuková karta\", \"Cena EUR\": 129.0, \"Sklad\": 4}, {\"Produkt\": \"Demo gitarový zosilňovač\", \"Typ\": \"zosilňovač\", \"Cena EUR\": 149.0, \"Sklad\": 3}, {\"Produkt\": \"Demo akustická gitara\", \"Typ\": \"akustická gitara\", \"Cena EUR\": 159.0, \"Sklad\": 5}, {\"Produkt\": \"Demo priečna flauta\", \"Typ\": \"flauta\", \"Cena EUR\": 199.0, \"Sklad\": 3}, {\"Produkt\": \"Demo basgitara\", \"Typ\": \"basová gitara\", \"Cena EUR\": 249.0, \"Sklad\": 3}, {\"Produkt\": \"Demo elektronické bicie\", \"Typ\": \"elektronické bicie\", \"Cena EUR\": 499.0, \"Sklad\": 2}, {\"Produkt\": \"Roland FP-30X\", \"Typ\": \"Roland FP-30X\", \"Cena EUR\": 799.0, \"Sklad\": 4}, {\"Produkt\": \"Fender Stratocaster\", \"Typ\": \"Fender Stratocaster\", \"Cena EUR\": 1199.0, \"Sklad\": 2}]",
+        "score": null,
+        "id": "S1"
+      },
+      {
+        "source": "OWL:p_c40",
+        "text": "Yamaha C40 | cena: 89; je modelový údaj: true; krajina pôvodu: Indonézia; kód produktu: P_C40; mena: EUR; má značku: Yamaha; názov: Yamaha C40; patrí do kategórie: Gitary; popis produktu: Klasická gitara s nylonovými strunami.; počet na sklade: 8; počet strún: 6; prichádzajúci vzťah je kompatibilný s od Demo chromatická ladička; prichádzajúci vzťah je kompatibilný s od Demo nylonové struny; prichádzajúci vzťah je kompatibilný s od Demo puzdro na klasickú gitaru; prichádzajúci vzťah je recenziou produktu od Modelová recenzia C40; prichádzajúci vzťah odkazuje na produkt od položka 001; type: Yamaha C40; vhodný na žáner: Klasická hudba; vhodný pre: Začiatočník",
+        "score": 0.6976218223571777,
+        "id": "S2"
+      },
+      {
+        "source": "OWL:recenzia_001",
+        "text": "Modelová recenzia C40 | hodnotenie: 5; je recenziou produktu: Yamaha C40; napísal zákazník: zákazník 001; text recenzie: Ilustračná recenzia: vhodná na prvé cvičenia.; type: recenzia",
+        "score": 0.593379557132721,
+        "id": "S3"
+      },
+      {
+        "source": "OWL:Yamaha_C40",
+        "text": "Yamaha C40; nadradené triedy: akustická gitara",
+        "score": 0.5894535779953003,
+        "id": "S4"
+      },
+      {
+        "source": "OWL:yamaha",
+        "text": "Yamaha | prichádzajúci vzťah má značku od Yamaha C40; type: Yamaha",
+        "score": 0.5758417844772339,
+        "id": "S5"
+      },
+      {
+        "source": "PDF:KTN3_reference_eng02_W.pdf, str. 22, úryvok 3",
+        "text": "(W) x 248 (D) x 515 (H) mm 24-13/16 (W) x 9-13/16 (D) x 20-5/16 (H) inches Weight 19 kg 41 lbs 15 oz Accessories Startup Guide, Power cord, GA-FC sticker Options (sold separately) Footswitch: FS-5L, FS-6, FS-7 Expression pedal: EV-30, FV-500L, FV-500H, Roland EV-5 GA FOOT CONTROLLER (GA-FC, GA-FC EX) Bluetooth® Audio MIDI Dual Adaptor (Model: BT-DUAL) Amplifier Stand: BAS-1 * 0 dBu = 0.775 Vrms",
+        "score": 0.4535360336303711,
+        "id": "S6"
+      },
+      {
+        "source": "PDF:KTN3_reference_eng02_W.pdf, str. 23, úryvok 3",
+        "text": "(D) x 11-21/32 (H) inches Weight 12.4 kg 27 lbs 5.4 oz Accessories Startup Guide, Power cord, GA-FC sticker Options (sold separately) Footswitch: FS-5L, FS-6, FS-7 Expression pedal: EV-30, FV-500L, FV-500H, Roland EV-5 GA FOOT CONTROLLER (GA-FC, GA-FC EX) Bluetooth® Audio MIDI Dual Adaptor (Model: BT-DUAL) * 0 dBu = 0.775 Vrms",
+        "score": 0.45264020562171936,
+        "id": "S7"
+      },
+      {
+        "source": "PDF:FP-30X_eng02_W.pdf, str. 15, úryvok 1",
+        "text": "15 ° Main Specifications Roland FP-30X: Digital Piano Sound generator Piano Sound: SuperNATURAL Piano Keyboard 88 keys (PHA-4 Standard Keyboard: with Escapement and Ivory Feel) Power Supply AC Adaptor Power consumption 16 W (When using the included AC adaptor) * Approximate power consumption when playing the piano at medium volume: 4 W Power consumption when sound has not been played after power-on: 3 W Dimensions With music rest detached: 1,300 (W) x 284 (D) x 151 (H) mm 51-3/16 (W) x 11-3/16 (D) x 6 (H) inches With music rest and dedicated stand KSC-70: 1,300 (W) x 344 (D) x 931 (H) mm 51-3/16 (W) x 13-9/16 (D) x 36-11/16 (H) inches Weight 14.8 kg, 32 lbs 11 oz (with music rest) 23.0 kg, 50 lbs 12 oz (with KSC-70, KPD-70 and music rest) Accessories Owner’s Manual Leaflet “USING THE UNIT SAFELY” Music Rest AC Adaptor Power Cord (for connecting AC Adaptor) Pedal switch (DP-2) Options Dedicated stand: KSC-70 Dedicated pedal board: KPD-70 Keyboard stand: KS-10Z, KS-12, KS-20X Damper pedal: DP series Carrying Bag: CB-88RL, CB-76RL, CB-B88V2, SC-G76W3 Headphones *",
+        "score": 0.4435897469520569,
+        "id": "S8"
+      },
+      {
+        "source": "PDF:FP-10_eng03_W.pdf, str. 1, úryvok 2",
+        "text": "x 745 (H) mm 50-7/8 (W) x 13-9/16 (D) x 29-3/8 (H) inches Weight With music rest detached 12.6 kg 27 lbs 13 oz With music rest and dedicated stand KSCFP10 20.0 kg 44 lbs 2 oz Accessories Owner’s Manual, Music Rest, AC Adaptor, Power Cord (for connecting AC Adaptor), Pedal switch Options (Sold Separately) Dedicated Stand (KSCFP10), Keyboard Stand (KS-12, KS-20X, KS-10Z), Damper Pedal (DP-10), Carrying Bag (CB-88RL, CB-76RL), Headphones * This document explains the specifications of the product at the time that the document was issued. For the latest information, refer to the Roland website. Owner’s Manual (this document) Read this first. It explains the basic things you need to know in order to use the FP-10. Reference Manual (PDF Manual) This explains all the functions of the unit. It also contains “Troubleshooting” and “List of Internal Songs.” To obtain the PDF manual 1. Enter the following URL in your computer. http://www.roland.com/manuals/ 2. Choose “FP-10” as the product name. “Before using this unit, carefully read “USING THE UNIT SAFELY” and “IMPORTANT NOTES” (the leaflet “USING THE UNIT SAFELY”",
+        "score": 0.4435744881629944,
+        "id": "S9"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-02T01:51:16",
+    "question": "Aké digitálne pianá máš v ponuke a koľko stoja?",
+    "mode": "OWL + PDF",
+    "provider": "Gemini API",
+    "model": "gemini-3.5-flash-lite",
+    "answer": "Na základe poskytnutých zdrojov je v ponuke digitálne piano **Roland FP-30X**, ktorého cena je 799 EUR [S1, S4]. \n\n*(Poznámka: Ceny z OWL sú modelové školské údaje [S1].)*",
+    "generation_s": 1.69,
+    "retrieval_s": 2.27,
+    "sources": [
+      {
+        "source": "OWL:katalóg (SPARQL)",
+        "text": "[{\"Produkt\": \"Demo nylonové struny\", \"Typ\": \"nylonové struny\", \"Cena EUR\": 9.0, \"Sklad\": 20}, {\"Produkt\": \"Demo oceľové struny\", \"Typ\": \"oceľové struny\", \"Cena EUR\": 12.0, \"Sklad\": 18}, {\"Produkt\": \"Demo chromatická ladička\", \"Typ\": \"ladička\", \"Cena EUR\": 15.0, \"Sklad\": 12}, {\"Produkt\": \"Demo sustain pedál\", \"Typ\": \"pedál\", \"Cena EUR\": 25.0, \"Sklad\": 8}, {\"Produkt\": \"Demo puzdro na klasickú gitaru\", \"Typ\": \"puzdro\", \"Cena EUR\": 29.0, \"Sklad\": 6}, {\"Produkt\": \"Demo štúdiové slúchadlá\", \"Typ\": \"slúchadlá\", \"Cena EUR\": 59.0, \"Sklad\": 7}, {\"Produkt\": \"Demo dynamický mikrofón\", \"Typ\": \"dynamický mikrofón\", \"Cena EUR\": 69.0, \"Sklad\": 9}, {\"Produkt\": \"Demo cajon\", \"Typ\": \"cajón\", \"Cena EUR\": 79.0, \"Sklad\": 0}, {\"Produkt\": \"Yamaha C40\", \"Typ\": \"Yamaha C40\", \"Cena EUR\": 89.0, \"Sklad\": 8}, {\"Produkt\": \"Demo MIDI klaviatúra\", \"Typ\": \"MIDI kontrolér\", \"Cena EUR\": 109.0, \"Sklad\": 5}, {\"Produkt\": \"Demo USB zvuková karta\", \"Typ\": \"zvuková karta\", \"Cena EUR\": 129.0, \"Sklad\": 4}, {\"Produkt\": \"Demo gitarový zosilňovač\", \"Typ\": \"zosilňovač\", \"Cena EUR\": 149.0, \"Sklad\": 3}, {\"Produkt\": \"Demo akustická gitara\", \"Typ\": \"akustická gitara\", \"Cena EUR\": 159.0, \"Sklad\": 5}, {\"Produkt\": \"Demo priečna flauta\", \"Typ\": \"flauta\", \"Cena EUR\": 199.0, \"Sklad\": 3}, {\"Produkt\": \"Demo basgitara\", \"Typ\": \"basová gitara\", \"Cena EUR\": 249.0, \"Sklad\": 3}, {\"Produkt\": \"Demo elektronické bicie\", \"Typ\": \"elektronické bicie\", \"Cena EUR\": 499.0, \"Sklad\": 2}, {\"Produkt\": \"Roland FP-30X\", \"Typ\": \"Roland FP-30X\", \"Cena EUR\": 799.0, \"Sklad\": 4}, {\"Produkt\": \"Fender Stratocaster\", \"Typ\": \"Fender Stratocaster\", \"Cena EUR\": 1199.0, \"Sklad\": 2}]",
+        "score": null,
+        "id": "S1"
+      },
+      {
+        "source": "OWL:p_drums",
+        "text": "Demo elektronické bicie | cena: 499; je modelový údaj: true; kód produktu: P_DRUMS; mena: EUR; má značku: Demo Music; názov: Demo elektronické bicie; patrí do kategórie: Bicie; popis produktu: Elektronická súprava na cvičenie.; počet na sklade: 2; type: elektronické bicie; vhodný pre: Začiatočník",
+        "score": 0.5571568608283997,
+        "id": "S2"
+      },
+      {
+        "source": "OWL:p_mic",
+        "text": "Demo dynamický mikrofón | cena: 69; je modelový údaj: true; kód produktu: P_MIC; mena: EUR; má konektor: XLR; má značku: Demo Music; názov: Demo dynamický mikrofón; patrí do kategórie: Audio; popis produktu: Mikrofón na spev.; počet na sklade: 9; type: dynamický mikrofón; vhodný pre: Začiatočník",
+        "score": 0.5388791561126709,
+        "id": "S3"
+      },
+      {
+        "source": "OWL:p_fp30",
+        "text": "Roland FP-30X | cena: 799; je modelový údaj: true; krajina pôvodu: Malajzia; kód produktu: P_FP30; mena: EUR; má značku: Roland; názov: Roland FP-30X; patrí do kategórie: Klávesy; popis produktu: Digitálne piano.; počet klávesov: 88; počet na sklade: 4; prichádzajúci vzťah je kompatibilný s od Demo sustain pedál; type: Roland FP-30X; vhodný pre: Začiatočník",
+        "score": 0.5098373293876648,
+        "id": "S4"
+      },
+      {
+        "source": "OWL:p_pedal",
+        "text": "Demo sustain pedál | cena: 25; je kompatibilný s: Roland FP-30X; je modelový údaj: true; kód produktu: P_PEDAL; mena: EUR; má značku: Demo Music; názov: Demo sustain pedál; patrí do kategórie: Príslušenstvo; popis produktu: Pedál pre kompatibilný digitálny klavír.; počet na sklade: 8; type: pedál; vhodný pre: Začiatočník",
+        "score": 0.5063460469245911,
+        "id": "S5"
+      },
+      {
+        "source": "PDF:FP-10_eng03_W.pdf, str. 1, úryvok 1",
+        "text": "Owner’s Manual DIGITAL PIANO Main Specifications Roland FP-10: Digital piano Sound generator Piano Sound SuperNATURAL Piano Sound Keyboard 88 keys (PHA-4 Standard Keyboard: with Escapement and Ivory Feel) Power Supply AC adaptor Power Consumption 4 W (3–6 W) 4 W Average power consumption while piano is played with volume at center position 3 W Power consumption immediately after power-up; nothing being played 6 W Rated power consumption Dimensions With music rest detached 1,284 (W) x 258 (D) x 140 (H) mm 50-9/16 (W) x 10-3/16 (D) x 5-9/16 (H) inches With music rest 1,284 (W) x 298 (D) x 324 (H) mm 50-9/16 (W) x 11-3/4 (D) x 12-13/16 (H) inches With music rest and dedicated stand KSCFP10 1,284 (W) x 298 (D) x 929 (H) mm 50-9/16 (W) x 11-3/4 (D) x 36-5/8 (H) inches Without music rest and dedicated stand KSCFP10, Stabilizers mounted 1,292 (W) x 343 (D) x 745 (H) mm 50-7/8 (W) x 13-9/16 (D) x 29-3/8 (H) inches Weight With music rest detached 12.6 kg 27 lbs 13 oz With music rest and dedicated stand",
+        "score": 0.5147339105606079,
+        "id": "S6"
+      },
+      {
+        "source": "PDF:3675-WoodSteel-Product-Guide-2023.pdf, str. 35, úryvok 3",
+        "text": "making each session with your Taylor feel as fresh as the very first time you picked it up. Digital Tuner No one wants to hear you play a guitar that’s out of tune — not your audience, not your bandmates and certainly not you. Digital guitar tuners are readily available from our online TaylorWare shop as well as any physical music store or online music retailer. It’s also easy to get a good one without spending a lot of money. The clip-on variety, which attach to your guitar’s headstock, are among the most popular guitar tuners because they’re intuitive, compact and don’t require a cable. Several manufacturers also make tuners that include a metronome if you’re looking for additional utility for practice sessions. 5 Guitar Care Essentials Taylor customer service manager Glen Wolff shares his recommendations for keeping your Taylor looking, feeling and sounding brand-new. Polish Cloth + Polish or Cleaner Even the most diligent player ends up with fingerprints and oil on their guitar after a while, not to mention dust, sweat or spills. At Taylor, we suggest choosing",
+        "score": 0.5102894902229309,
+        "id": "S7"
+      },
+      {
+        "source": "PDF:FP-30X_eng02_W.pdf, str. 15, úryvok 1",
+        "text": "15 ° Main Specifications Roland FP-30X: Digital Piano Sound generator Piano Sound: SuperNATURAL Piano Keyboard 88 keys (PHA-4 Standard Keyboard: with Escapement and Ivory Feel) Power Supply AC Adaptor Power consumption 16 W (When using the included AC adaptor) * Approximate power consumption when playing the piano at medium volume: 4 W Power consumption when sound has not been played after power-on: 3 W Dimensions With music rest detached: 1,300 (W) x 284 (D) x 151 (H) mm 51-3/16 (W) x 11-3/16 (D) x 6 (H) inches With music rest and dedicated stand KSC-70: 1,300 (W) x 344 (D) x 931 (H) mm 51-3/16 (W) x 13-9/16 (D) x 36-11/16 (H) inches Weight 14.8 kg, 32 lbs 11 oz (with music rest) 23.0 kg, 50 lbs 12 oz (with KSC-70, KPD-70 and music rest) Accessories Owner’s Manual Leaflet “USING THE UNIT SAFELY” Music Rest AC Adaptor Power Cord (for connecting AC Adaptor) Pedal switch (DP-2) Options Dedicated stand: KSC-70 Dedicated pedal board: KPD-70 Keyboard stand: KS-10Z, KS-12, KS-20X Damper pedal: DP series Carrying Bag: CB-88RL, CB-76RL, CB-B88V2, SC-G76W3 Headphones *",
+        "score": 0.4905565083026886,
+        "id": "S8"
+      },
+      {
+        "source": "PDF:KTN3_reference_eng02_W.pdf, str. 23, úryvok 3",
+        "text": "(D) x 11-21/32 (H) inches Weight 12.4 kg 27 lbs 5.4 oz Accessories Startup Guide, Power cord, GA-FC sticker Options (sold separately) Footswitch: FS-5L, FS-6, FS-7 Expression pedal: EV-30, FV-500L, FV-500H, Roland EV-5 GA FOOT CONTROLLER (GA-FC, GA-FC EX) Bluetooth® Audio MIDI Dual Adaptor (Model: BT-DUAL) * 0 dBu = 0.775 Vrms",
+        "score": 0.4853420555591583,
+        "id": "S9"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-02T01:53:57",
+    "question": "aku gitaru pre zazćiatocnika\n",
+    "mode": "OWL + PDF",
+    "provider": "Gemini API",
+    "model": "gemini-3.5-flash-lite",
+    "answer": "Na základe poskytnutých zdrojov sa v katalógu nachádza model **Yamaha C40** (typ: Yamaha C40) s modelovou školskou cenou 89,0 EUR a počtom 8 kusov na sklade [S1]. \n\nZdroje taktiež uvádzajú všeobecné informácie o gitarách:\n* Gitara patrí medzi strunové nástroje [S5].\n* Akustická gitara je nadradenou triedou pre klasickú gitaru [S3] a elektroakustickú gitaru [S4], pričom nadradenou triedou pre samotnú akustickú gitaru je gitara [S2].\n\nIné konkrétne odporúčania gitár špeciálne pre začiatočníkov poskytnuté zdroje neobsahujú.",
+    "generation_s": 9.88,
+    "retrieval_s": 2.11,
+    "sources": [
+      {
+        "source": "OWL:katalóg (SPARQL)",
+        "text": "[{\"Produkt\": \"Demo nylonové struny\", \"Typ\": \"nylonové struny\", \"Cena EUR\": 9.0, \"Sklad\": 20}, {\"Produkt\": \"Demo oceľové struny\", \"Typ\": \"oceľové struny\", \"Cena EUR\": 12.0, \"Sklad\": 18}, {\"Produkt\": \"Demo chromatická ladička\", \"Typ\": \"ladička\", \"Cena EUR\": 15.0, \"Sklad\": 12}, {\"Produkt\": \"Demo sustain pedál\", \"Typ\": \"pedál\", \"Cena EUR\": 25.0, \"Sklad\": 8}, {\"Produkt\": \"Demo puzdro na klasickú gitaru\", \"Typ\": \"puzdro\", \"Cena EUR\": 29.0, \"Sklad\": 6}, {\"Produkt\": \"Demo štúdiové slúchadlá\", \"Typ\": \"slúchadlá\", \"Cena EUR\": 59.0, \"Sklad\": 7}, {\"Produkt\": \"Demo dynamický mikrofón\", \"Typ\": \"dynamický mikrofón\", \"Cena EUR\": 69.0, \"Sklad\": 9}, {\"Produkt\": \"Demo cajon\", \"Typ\": \"cajón\", \"Cena EUR\": 79.0, \"Sklad\": 0}, {\"Produkt\": \"Yamaha C40\", \"Typ\": \"Yamaha C40\", \"Cena EUR\": 89.0, \"Sklad\": 8}, {\"Produkt\": \"Demo MIDI klaviatúra\", \"Typ\": \"MIDI kontrolér\", \"Cena EUR\": 109.0, \"Sklad\": 5}, {\"Produkt\": \"Demo USB zvuková karta\", \"Typ\": \"zvuková karta\", \"Cena EUR\": 129.0, \"Sklad\": 4}, {\"Produkt\": \"Demo gitarový zosilňovač\", \"Typ\": \"zosilňovač\", \"Cena EUR\": 149.0, \"Sklad\": 3}, {\"Produkt\": \"Demo akustická gitara\", \"Typ\": \"akustická gitara\", \"Cena EUR\": 159.0, \"Sklad\": 5}, {\"Produkt\": \"Demo priečna flauta\", \"Typ\": \"flauta\", \"Cena EUR\": 199.0, \"Sklad\": 3}, {\"Produkt\": \"Demo basgitara\", \"Typ\": \"basová gitara\", \"Cena EUR\": 249.0, \"Sklad\": 3}, {\"Produkt\": \"Demo elektronické bicie\", \"Typ\": \"elektronické bicie\", \"Cena EUR\": 499.0, \"Sklad\": 2}, {\"Produkt\": \"Roland FP-30X\", \"Typ\": \"Roland FP-30X\", \"Cena EUR\": 799.0, \"Sklad\": 4}, {\"Produkt\": \"Fender Stratocaster\", \"Typ\": \"Fender Stratocaster\", \"Cena EUR\": 1199.0, \"Sklad\": 2}]",
+        "score": null,
+        "id": "S1"
+      },
+      {
+        "source": "OWL:AkustickaGitara",
+        "text": "akustická gitara; nadradené triedy: gitara",
+        "score": 0.5610133409500122,
+        "id": "S2"
+      },
+      {
+        "source": "OWL:KlasickaGitara",
+        "text": "klasická gitara; nadradené triedy: akustická gitara",
+        "score": 0.5550790429115295,
+        "id": "S3"
+      },
+      {
+        "source": "OWL:ElektroakustickaGitara",
+        "text": "elektroakustická gitara; nadradené triedy: akustická gitara",
+        "score": 0.5459273457527161,
+        "id": "S4"
+      },
+      {
+        "source": "OWL:Gitara",
+        "text": "gitara; nadradené triedy: strunový nástroj",
+        "score": 0.5383220911026001,
+        "id": "S5"
+      },
+      {
+        "source": "PDF:leg_gtr_2013_Fender_Electric_Guitars_Owners_Manual_(English).pdf, str. 21, úryvok 1",
+        "text": "ELECTRIC GUITAR SET-UP To put your guitar in top playing shape, follow the five steps presented here. First, you’ll need the right tools: • Set of automotive feeler gauges (.002-.025) • 6” ruler (with 1/64” increments) and tape measure • Set of Allen wrenches • Phillips head screwdriver • Electronic tuner • Wire cutters • String winder • Light machine oil (3-in-1, model train or gun oil) • Polish and cloth • Capo Note: The following factory specifications are median specs and are meant only as guidelines. They should not be taken as hard-and-fast rules. If you prefer slightly higher or lower action, adjust it as you like, but please be aware that higher action will make the instrument physically more difficult to play, while lower action may result in excessive fret buzz, depending on your technique or playing style. 21",
+        "score": 0.551976203918457,
+        "id": "S6"
+      },
+      {
+        "source": "PDF:AG General Owner's Manual_1407.pdf, str. 1, úryvok 2",
+        "text": "Guitar Owner’s Manual Akustikgitarre Bedienungsanleitung Guitare acoustique Mode d’emploi 安全へのこころがけ ● ストラップを使用して演奏する場合は、ストラップ がギターに確実に固定されていることを確認してく ださい。 ● 楽器を振りまわすなどの乱暴な取り扱いはしないで ください。 楽器がストラップからはずれて落下したり、周囲の 人を傷つけるなど、思わぬ事故の原因となります。 ● 弦を交換するときや調整するときは、顔を楽器に近 づけすぎないようにしてください。 不意に弦が切れて目を傷つけるなど、思わぬけがの 原因となることがあります。 ● 弦を交換したあと、弦の不要な部分は短く切りそろ えてください。 弦の先は鋭利なため、けがの原因となることがあり ます。 ● 楽器のお手入れは、柔らかい布で乾拭きしてくださ い。その際、弦の先端部分でけがをしないように注 意してください。 思わぬけがをしないために このたびは、ヤマハギターをお買い求めいただきまして、まことにありがとうございます。優れた性能を充分 に発揮させると共に、いつまでも支障なくお使いいただくため、ご使用の前にこの取扱説明書をよくお読みに なってください。以下の「安全へのこころがけ」には、思わぬけがや事故を未然に防ぐための注意が書かれて います。内容をご理解の上、この製品を正しく安全にお使いいただきますようお願いいたします。 注意 ● この製品は工場出荷の際に最適な状態に調整されて います。調整が必要なときは、技術を必要とする部分 もあるため、なるべくお買い求めのお店にご相談くだ さい。ご自分で調整される場合は、この取扱説明書に 書かれた調整方法にしたがって行ってください。 ● 楽器の演奏は適当な音量で行ってください。特に深 夜の使用は、他人の迷惑とならないよう充分注意し てください。 ● 落下や転倒、輸送時の衝撃によって最も起こりやす い事故は、ネック折れです。ギターを使用しない時は、 ケースにしまうかスタンドに立てて、倒れにくい状 態で保管してください。 ● 物をぶつけたり、落としたりの乱暴な取り扱いはさ けてください。また、スイッチやコントロールツマ ミなどに無理な力を加えないでください。 故障の原因となることがあります。 ● 楽器のお手入れの際は、柔らかい布で乾拭きしてく ださい。また、スプレー式の殺虫剤を近くで散布し ないでください。 楽器の外装を変質させることがあります。 その他、取り扱い上の注意 ● 火気の近くをさけ、安定した低い場所に保管してく ださい。 火災の原因となったり、地震の際に落下してけがの 原因となることがあります。 ● お子様の手の届く所には、立て掛けないでください。 お子様が触れると、倒れてけがをする可能性があり ます。 ● ケースにしまったまま、長期間保管を続けることは よくありません。時々ケースを開けて換気をしてく ださい。 保管は適切な場所で ヤマハギターは、すべて出荷前に調整をしてからお届けしていますが、 環境の変化等によりネックの状態が変化する場合があります。ご使用 の前に確認・調整なさると万全です。トラスロッドのナットを回して、 ネックの反りを調整します。 弦を張る際は、以下の手順で行なってください。 1. ブリッジ側で弦を巻きます。 When attaching strings, please use the following procedure. 1. Tie the strings to the bridge. Ziehen Sie Saiten bitte folgendermaßen auf: 1. Befestigen Sie die Saite am Saitenhalter. Procédez de la façon indiquée ci-dessous pour remonter les cordes. 1. Attachez la corde au chevalet. 3. 弦を 6 本共巻き終えたら、チューニングメーターや音叉等を用いて正しくチューニングしてください。 3. After all six strings have been wound, use a tuning meter or tuning fork to tune the instrument to the proper pitch. 3. Nachdem Sie alle sechs Saiten aufgezogen haben, stimmen Sie das Instrument mit einem Stimmgerät oder einer Stimmgabel auf die korrekte Tonhöhe ab.",
+        "score": 0.5387735366821289,
+        "id": "S7"
+      },
+      {
+        "source": "PDF:AG General Owner's Manual_1407.pdf, str. 2, úryvok 18",
+        "text": "strumento. ПРИМЕЧАНИЕ: Если нет опыта регулировки анкера, советуе- мобратиться к дилеру. 注意 ： 建议委托您的经销商进行此项调整，除非您有桁架 杆方面的调整经验。 참고 : 트러스 로드를 조절해 본 경험이 없을 경우 판매점 에 조절을 부탁하시는 것이 좋습니다 . Si la comba- dura convexa es excesiva In caso di convessità eccessiva Слишком выпуклаяформа 如果凸出过度 심한 볼록 형일 경우 Si el arquea- miento cónca- vo es excesivo In caso di concavità eccessiva Слишком вогнутаяформа 如果凹入过度 심한 오목 형일 경우 Акустическая гитара Руководство пользователя 原声吉他 使用手册 어코스틱 기타 사용 설명서 Chitarra acustica Libretto d’istruzioni Guitarra acústica Manual de instrucciones Para instalar las cuerdas, siga el procedimiento siguiente. Nell’applicare le corde, fare quanto segue. Чтобы прикрепить струны, выполните следующую процедуру. 安装琴弦时 , 请使用下列步骤。 줄을 끼우려면 다음 절차를 따르십시오 . 1. Ate las cuerdas en el puente. 1. Legare la corda al ponte. 1. Привяжите струны к подставке. 1. 将琴弦在琴桥上打结。 1. 줄을 브릿지에 묶으십시오 . 3. Después de haber enrolado las seis cuerdas, emplee un afinador o una horquilla de afinación para afinar el instrumento al tono adecuado. 3. Dopo che si sono installate tutte e sei le corde, usare un diapason",
+        "score": 0.5313521027565002,
+        "id": "S8"
+      },
+      {
+        "source": "PDF:AG General Owner's Manual_1407.pdf, str. 2, úryvok 9",
+        "text": "или врезультате ударов во времятранспор- тировки. Когда гитара неиспользуется, обязательно хра- нитеее на прочной подставке, с которойона не упадет, либо в футляре. Не обращайтесь с инструментомнебрежно, например, не кидайте внего разные предметы, не роняйте,и т.д. Не прилагайте чрезмернуюсилу к выключателям ирегулято- рам, и т.д. Это может привести кповреждению. При очистке инструментаиспользуйте мягкую сухую тряпку.Не распыляйте инсектициды возлеинструмента. Это может испортить покрытиегитары. ● 吉他在出厂前已经调好。如需进行调整，请尽可 能联系您购买乐器的经销商，因为调整可能需要 专业技能。进行可由用户进行的调整时，请严格 按照使用手册中介绍的说明进行操作。 ● 演奏乐器时，请注意音量。特别是在深夜，应考 虑到周围邻居和附近人士。 ● 吉他琴颈断裂多由各种事故所致，例如跌落吉他、 吉他倾倒或在运输过程中受到撞击。不使用吉他 时，请务必将吉他放置在不会使吉他倾倒的坚固 台架上，或放置在吉他盒内。 ● 请勿以粗暴方式对待乐器，例如向乐器投掷物品， 跌落乐器等。此外，请勿对开关或控制旋钮等施 加过大的力量。 否则会造成损坏。 ● 清洁乐器时，请使用柔软、干燥的布。此外，请 勿在乐器附近喷洒杀虫剂。 否则会损坏吉他的漆层。 ● 기타는 공장에서 출하되기 전에 적합한 조정 과정 을 거쳤습니다 . 조정이 필요한 경우 특수 기술을 위해 악기를 구입한 판매점에 문의하십시오 . 사용 자가 직접 할 수 있는 조정 과정은 사용 설명서의 지침 사항을 따르십시오 . ● 악기를 연주할 때 음량 레벨에 주의하십시오 . 특 히 밤에는 이웃이나 근처에 있는 사람들을 감안해 주의하십시오 . ● 기타를 떨어뜨렸거나 기타가 세워진 상태에서 넘 어갔거나 또는 운반 시 충격으로 기타 네크가 부러 질 수 있습니다 . 기타를 사용하지 않을 때는 튼튼 한 스탠드에 받혀 넘어가지 않게 보관하거나 케이 스에 넣어 보관하십시오 . ● 악기에 사물을 던지거나 악기를 떨어뜨리는 등 막",
+        "score": 0.5294777750968933,
+        "id": "S9"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-02T11:13:02",
+    "question": "Odporuč mi gitaru do 100  eur.",
+    "mode": "OWL + PDF",
+    "provider": "Gemini API",
+    "model": "gemini-3.5-flash-lite",
+    "answer": "Na základe poskytnutých zdrojov vám môžem odporučiť nasledujúci model gitary do 100 EUR:\n\n* **Yamaha C40** – Ide o klasickú gitaru s nylonovými strunami [S2], ktorá stojí 89 EUR [S1, S2] (cena a zásoby sú modelové školské údaje [S1]). Je vhodná pre začiatočníkov a je určená na žáner klasická hudba [S2]. Na sklade je v počte 8 kusov [S1, S2].\n\nŽiadne iné gitary do 100 EUR sa v poskytnutých zdrojoch nenachádzajú.",
+    "generation_s": 2.97,
+    "retrieval_s": 7.83,
+    "sources": [
+      {
+        "source": "OWL:katalóg (SPARQL)",
+        "text": "[{\"Produkt\": \"Demo nylonové struny\", \"Typ\": \"nylonové struny\", \"Cena EUR\": 9.0, \"Sklad\": 20}, {\"Produkt\": \"Demo oceľové struny\", \"Typ\": \"oceľové struny\", \"Cena EUR\": 12.0, \"Sklad\": 18}, {\"Produkt\": \"Demo chromatická ladička\", \"Typ\": \"ladička\", \"Cena EUR\": 15.0, \"Sklad\": 12}, {\"Produkt\": \"Demo sustain pedál\", \"Typ\": \"pedál\", \"Cena EUR\": 25.0, \"Sklad\": 8}, {\"Produkt\": \"Demo puzdro na klasickú gitaru\", \"Typ\": \"puzdro\", \"Cena EUR\": 29.0, \"Sklad\": 6}, {\"Produkt\": \"Demo štúdiové slúchadlá\", \"Typ\": \"slúchadlá\", \"Cena EUR\": 59.0, \"Sklad\": 7}, {\"Produkt\": \"Demo dynamický mikrofón\", \"Typ\": \"dynamický mikrofón\", \"Cena EUR\": 69.0, \"Sklad\": 9}, {\"Produkt\": \"Demo cajon\", \"Typ\": \"cajón\", \"Cena EUR\": 79.0, \"Sklad\": 0}, {\"Produkt\": \"Yamaha C40\", \"Typ\": \"Yamaha C40\", \"Cena EUR\": 89.0, \"Sklad\": 8}, {\"Produkt\": \"Demo MIDI klaviatúra\", \"Typ\": \"MIDI kontrolér\", \"Cena EUR\": 109.0, \"Sklad\": 5}, {\"Produkt\": \"Demo USB zvuková karta\", \"Typ\": \"zvuková karta\", \"Cena EUR\": 129.0, \"Sklad\": 4}, {\"Produkt\": \"Demo gitarový zosilňovač\", \"Typ\": \"zosilňovač\", \"Cena EUR\": 149.0, \"Sklad\": 3}, {\"Produkt\": \"Demo akustická gitara\", \"Typ\": \"akustická gitara\", \"Cena EUR\": 159.0, \"Sklad\": 5}, {\"Produkt\": \"Demo priečna flauta\", \"Typ\": \"flauta\", \"Cena EUR\": 199.0, \"Sklad\": 3}, {\"Produkt\": \"Demo basgitara\", \"Typ\": \"basová gitara\", \"Cena EUR\": 249.0, \"Sklad\": 3}, {\"Produkt\": \"Demo elektronické bicie\", \"Typ\": \"elektronické bicie\", \"Cena EUR\": 499.0, \"Sklad\": 2}, {\"Produkt\": \"Roland FP-30X\", \"Typ\": \"Roland FP-30X\", \"Cena EUR\": 799.0, \"Sklad\": 4}, {\"Produkt\": \"Fender Stratocaster\", \"Typ\": \"Fender Stratocaster\", \"Cena EUR\": 1199.0, \"Sklad\": 2}]",
+        "score": null,
+        "id": "S1"
+      },
+      {
+        "source": "OWL:p_c40",
+        "text": "Yamaha C40 | cena: 89; je modelový údaj: true; krajina pôvodu: Indonézia; kód produktu: P_C40; mena: EUR; má značku: Yamaha; názov: Yamaha C40; patrí do kategórie: Gitary; popis produktu: Klasická gitara s nylonovými strunami.; počet na sklade: 8; počet strún: 6; prichádzajúci vzťah je kompatibilný s od Demo chromatická ladička; prichádzajúci vzťah je kompatibilný s od Demo nylonové struny; prichádzajúci vzťah je kompatibilný s od Demo puzdro na klasickú gitaru; prichádzajúci vzťah je recenziou produktu od Modelová recenzia C40; prichádzajúci vzťah odkazuje na produkt od položka 001; type: Yamaha C40; vhodný na žáner: Klasická hudba; vhodný pre: Začiatočník",
+        "score": 0.5625905990600586,
+        "id": "S2"
+      },
+      {
+        "source": "OWL:p_amp",
+        "text": "Demo gitarový zosilňovač | cena: 149; je modelový údaj: true; kód produktu: P_AMP; mena: EUR; má značku: Demo Music; názov: Demo gitarový zosilňovač; patrí do kategórie: Audio; popis produktu: Zosilňovač elektrickej gitary.; počet na sklade: 3; type: zosilňovač; vhodný pre: Začiatočník",
+        "score": 0.5556089878082275,
+        "id": "S3"
+      },
+      {
+        "source": "OWL:p_acoustic",
+        "text": "Demo akustická gitara | cena: 159; je modelový údaj: true; kód produktu: P_ACOUSTIC; mena: EUR; má značku: Demo Music; názov: Demo akustická gitara; patrí do kategórie: Gitary; popis produktu: Akustická gitara s oceľovými strunami.; počet na sklade: 5; počet strún: 6; prichádzajúci vzťah je kompatibilný s od Demo oceľové struny; type: akustická gitara; vhodný pre: Začiatočník",
+        "score": 0.553492546081543,
+        "id": "S4"
+      },
+      {
+        "source": "OWL:ElektrickaGitara",
+        "text": "elektrická gitara; nadradené triedy: gitara",
+        "score": 0.5445828437805176,
+        "id": "S5"
+      },
+      {
+        "source": "PDF:3675-WoodSteel-Product-Guide-2023.pdf, str. 28, úryvok 1",
+        "text": "100 100 SERIES Designed to produce rich acoustic tone at an accessible price, the 100 Series combines great value and signature Taylor craftsmanship. Every 100 Series guitar boasts a solid spruce top that serves up bold, assertive acoustic tone with strong projection, clarity between notes, and a dynamic response, making these models a fit with strummers, flatpickers and fingerpickers alike. A slightly narrower fretboard makes these guitars feel comfortable and inviting for every skill level, and onboard ES2 electronics let you plug in and play on the fly. With Grand Auditorium and Dreadnought models available — including the popular 12-string 150e — the 100 Series delivers everything a developing player could need and robust tone to satisfy seasoned musicians. Available Models 110e | 114e | 114ce | 150e Specifications Back/Sides: Layered Walnut Top: Sitka Spruce Finish: Matte Rosette: Three-Ring White Fretboard Inlay: Italian Acrylic 4mm Dots Body Edge Treatment: Black Binding 114e 28 www.taylorguitars.comTaylor Guitars Product Guide",
+        "score": 0.6299192309379578,
+        "id": "S6"
+      },
+      {
+        "source": "PDF:10_SymptomsofaDryGuitar.pdf, str. 2, úryvok 3",
+        "text": "people. The relative humidity within your store will vary from area to area, accord- ing to changes in temperature. If you have high ceilings, do not display your solid-wood acoustic guitars up there, where heat accumulates. Instead, put them lower, where the temperature is more normal. Keeping them away from outside doors will help protect them from the drying effects of weather. There are inexpensive ways to de-stratify the temperature layers in your building. Feel free to call us for advice on this matter. One final note: Please instruct your customers to store their guitars in their cases. The case will protect the guitar from most of the ravages of low humidity. Copyright 2010 Taylor Guitars. All Rights Reserved. 1980 Gi l l e s p i e Wa y • el Ca j o n , Ca 92020-1096 • 800-943-6782 1 7 3 4 5 2 A dry guitar can exhibit some or all of the following symptoms: 1. Low action. Strings are very close to the fret- board. 2. Hump on fretboard where neck joins body. 3. On",
+        "score": 0.5753343105316162,
+        "id": "S7"
+      },
+      {
+        "source": "PDF:leg_gtr_2013_Fender_Electric_Guitars_Owners_Manual_(English).pdf, str. 21, úryvok 1",
+        "text": "ELECTRIC GUITAR SET-UP To put your guitar in top playing shape, follow the five steps presented here. First, you’ll need the right tools: • Set of automotive feeler gauges (.002-.025) • 6” ruler (with 1/64” increments) and tape measure • Set of Allen wrenches • Phillips head screwdriver • Electronic tuner • Wire cutters • String winder • Light machine oil (3-in-1, model train or gun oil) • Polish and cloth • Capo Note: The following factory specifications are median specs and are meant only as guidelines. They should not be taken as hard-and-fast rules. If you prefer slightly higher or lower action, adjust it as you like, but please be aware that higher action will make the instrument physically more difficult to play, while lower action may result in excessive fret buzz, depending on your technique or playing style. 21",
+        "score": 0.5551538467407227,
+        "id": "S8"
+      },
+      {
+        "source": "PDF:3675-WoodSteel-Product-Guide-2023.pdf, str. 2, úryvok 1",
+        "text": "H Hello! Thanks for your interest in the Taylor guitar line. We created this guitar guide with one overarching goal: to help you find a guitar that fits your needs and inspires you to play. With so many brands, models and price points to choose from, how do you find the right guitar? That’s what our guide is for. Whether you’re a beginner or a sea- soned player, in the pages ahead, we’ll share helpful tips on what qualities to look for in an acoustic guitar. We’ll explain how our different acoustic body styles and the woods used for them help create the musical personality of a guitar. We’ll also walk you through the framework of our guitar line. But ultimately, nothing beats the experience of seeing, holding and playing a guitar in person — of paying atten- tion to how it feels and sounds in your hands, and how it invites you to express yourself musically. So we highly encourage you to play and compare different Taylor mod- els at your favorite Taylor dealer. And don’t be shy about",
+        "score": 0.552826464176178,
+        "id": "S9"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-02T11:17:47",
+    "question": "Odporuč mi gitaru do 100 eur, vhodné struny a vysvetli, ako sa mám o gitaru správne starať.",
+    "mode": "OWL + PDF",
+    "provider": "Gemini API",
+    "model": "gemini-3.5-flash-lite",
+    "answer": "Na základe poskytnutých zdrojov vám odporúčam nasledujúcu gitaru, struny a postupy starostlivosti:\n\n* **Odporúčaná gitara do 100 eur:** Yamaha C40. Ide o klasickú gitaru s nylonovými strunami, jej cena je 89 EUR a je vhodná pre začiatočníkov [S4].\n* **Vhodné struny:** Demo nylonové struny, ktoré sú určené ako súprava pre klasickú gitaru a sú kompatibilné s gitarou Yamaha C40 (stojia 9 EUR) [S5].\n\n**Starostlivosť o gitaru:**\n* **Čistenie:** Nástroj čistite jemnou a suchou handričkou [S8]. Pravidelne (často) utierajte struny, krk a kobylku handričkou, ktorá nepúšťa vlákna [S9]. Na lakované povrchy používajte schválené leštidlá a kovové časti utierajte dočista mäkkou, suchou leštiacou handričkou [S9]. Chráňte povrchovú úpravu a kovové časti pred špinou, prachom, potom, kožným mazom a dymom [S9].\n* **Údržba hmatníka:** Prírodné oleje v neochutených hmatníkoch (napr. palisander/rosewood, eben/ebony a pau ferro) môžu vysychať, preto ich periodicky hydratujte olejom na drevo/nábytok bez obsahu silikónu (napr. ľanovým olejom alebo citrónovým olejom) [S9]. Olej naneste handričkou bez vlákien, vtrite, nechajte vsadiť, utrite prebytok a nechajte uschnúť (olej neaplikujte na lakované povrchy ani na javorové hmatníky) [S9].\n* **Skrutky popruhu:** Pravidelne kontrolujte a doťahujte gombíky popruhu pomocou štandardného krížového skrutkovača (Phillips), pretože sa môžu uvoľniť [S9].\n* **Bezpečnostné pokyny pri manipulácii a výmene strún:** \n  * S nástrojom zaobchádzajte opatrne, nehúpajte ním zo strany na stranu, aby sa odopnutý popruh nepoškodil a nespôsobil pád či zranenie [S8].\n  * Pri výmene alebo nastavovaní strún nedávajte tvár blízko k nástroju, pretože struny môžu náhle prasknúť a poraniť oči [S8].\n  * Po výmene strún odrežte zvyšné konce strún, pretože sú ostré a môžu spôsobiť zranenie (dávajte pozor aj pri čistení hlavy gitary) [S8].",
+    "generation_s": 3.31,
+    "retrieval_s": 3.18,
+    "sources": [
+      {
+        "source": "OWL:katalóg (SPARQL)",
+        "text": "[{\"Produkt\": \"Demo nylonové struny\", \"Typ\": \"nylonové struny\", \"Cena EUR\": 9.0, \"Sklad\": 20}, {\"Produkt\": \"Demo oceľové struny\", \"Typ\": \"oceľové struny\", \"Cena EUR\": 12.0, \"Sklad\": 18}, {\"Produkt\": \"Demo chromatická ladička\", \"Typ\": \"ladička\", \"Cena EUR\": 15.0, \"Sklad\": 12}, {\"Produkt\": \"Demo sustain pedál\", \"Typ\": \"pedál\", \"Cena EUR\": 25.0, \"Sklad\": 8}, {\"Produkt\": \"Demo puzdro na klasickú gitaru\", \"Typ\": \"puzdro\", \"Cena EUR\": 29.0, \"Sklad\": 6}, {\"Produkt\": \"Demo štúdiové slúchadlá\", \"Typ\": \"slúchadlá\", \"Cena EUR\": 59.0, \"Sklad\": 7}, {\"Produkt\": \"Demo dynamický mikrofón\", \"Typ\": \"dynamický mikrofón\", \"Cena EUR\": 69.0, \"Sklad\": 9}, {\"Produkt\": \"Demo cajon\", \"Typ\": \"cajón\", \"Cena EUR\": 79.0, \"Sklad\": 0}, {\"Produkt\": \"Yamaha C40\", \"Typ\": \"Yamaha C40\", \"Cena EUR\": 89.0, \"Sklad\": 8}, {\"Produkt\": \"Demo MIDI klaviatúra\", \"Typ\": \"MIDI kontrolér\", \"Cena EUR\": 109.0, \"Sklad\": 5}, {\"Produkt\": \"Demo USB zvuková karta\", \"Typ\": \"zvuková karta\", \"Cena EUR\": 129.0, \"Sklad\": 4}, {\"Produkt\": \"Demo gitarový zosilňovač\", \"Typ\": \"zosilňovač\", \"Cena EUR\": 149.0, \"Sklad\": 3}, {\"Produkt\": \"Demo akustická gitara\", \"Typ\": \"akustická gitara\", \"Cena EUR\": 159.0, \"Sklad\": 5}, {\"Produkt\": \"Demo priečna flauta\", \"Typ\": \"flauta\", \"Cena EUR\": 199.0, \"Sklad\": 3}, {\"Produkt\": \"Demo basgitara\", \"Typ\": \"basová gitara\", \"Cena EUR\": 249.0, \"Sklad\": 3}, {\"Produkt\": \"Demo elektronické bicie\", \"Typ\": \"elektronické bicie\", \"Cena EUR\": 499.0, \"Sklad\": 2}, {\"Produkt\": \"Roland FP-30X\", \"Typ\": \"Roland FP-30X\", \"Cena EUR\": 799.0, \"Sklad\": 4}, {\"Produkt\": \"Fender Stratocaster\", \"Typ\": \"Fender Stratocaster\", \"Cena EUR\": 1199.0, \"Sklad\": 2}]",
+        "score": null,
+        "id": "S1"
+      },
+      {
+        "source": "OWL:p_acoustic",
+        "text": "Demo akustická gitara | cena: 159; je modelový údaj: true; kód produktu: P_ACOUSTIC; mena: EUR; má značku: Demo Music; názov: Demo akustická gitara; patrí do kategórie: Gitary; popis produktu: Akustická gitara s oceľovými strunami.; počet na sklade: 5; počet strún: 6; prichádzajúci vzťah je kompatibilný s od Demo oceľové struny; type: akustická gitara; vhodný pre: Začiatočník",
+        "score": 0.5510939955711365,
+        "id": "S2"
+      },
+      {
+        "source": "OWL:Gitara",
+        "text": "gitara; nadradené triedy: strunový nástroj",
+        "score": 0.5485444068908691,
+        "id": "S3"
+      },
+      {
+        "source": "OWL:p_c40",
+        "text": "Yamaha C40 | cena: 89; je modelový údaj: true; krajina pôvodu: Indonézia; kód produktu: P_C40; mena: EUR; má značku: Yamaha; názov: Yamaha C40; patrí do kategórie: Gitary; popis produktu: Klasická gitara s nylonovými strunami.; počet na sklade: 8; počet strún: 6; prichádzajúci vzťah je kompatibilný s od Demo chromatická ladička; prichádzajúci vzťah je kompatibilný s od Demo nylonové struny; prichádzajúci vzťah je kompatibilný s od Demo puzdro na klasickú gitaru; prichádzajúci vzťah je recenziou produktu od Modelová recenzia C40; prichádzajúci vzťah odkazuje na produkt od položka 001; type: Yamaha C40; vhodný na žáner: Klasická hudba; vhodný pre: Začiatočník",
+        "score": 0.545822024345398,
+        "id": "S4"
+      },
+      {
+        "source": "OWL:p_nylon",
+        "text": "Demo nylonové struny | cena: 9; je kompatibilný s: Yamaha C40; je modelový údaj: true; kód produktu: P_NYLON; mena: EUR; má materiál: Nylon; má značku: Demo Music; názov: Demo nylonové struny; patrí do kategórie: Príslušenstvo; popis produktu: Súprava pre klasickú gitaru.; počet na sklade: 20; type: nylonové struny; vhodný pre: Začiatočník",
+        "score": 0.5426225066184998,
+        "id": "S5"
+      },
+      {
+        "source": "PDF:3675-WoodSteel-Product-Guide-2023.pdf, str. 28, úryvok 1",
+        "text": "100 100 SERIES Designed to produce rich acoustic tone at an accessible price, the 100 Series combines great value and signature Taylor craftsmanship. Every 100 Series guitar boasts a solid spruce top that serves up bold, assertive acoustic tone with strong projection, clarity between notes, and a dynamic response, making these models a fit with strummers, flatpickers and fingerpickers alike. A slightly narrower fretboard makes these guitars feel comfortable and inviting for every skill level, and onboard ES2 electronics let you plug in and play on the fly. With Grand Auditorium and Dreadnought models available — including the popular 12-string 150e — the 100 Series delivers everything a developing player could need and robust tone to satisfy seasoned musicians. Available Models 110e | 114e | 114ce | 150e Specifications Back/Sides: Layered Walnut Top: Sitka Spruce Finish: Matte Rosette: Three-Ring White Fretboard Inlay: Italian Acrylic 4mm Dots Body Edge Treatment: Black Binding 114e 28 www.taylorguitars.comTaylor Guitars Product Guide",
+        "score": 0.6206330060958862,
+        "id": "S6"
+      },
+      {
+        "source": "PDF:leg_gtr_2013_Fender_Electric_Guitars_Owners_Manual_(English).pdf, str. 21, úryvok 1",
+        "text": "ELECTRIC GUITAR SET-UP To put your guitar in top playing shape, follow the five steps presented here. First, you’ll need the right tools: • Set of automotive feeler gauges (.002-.025) • 6” ruler (with 1/64” increments) and tape measure • Set of Allen wrenches • Phillips head screwdriver • Electronic tuner • Wire cutters • String winder • Light machine oil (3-in-1, model train or gun oil) • Polish and cloth • Capo Note: The following factory specifications are median specs and are meant only as guidelines. They should not be taken as hard-and-fast rules. If you prefer slightly higher or lower action, adjust it as you like, but please be aware that higher action will make the instrument physically more difficult to play, while lower action may result in excessive fret buzz, depending on your technique or playing style. 21",
+        "score": 0.6170543432235718,
+        "id": "S7"
+      },
+      {
+        "source": "PDF:AG General Owner's Manual_1407.pdf, str. 1, úryvok 16",
+        "text": "● Do not treat the instrument in a rough manner such as swinging it about, etc. The strap on the guitar may detach causing unexpected accidents such as the instrument dropping, etc., or injuring persons close by. ● Do not place your face close to the instrument when changing or adjusting the strings. Strings may suddenly break causing injuries to eyes, etc. It can be the cause other unex- pected injuries as well. ● After changing the strings, cut off the leftover string ends. String ends are sharp and can cause injuries. ● Clean the instrument with a soft, dry cloth. And when cleaning the headstock, be careful not to injure yourself on the sharp string ends. ● Si vous utilisez une sangle, assurez-vous qu’elle est soigneusement fixée à la guitare. ● Traitez l’instrument avec soin, ne le balancez pas de droite ni de gauche, etc. En effet, la sangle pourrait alors se détacher et l’instrument pourrait heurter un objet, tom- ber ou blesser une personne, etc. ● Ne placez pas votre visage près de l’instrument lorsque vous réglez ou",
+        "score": 0.5944008827209473,
+        "id": "S8"
+      },
+      {
+        "source": "PDF:leg_gtr_2013_Fender_Electric_Guitars_Owners_Manual_(English).pdf, str. 27, úryvok 1",
+        "text": "CARE AND MAINTENANCE Your Fender® guitar is precisely crafted to give you years of satisfaction and enjoyment. Occasional routine maintenance will go a long way toward keeping it looking, sounding and playing great for many years. Several helpful tips are listed here: Keep it clean. Dirt, dust, sweat, skin oil, smoke and other pollutants can prematurely age your bass’s finish and hardware. Wipe the strings, neck and bridge often with a lint-free cloth regularly. Use Fender-approved polish on the finished surfaces, and wipe metal parts clean with a soft, dry polishing cloth (visit the Accesories section of fender.com for recommendations). Oil the fingerboard. The natural oils in unfinished rosewood, ebony and pau ferro fingerboards can dry out. Keep these fingerboards beautiful by periodically hydrating them with lemon oil, boiled linseed oil or other non silicone-based wood/furniture oil. Apply with a lint-free cloth, rub in, let soak, wipe off excess and let dry. And remember—no oil on finished surfaces (including maple fingerboards). Tighten the strap buttons. They do loosen sometimes. Use a standard Phillips head screwdriver to periodically check and tighten",
+        "score": 0.5919578075408936,
+        "id": "S9"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-02T11:17:49",
+    "question": "Odporuč mi gitaru do 100 eur, vhodné struny a vysvetli, ako sa mám o gitaru správne starať.",
+    "mode": "Iba OWL",
+    "provider": "Gemini API",
+    "model": "gemini-3.5-flash-lite",
+    "answer": "Na základe poskytnutých zdrojov vám môžem odporučiť nasledovné:\n\n* **Gitara do 100 eur:** Pre túto cenu je k dispozícii model **Yamaha C40**, ktorého cena je 89 EUR [S1], [S4]. Ide o klasickú gitaru s nylonovými strunami [S4].\n* **Vhodné struny:** K tejto gitare sú kompatibilné **Demo nylonové struny** (súprava pre klasickú gitaru za cenu 9 EUR) [S1], [S4], [S5].\n\nPokiaľ ide o vysvetlenie, **ako sa máte o gitaru správne starať**, poskytnuté zdroje tieto informácie neobsahujú [S1, S2, S3, S4, S5].",
+    "generation_s": 1.77,
+    "retrieval_s": 3.18,
+    "sources": [
+      {
+        "source": "OWL:katalóg (SPARQL)",
+        "text": "[{\"Produkt\": \"Demo nylonové struny\", \"Typ\": \"nylonové struny\", \"Cena EUR\": 9.0, \"Sklad\": 20}, {\"Produkt\": \"Demo oceľové struny\", \"Typ\": \"oceľové struny\", \"Cena EUR\": 12.0, \"Sklad\": 18}, {\"Produkt\": \"Demo chromatická ladička\", \"Typ\": \"ladička\", \"Cena EUR\": 15.0, \"Sklad\": 12}, {\"Produkt\": \"Demo sustain pedál\", \"Typ\": \"pedál\", \"Cena EUR\": 25.0, \"Sklad\": 8}, {\"Produkt\": \"Demo puzdro na klasickú gitaru\", \"Typ\": \"puzdro\", \"Cena EUR\": 29.0, \"Sklad\": 6}, {\"Produkt\": \"Demo štúdiové slúchadlá\", \"Typ\": \"slúchadlá\", \"Cena EUR\": 59.0, \"Sklad\": 7}, {\"Produkt\": \"Demo dynamický mikrofón\", \"Typ\": \"dynamický mikrofón\", \"Cena EUR\": 69.0, \"Sklad\": 9}, {\"Produkt\": \"Demo cajon\", \"Typ\": \"cajón\", \"Cena EUR\": 79.0, \"Sklad\": 0}, {\"Produkt\": \"Yamaha C40\", \"Typ\": \"Yamaha C40\", \"Cena EUR\": 89.0, \"Sklad\": 8}, {\"Produkt\": \"Demo MIDI klaviatúra\", \"Typ\": \"MIDI kontrolér\", \"Cena EUR\": 109.0, \"Sklad\": 5}, {\"Produkt\": \"Demo USB zvuková karta\", \"Typ\": \"zvuková karta\", \"Cena EUR\": 129.0, \"Sklad\": 4}, {\"Produkt\": \"Demo gitarový zosilňovač\", \"Typ\": \"zosilňovač\", \"Cena EUR\": 149.0, \"Sklad\": 3}, {\"Produkt\": \"Demo akustická gitara\", \"Typ\": \"akustická gitara\", \"Cena EUR\": 159.0, \"Sklad\": 5}, {\"Produkt\": \"Demo priečna flauta\", \"Typ\": \"flauta\", \"Cena EUR\": 199.0, \"Sklad\": 3}, {\"Produkt\": \"Demo basgitara\", \"Typ\": \"basová gitara\", \"Cena EUR\": 249.0, \"Sklad\": 3}, {\"Produkt\": \"Demo elektronické bicie\", \"Typ\": \"elektronické bicie\", \"Cena EUR\": 499.0, \"Sklad\": 2}, {\"Produkt\": \"Roland FP-30X\", \"Typ\": \"Roland FP-30X\", \"Cena EUR\": 799.0, \"Sklad\": 4}, {\"Produkt\": \"Fender Stratocaster\", \"Typ\": \"Fender Stratocaster\", \"Cena EUR\": 1199.0, \"Sklad\": 2}]",
+        "score": null,
+        "id": "S1"
+      },
+      {
+        "source": "OWL:p_acoustic",
+        "text": "Demo akustická gitara | cena: 159; je modelový údaj: true; kód produktu: P_ACOUSTIC; mena: EUR; má značku: Demo Music; názov: Demo akustická gitara; patrí do kategórie: Gitary; popis produktu: Akustická gitara s oceľovými strunami.; počet na sklade: 5; počet strún: 6; prichádzajúci vzťah je kompatibilný s od Demo oceľové struny; type: akustická gitara; vhodný pre: Začiatočník",
+        "score": 0.5510939955711365,
+        "id": "S2"
+      },
+      {
+        "source": "OWL:Gitara",
+        "text": "gitara; nadradené triedy: strunový nástroj",
+        "score": 0.5485444068908691,
+        "id": "S3"
+      },
+      {
+        "source": "OWL:p_c40",
+        "text": "Yamaha C40 | cena: 89; je modelový údaj: true; krajina pôvodu: Indonézia; kód produktu: P_C40; mena: EUR; má značku: Yamaha; názov: Yamaha C40; patrí do kategórie: Gitary; popis produktu: Klasická gitara s nylonovými strunami.; počet na sklade: 8; počet strún: 6; prichádzajúci vzťah je kompatibilný s od Demo chromatická ladička; prichádzajúci vzťah je kompatibilný s od Demo nylonové struny; prichádzajúci vzťah je kompatibilný s od Demo puzdro na klasickú gitaru; prichádzajúci vzťah je recenziou produktu od Modelová recenzia C40; prichádzajúci vzťah odkazuje na produkt od položka 001; type: Yamaha C40; vhodný na žáner: Klasická hudba; vhodný pre: Začiatočník",
+        "score": 0.545822024345398,
+        "id": "S4"
+      },
+      {
+        "source": "OWL:p_nylon",
+        "text": "Demo nylonové struny | cena: 9; je kompatibilný s: Yamaha C40; je modelový údaj: true; kód produktu: P_NYLON; mena: EUR; má materiál: Nylon; má značku: Demo Music; názov: Demo nylonové struny; patrí do kategórie: Príslušenstvo; popis produktu: Súprava pre klasickú gitaru.; počet na sklade: 20; type: nylonové struny; vhodný pre: Začiatočník",
+        "score": 0.5426225066184998,
+        "id": "S5"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-02T11:17:52",
+    "question": "Odporuč mi gitaru do 100 eur, vhodné struny a vysvetli, ako sa mám o gitaru správne starať.",
+    "mode": "Iba PDF",
+    "provider": "Gemini API",
+    "model": "gemini-3.5-flash-lite",
+    "answer": "Poskytnuté zdroje neobsahujú žiadne informácie o gitarách do 100 eur ani o vhodných strunách, takže túto časť otázky nie je možné zodpovedať [S1, S2, S3, S4].\n\nNa základe poskytnutých zdrojov sa o gitaru treba starať nasledovne:\n* **Čistenie:** Nástroj čistite mäkkou a suchou handričkou [S3]. Struny, krk a kobylku utierajte pravidelne handričkou bez vlákien [S4]. Na lakované povrchy používajte politúru schválenú spoločnosťou Fender a kovové časti utierajte dočista mäkkou, suchou leštiacou handričkou [S4]. Zabráňte pôsobeniu nečistôt, prachu, potu, kožného mazu, dymu a iných škodlivín, ktoré môžu predčasne starnúť povrchovú úpravu a hardware [S4].\n* **Hydratácia hmatníka:** Hmatníky z neošetreného palisandru (rosewood), ebenu a pau ferro môžu vysychat, preto ich periodicky hydratujte citrónovým olejom, prevareným ľanovým olejom alebo iným drevným/nábytkovým olejom na báze bez silikónu [S4]. Olej naneste handričkou bez vlákien, vtrite, nechajte vsiaknuť, utrite prebytok a nechajte uschnúť (olej nepatrí na lakované povrchy ani na javorové hmatníky) [S4].\n* **Dotiahnutie dielov:** Gombíky remňa sa môžu uvoľniť, preto ich pravidelne kontrolujte a doťahujte pomocou štandardného skrutkovača s krížovou hlavou (Phillips) [S4].\n* **Zaobchádzanie:** S nástrojom zaobchádzajte opatrne, neobracajte ho a nehádžte ním, aby nedošlo k jeho poškodeniu, pádu alebo k zraneniu osôb v blízkosti v dôsledku odopnutia remňa [S3]. Pri výmene alebo nastavovaní strún neumiestňujte tvár blízko k nástroju a po výmene odstrihnite zvyšné konce strún, pretože sú ostré [S3].",
+    "generation_s": 3.02,
+    "retrieval_s": 3.18,
+    "sources": [
+      {
+        "source": "PDF:3675-WoodSteel-Product-Guide-2023.pdf, str. 28, úryvok 1",
+        "text": "100 100 SERIES Designed to produce rich acoustic tone at an accessible price, the 100 Series combines great value and signature Taylor craftsmanship. Every 100 Series guitar boasts a solid spruce top that serves up bold, assertive acoustic tone with strong projection, clarity between notes, and a dynamic response, making these models a fit with strummers, flatpickers and fingerpickers alike. A slightly narrower fretboard makes these guitars feel comfortable and inviting for every skill level, and onboard ES2 electronics let you plug in and play on the fly. With Grand Auditorium and Dreadnought models available — including the popular 12-string 150e — the 100 Series delivers everything a developing player could need and robust tone to satisfy seasoned musicians. Available Models 110e | 114e | 114ce | 150e Specifications Back/Sides: Layered Walnut Top: Sitka Spruce Finish: Matte Rosette: Three-Ring White Fretboard Inlay: Italian Acrylic 4mm Dots Body Edge Treatment: Black Binding 114e 28 www.taylorguitars.comTaylor Guitars Product Guide",
+        "score": 0.6206330060958862,
+        "id": "S1"
+      },
+      {
+        "source": "PDF:leg_gtr_2013_Fender_Electric_Guitars_Owners_Manual_(English).pdf, str. 21, úryvok 1",
+        "text": "ELECTRIC GUITAR SET-UP To put your guitar in top playing shape, follow the five steps presented here. First, you’ll need the right tools: • Set of automotive feeler gauges (.002-.025) • 6” ruler (with 1/64” increments) and tape measure • Set of Allen wrenches • Phillips head screwdriver • Electronic tuner • Wire cutters • String winder • Light machine oil (3-in-1, model train or gun oil) • Polish and cloth • Capo Note: The following factory specifications are median specs and are meant only as guidelines. They should not be taken as hard-and-fast rules. If you prefer slightly higher or lower action, adjust it as you like, but please be aware that higher action will make the instrument physically more difficult to play, while lower action may result in excessive fret buzz, depending on your technique or playing style. 21",
+        "score": 0.6170543432235718,
+        "id": "S2"
+      },
+      {
+        "source": "PDF:AG General Owner's Manual_1407.pdf, str. 1, úryvok 16",
+        "text": "● Do not treat the instrument in a rough manner such as swinging it about, etc. The strap on the guitar may detach causing unexpected accidents such as the instrument dropping, etc., or injuring persons close by. ● Do not place your face close to the instrument when changing or adjusting the strings. Strings may suddenly break causing injuries to eyes, etc. It can be the cause other unex- pected injuries as well. ● After changing the strings, cut off the leftover string ends. String ends are sharp and can cause injuries. ● Clean the instrument with a soft, dry cloth. And when cleaning the headstock, be careful not to injure yourself on the sharp string ends. ● Si vous utilisez une sangle, assurez-vous qu’elle est soigneusement fixée à la guitare. ● Traitez l’instrument avec soin, ne le balancez pas de droite ni de gauche, etc. En effet, la sangle pourrait alors se détacher et l’instrument pourrait heurter un objet, tom- ber ou blesser une personne, etc. ● Ne placez pas votre visage près de l’instrument lorsque vous réglez ou",
+        "score": 0.5944008827209473,
+        "id": "S3"
+      },
+      {
+        "source": "PDF:leg_gtr_2013_Fender_Electric_Guitars_Owners_Manual_(English).pdf, str. 27, úryvok 1",
+        "text": "CARE AND MAINTENANCE Your Fender® guitar is precisely crafted to give you years of satisfaction and enjoyment. Occasional routine maintenance will go a long way toward keeping it looking, sounding and playing great for many years. Several helpful tips are listed here: Keep it clean. Dirt, dust, sweat, skin oil, smoke and other pollutants can prematurely age your bass’s finish and hardware. Wipe the strings, neck and bridge often with a lint-free cloth regularly. Use Fender-approved polish on the finished surfaces, and wipe metal parts clean with a soft, dry polishing cloth (visit the Accesories section of fender.com for recommendations). Oil the fingerboard. The natural oils in unfinished rosewood, ebony and pau ferro fingerboards can dry out. Keep these fingerboards beautiful by periodically hydrating them with lemon oil, boiled linseed oil or other non silicone-based wood/furniture oil. Apply with a lint-free cloth, rub in, let soak, wipe off excess and let dry. And remember—no oil on finished surfaces (including maple fingerboards). Tighten the strap buttons. They do loosen sometimes. Use a standard Phillips head screwdriver to periodically check and tighten",
+        "score": 0.5919578075408936,
+        "id": "S4"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-02T11:17:56",
+    "question": "Odporuč mi gitaru do 100 eur, vhodné struny a vysvetli, ako sa mám o gitaru správne starať.",
+    "mode": "Bez RAG",
+    "provider": "Gemini API",
+    "model": "gemini-3.5-flash-lite",
+    "answer": "Tu sú odporúčania pre začiatočníka, ktorý hľadá lacnú gitaru, vhodné struny a základnú starostlivosť.\n\n### 1. Gitara do 100 eur\nV cenovej kategórii do 100 eur je výber nových gitár veľmi obmedzený a kvalita býva kolísavá. Najlepšie urobíš, ak siahneš po overených značkách pre začiatočníkov, ktoré ponúkajú aspoň aký- taký štandard ladenia a spracovania:\n\n*   **Akustická/Klasická gitara:** Značka **Yamaha** (napr. séria C40 pre nylonové struny) alebo **Fender/Squier** (séria SA-105), **Ortega** alebo **Stagg**. \n*   *Poznámka:* Za 100 eur takmer určite nekúpiš kvalitnú elektrickú gitaru (kde treba pripočítať aj cenu komba a kábla), preto sa odporúča začať s akustickou alebo klasickou gitarou.\n\n### 2. Vhodné struny\nVýber strun závisí od typu gitary, ktorú si vyberieš:\n\n*   **Pre klasickú gitaru (s nylonovými strunami):** Nylonové struny sú mäkšie na prsty a ideálne pre úplných začiatočníkov. \n    *   *Odporúčanie:* **D'Addario EJ27N** (klasické študentské struny) alebo **Savarez**.\n*   **Pre akustickú gitaru (s kovovými strunami):** Kovové struny majú hlasnejší a jasnejší zvuk, ale zo začiatku viac bolia prsty, kým si zvykneš.\n    *   *Odporúčanie:* Hrúbka **10-47** (označenie *Custom Light* alebo *Extra Light*) – sú tenšie, takže sa na nich ľahšie hrá. Značka napr. **D'Addario 80/20 Bronze** alebo **Ernie Ball**.\n\n### 3. Ako sa správne starať o gitaru\nStarostlivosť o gitaru nie je zložitá, ale predĺži jej životnosť a zabezpečí dobrý zvuk:\n\n*   **Teplota a vlhkosť:** Gitara je z dreva a reaguje na prostredie. Nevystavuj ju priamemu slnku, blízkosti radiátorov ani veľkým výkyvom teplôt. Ideálna vlhkosť v miestnosti je 40 – 60 %. V zime (keď sa kúri) hrozí presušenie dreva a praskanie, v lete zas prílišná vlhkosť.\n*   **Skladovanie:** Ak na nej práve nehraješ, ulož ju do stojanu alebo do puzdra. Nenechávaj ju len tak opretú o stenu, odkiaľ môže spadnúť.\n*   **Čistenie po hraní:** Po každom hraní utri struny aj hmatník suchou handričkou (ideálne z mikrovlákna). Odstrániš tak pot a mastnotu z prstov, čo zabráni rýchlemu hrdzaveniu strún.\n*   **Ladenie:** Pokiaľ na gitare dlhšie nehraješ, je dobré struny mierne povoliť, ale pre bežného hráča stačí ladiť pred každým hraním.\n*   **Výmena strún:** Struny meň, keď začnú byť matné, strácajú ladenie alebo začnú hrdzavieť (zvyčajne po niekoľkých mesiacoch, podľa intenzity hrania).",
+    "generation_s": 4.48,
+    "retrieval_s": 0,
+    "sources": []
+  },
+  {
+    "time": "2026-12-02T11:46:11",
+    "question": "Odporuč mi gitaru do 100 eur.",
+    "mode": "OWL + PDF",
+    "provider": "Gemini API",
+    "model": "gemini-3.5-flash-lite",
+    "answer": "Na základe poskytnutých zdrojov vám do 100 eur môžem odporučiť nasledujúci model gitary:\n\n* **Yamaha C40** – Ide o klasickú gitaru s nylonovými strunami [S2], ktorá stojí 89 EUR (respektive 89) [S1, S2]. Je vhodná pre začiatočníkov [S2], má 6 strún [S2] a krajinou jej pôvodu je Indonézia [S2].\n\nIné gitary v poskytnutých zdrojoch stoja viac ako 100 eur (napr. Demo akustická gitara stojí 159 EUR) [S1].",
+    "generation_s": 2.65,
+    "retrieval_s": 9.61,
+    "sources": [
+      {
+        "source": "OWL:katalóg (SPARQL)",
+        "text": "[{\"Produkt\": \"Demo nylonové struny\", \"Typ\": \"nylonové struny\", \"Cena EUR\": 9.0, \"Sklad\": 20}, {\"Produkt\": \"Demo oceľové struny\", \"Typ\": \"oceľové struny\", \"Cena EUR\": 12.0, \"Sklad\": 18}, {\"Produkt\": \"Demo chromatická ladička\", \"Typ\": \"ladička\", \"Cena EUR\": 15.0, \"Sklad\": 12}, {\"Produkt\": \"Demo sustain pedál\", \"Typ\": \"pedál\", \"Cena EUR\": 25.0, \"Sklad\": 8}, {\"Produkt\": \"Demo puzdro na klasickú gitaru\", \"Typ\": \"puzdro\", \"Cena EUR\": 29.0, \"Sklad\": 6}, {\"Produkt\": \"Demo štúdiové slúchadlá\", \"Typ\": \"slúchadlá\", \"Cena EUR\": 59.0, \"Sklad\": 7}, {\"Produkt\": \"Demo dynamický mikrofón\", \"Typ\": \"dynamický mikrofón\", \"Cena EUR\": 69.0, \"Sklad\": 9}, {\"Produkt\": \"Demo cajon\", \"Typ\": \"cajón\", \"Cena EUR\": 79.0, \"Sklad\": 0}, {\"Produkt\": \"Yamaha C40\", \"Typ\": \"Yamaha C40\", \"Cena EUR\": 89.0, \"Sklad\": 8}, {\"Produkt\": \"Demo MIDI klaviatúra\", \"Typ\": \"MIDI kontrolér\", \"Cena EUR\": 109.0, \"Sklad\": 5}, {\"Produkt\": \"Demo USB zvuková karta\", \"Typ\": \"zvuková karta\", \"Cena EUR\": 129.0, \"Sklad\": 4}, {\"Produkt\": \"Demo gitarový zosilňovač\", \"Typ\": \"zosilňovač\", \"Cena EUR\": 149.0, \"Sklad\": 3}, {\"Produkt\": \"Demo akustická gitara\", \"Typ\": \"akustická gitara\", \"Cena EUR\": 159.0, \"Sklad\": 5}, {\"Produkt\": \"Demo priečna flauta\", \"Typ\": \"flauta\", \"Cena EUR\": 199.0, \"Sklad\": 3}, {\"Produkt\": \"Demo basgitara\", \"Typ\": \"basová gitara\", \"Cena EUR\": 249.0, \"Sklad\": 3}, {\"Produkt\": \"Demo elektronické bicie\", \"Typ\": \"elektronické bicie\", \"Cena EUR\": 499.0, \"Sklad\": 2}, {\"Produkt\": \"Roland FP-30X\", \"Typ\": \"Roland FP-30X\", \"Cena EUR\": 799.0, \"Sklad\": 4}, {\"Produkt\": \"Fender Stratocaster\", \"Typ\": \"Fender Stratocaster\", \"Cena EUR\": 1199.0, \"Sklad\": 2}]",
+        "score": null,
+        "id": "S1"
+      },
+      {
+        "source": "OWL:p_c40",
+        "text": "Yamaha C40 | cena: 89; je modelový údaj: true; krajina pôvodu: Indonézia; kód produktu: P_C40; mena: EUR; má značku: Yamaha; názov: Yamaha C40; patrí do kategórie: Gitary; popis produktu: Klasická gitara s nylonovými strunami.; počet na sklade: 8; počet strún: 6; prichádzajúci vzťah je kompatibilný s od Demo chromatická ladička; prichádzajúci vzťah je kompatibilný s od Demo nylonové struny; prichádzajúci vzťah je kompatibilný s od Demo puzdro na klasickú gitaru; prichádzajúci vzťah je recenziou produktu od Modelová recenzia C40; prichádzajúci vzťah odkazuje na produkt od položka 001; type: Yamaha C40; vhodný na žáner: Klasická hudba; vhodný pre: Začiatočník",
+        "score": 0.5625905990600586,
+        "id": "S2"
+      },
+      {
+        "source": "OWL:p_amp",
+        "text": "Demo gitarový zosilňovač | cena: 149; je modelový údaj: true; kód produktu: P_AMP; mena: EUR; má značku: Demo Music; názov: Demo gitarový zosilňovač; patrí do kategórie: Audio; popis produktu: Zosilňovač elektrickej gitary.; počet na sklade: 3; type: zosilňovač; vhodný pre: Začiatočník",
+        "score": 0.5556089878082275,
+        "id": "S3"
+      },
+      {
+        "source": "OWL:p_acoustic",
+        "text": "Demo akustická gitara | cena: 159; je modelový údaj: true; kód produktu: P_ACOUSTIC; mena: EUR; má značku: Demo Music; názov: Demo akustická gitara; patrí do kategórie: Gitary; popis produktu: Akustická gitara s oceľovými strunami.; počet na sklade: 5; počet strún: 6; prichádzajúci vzťah je kompatibilný s od Demo oceľové struny; type: akustická gitara; vhodný pre: Začiatočník",
+        "score": 0.553492546081543,
+        "id": "S4"
+      },
+      {
+        "source": "OWL:ElektrickaGitara",
+        "text": "elektrická gitara; nadradené triedy: gitara",
+        "score": 0.5445828437805176,
+        "id": "S5"
+      },
+      {
+        "source": "PDF:3675-WoodSteel-Product-Guide-2023.pdf, str. 28, úryvok 1",
+        "text": "100 100 SERIES Designed to produce rich acoustic tone at an accessible price, the 100 Series combines great value and signature Taylor craftsmanship. Every 100 Series guitar boasts a solid spruce top that serves up bold, assertive acoustic tone with strong projection, clarity between notes, and a dynamic response, making these models a fit with strummers, flatpickers and fingerpickers alike. A slightly narrower fretboard makes these guitars feel comfortable and inviting for every skill level, and onboard ES2 electronics let you plug in and play on the fly. With Grand Auditorium and Dreadnought models available — including the popular 12-string 150e — the 100 Series delivers everything a developing player could need and robust tone to satisfy seasoned musicians. Available Models 110e | 114e | 114ce | 150e Specifications Back/Sides: Layered Walnut Top: Sitka Spruce Finish: Matte Rosette: Three-Ring White Fretboard Inlay: Italian Acrylic 4mm Dots Body Edge Treatment: Black Binding 114e 28 www.taylorguitars.comTaylor Guitars Product Guide",
+        "score": 0.6299192309379578,
+        "id": "S6"
+      },
+      {
+        "source": "PDF:10_SymptomsofaDryGuitar.pdf, str. 2, úryvok 3",
+        "text": "people. The relative humidity within your store will vary from area to area, accord- ing to changes in temperature. If you have high ceilings, do not display your solid-wood acoustic guitars up there, where heat accumulates. Instead, put them lower, where the temperature is more normal. Keeping them away from outside doors will help protect them from the drying effects of weather. There are inexpensive ways to de-stratify the temperature layers in your building. Feel free to call us for advice on this matter. One final note: Please instruct your customers to store their guitars in their cases. The case will protect the guitar from most of the ravages of low humidity. Copyright 2010 Taylor Guitars. All Rights Reserved. 1980 Gi l l e s p i e Wa y • el Ca j o n , Ca 92020-1096 • 800-943-6782 1 7 3 4 5 2 A dry guitar can exhibit some or all of the following symptoms: 1. Low action. Strings are very close to the fret- board. 2. Hump on fretboard where neck joins body. 3. On",
+        "score": 0.5753343105316162,
+        "id": "S7"
+      },
+      {
+        "source": "PDF:leg_gtr_2013_Fender_Electric_Guitars_Owners_Manual_(English).pdf, str. 21, úryvok 1",
+        "text": "ELECTRIC GUITAR SET-UP To put your guitar in top playing shape, follow the five steps presented here. First, you’ll need the right tools: • Set of automotive feeler gauges (.002-.025) • 6” ruler (with 1/64” increments) and tape measure • Set of Allen wrenches • Phillips head screwdriver • Electronic tuner • Wire cutters • String winder • Light machine oil (3-in-1, model train or gun oil) • Polish and cloth • Capo Note: The following factory specifications are median specs and are meant only as guidelines. They should not be taken as hard-and-fast rules. If you prefer slightly higher or lower action, adjust it as you like, but please be aware that higher action will make the instrument physically more difficult to play, while lower action may result in excessive fret buzz, depending on your technique or playing style. 21",
+        "score": 0.5551538467407227,
+        "id": "S8"
+      },
+      {
+        "source": "PDF:3675-WoodSteel-Product-Guide-2023.pdf, str. 2, úryvok 1",
+        "text": "H Hello! Thanks for your interest in the Taylor guitar line. We created this guitar guide with one overarching goal: to help you find a guitar that fits your needs and inspires you to play. With so many brands, models and price points to choose from, how do you find the right guitar? That’s what our guide is for. Whether you’re a beginner or a sea- soned player, in the pages ahead, we’ll share helpful tips on what qualities to look for in an acoustic guitar. We’ll explain how our different acoustic body styles and the woods used for them help create the musical personality of a guitar. We’ll also walk you through the framework of our guitar line. But ultimately, nothing beats the experience of seeing, holding and playing a guitar in person — of paying atten- tion to how it feels and sounds in your hands, and how it invites you to express yourself musically. So we highly encourage you to play and compare different Taylor mod- els at your favorite Taylor dealer. And don’t be shy about",
+        "score": 0.552826464176178,
+        "id": "S9"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-02T11:46:13",
+    "question": "Odporuč mi gitaru do 100 eur.",
+    "mode": "Iba OWL",
+    "provider": "Gemini API",
+    "model": "gemini-3.5-flash-lite",
+    "answer": "Na základe poskytnutých zdrojov vám odporúčam gitaru **Yamaha C40**, ktorej cena je 89 EUR [S1, S2]. Je to klasická gitara s nylonovými strunami, vhodná pre začiatočníkov a pre žáner klasická hudba [S2]. Na sklade je v počte 8 kusov [S1, S2].",
+    "generation_s": 1.65,
+    "retrieval_s": 9.61,
+    "sources": [
+      {
+        "source": "OWL:katalóg (SPARQL)",
+        "text": "[{\"Produkt\": \"Demo nylonové struny\", \"Typ\": \"nylonové struny\", \"Cena EUR\": 9.0, \"Sklad\": 20}, {\"Produkt\": \"Demo oceľové struny\", \"Typ\": \"oceľové struny\", \"Cena EUR\": 12.0, \"Sklad\": 18}, {\"Produkt\": \"Demo chromatická ladička\", \"Typ\": \"ladička\", \"Cena EUR\": 15.0, \"Sklad\": 12}, {\"Produkt\": \"Demo sustain pedál\", \"Typ\": \"pedál\", \"Cena EUR\": 25.0, \"Sklad\": 8}, {\"Produkt\": \"Demo puzdro na klasickú gitaru\", \"Typ\": \"puzdro\", \"Cena EUR\": 29.0, \"Sklad\": 6}, {\"Produkt\": \"Demo štúdiové slúchadlá\", \"Typ\": \"slúchadlá\", \"Cena EUR\": 59.0, \"Sklad\": 7}, {\"Produkt\": \"Demo dynamický mikrofón\", \"Typ\": \"dynamický mikrofón\", \"Cena EUR\": 69.0, \"Sklad\": 9}, {\"Produkt\": \"Demo cajon\", \"Typ\": \"cajón\", \"Cena EUR\": 79.0, \"Sklad\": 0}, {\"Produkt\": \"Yamaha C40\", \"Typ\": \"Yamaha C40\", \"Cena EUR\": 89.0, \"Sklad\": 8}, {\"Produkt\": \"Demo MIDI klaviatúra\", \"Typ\": \"MIDI kontrolér\", \"Cena EUR\": 109.0, \"Sklad\": 5}, {\"Produkt\": \"Demo USB zvuková karta\", \"Typ\": \"zvuková karta\", \"Cena EUR\": 129.0, \"Sklad\": 4}, {\"Produkt\": \"Demo gitarový zosilňovač\", \"Typ\": \"zosilňovač\", \"Cena EUR\": 149.0, \"Sklad\": 3}, {\"Produkt\": \"Demo akustická gitara\", \"Typ\": \"akustická gitara\", \"Cena EUR\": 159.0, \"Sklad\": 5}, {\"Produkt\": \"Demo priečna flauta\", \"Typ\": \"flauta\", \"Cena EUR\": 199.0, \"Sklad\": 3}, {\"Produkt\": \"Demo basgitara\", \"Typ\": \"basová gitara\", \"Cena EUR\": 249.0, \"Sklad\": 3}, {\"Produkt\": \"Demo elektronické bicie\", \"Typ\": \"elektronické bicie\", \"Cena EUR\": 499.0, \"Sklad\": 2}, {\"Produkt\": \"Roland FP-30X\", \"Typ\": \"Roland FP-30X\", \"Cena EUR\": 799.0, \"Sklad\": 4}, {\"Produkt\": \"Fender Stratocaster\", \"Typ\": \"Fender Stratocaster\", \"Cena EUR\": 1199.0, \"Sklad\": 2}]",
+        "score": null,
+        "id": "S1"
+      },
+      {
+        "source": "OWL:p_c40",
+        "text": "Yamaha C40 | cena: 89; je modelový údaj: true; krajina pôvodu: Indonézia; kód produktu: P_C40; mena: EUR; má značku: Yamaha; názov: Yamaha C40; patrí do kategórie: Gitary; popis produktu: Klasická gitara s nylonovými strunami.; počet na sklade: 8; počet strún: 6; prichádzajúci vzťah je kompatibilný s od Demo chromatická ladička; prichádzajúci vzťah je kompatibilný s od Demo nylonové struny; prichádzajúci vzťah je kompatibilný s od Demo puzdro na klasickú gitaru; prichádzajúci vzťah je recenziou produktu od Modelová recenzia C40; prichádzajúci vzťah odkazuje na produkt od položka 001; type: Yamaha C40; vhodný na žáner: Klasická hudba; vhodný pre: Začiatočník",
+        "score": 0.5625905990600586,
+        "id": "S2"
+      },
+      {
+        "source": "OWL:p_amp",
+        "text": "Demo gitarový zosilňovač | cena: 149; je modelový údaj: true; kód produktu: P_AMP; mena: EUR; má značku: Demo Music; názov: Demo gitarový zosilňovač; patrí do kategórie: Audio; popis produktu: Zosilňovač elektrickej gitary.; počet na sklade: 3; type: zosilňovač; vhodný pre: Začiatočník",
+        "score": 0.5556089878082275,
+        "id": "S3"
+      },
+      {
+        "source": "OWL:p_acoustic",
+        "text": "Demo akustická gitara | cena: 159; je modelový údaj: true; kód produktu: P_ACOUSTIC; mena: EUR; má značku: Demo Music; názov: Demo akustická gitara; patrí do kategórie: Gitary; popis produktu: Akustická gitara s oceľovými strunami.; počet na sklade: 5; počet strún: 6; prichádzajúci vzťah je kompatibilný s od Demo oceľové struny; type: akustická gitara; vhodný pre: Začiatočník",
+        "score": 0.553492546081543,
+        "id": "S4"
+      },
+      {
+        "source": "OWL:ElektrickaGitara",
+        "text": "elektrická gitara; nadradené triedy: gitara",
+        "score": 0.5445828437805176,
+        "id": "S5"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-02T11:46:14",
+    "question": "Odporuč mi gitaru do 100 eur.",
+    "mode": "Iba PDF",
+    "provider": "Gemini API",
+    "model": "gemini-3.5-flash-lite",
+    "answer": "Poskytnuté zdroje neobsahujú žiadne informácie o gitarách do 100 eur, preto vám na základe dostupných údajov nedokážem takúto gitaru odporučiť.",
+    "generation_s": 1.35,
+    "retrieval_s": 9.61,
+    "sources": [
+      {
+        "source": "PDF:3675-WoodSteel-Product-Guide-2023.pdf, str. 28, úryvok 1",
+        "text": "100 100 SERIES Designed to produce rich acoustic tone at an accessible price, the 100 Series combines great value and signature Taylor craftsmanship. Every 100 Series guitar boasts a solid spruce top that serves up bold, assertive acoustic tone with strong projection, clarity between notes, and a dynamic response, making these models a fit with strummers, flatpickers and fingerpickers alike. A slightly narrower fretboard makes these guitars feel comfortable and inviting for every skill level, and onboard ES2 electronics let you plug in and play on the fly. With Grand Auditorium and Dreadnought models available — including the popular 12-string 150e — the 100 Series delivers everything a developing player could need and robust tone to satisfy seasoned musicians. Available Models 110e | 114e | 114ce | 150e Specifications Back/Sides: Layered Walnut Top: Sitka Spruce Finish: Matte Rosette: Three-Ring White Fretboard Inlay: Italian Acrylic 4mm Dots Body Edge Treatment: Black Binding 114e 28 www.taylorguitars.comTaylor Guitars Product Guide",
+        "score": 0.6299192309379578,
+        "id": "S1"
+      },
+      {
+        "source": "PDF:10_SymptomsofaDryGuitar.pdf, str. 2, úryvok 3",
+        "text": "people. The relative humidity within your store will vary from area to area, accord- ing to changes in temperature. If you have high ceilings, do not display your solid-wood acoustic guitars up there, where heat accumulates. Instead, put them lower, where the temperature is more normal. Keeping them away from outside doors will help protect them from the drying effects of weather. There are inexpensive ways to de-stratify the temperature layers in your building. Feel free to call us for advice on this matter. One final note: Please instruct your customers to store their guitars in their cases. The case will protect the guitar from most of the ravages of low humidity. Copyright 2010 Taylor Guitars. All Rights Reserved. 1980 Gi l l e s p i e Wa y • el Ca j o n , Ca 92020-1096 • 800-943-6782 1 7 3 4 5 2 A dry guitar can exhibit some or all of the following symptoms: 1. Low action. Strings are very close to the fret- board. 2. Hump on fretboard where neck joins body. 3. On",
+        "score": 0.5753343105316162,
+        "id": "S2"
+      },
+      {
+        "source": "PDF:leg_gtr_2013_Fender_Electric_Guitars_Owners_Manual_(English).pdf, str. 21, úryvok 1",
+        "text": "ELECTRIC GUITAR SET-UP To put your guitar in top playing shape, follow the five steps presented here. First, you’ll need the right tools: • Set of automotive feeler gauges (.002-.025) • 6” ruler (with 1/64” increments) and tape measure • Set of Allen wrenches • Phillips head screwdriver • Electronic tuner • Wire cutters • String winder • Light machine oil (3-in-1, model train or gun oil) • Polish and cloth • Capo Note: The following factory specifications are median specs and are meant only as guidelines. They should not be taken as hard-and-fast rules. If you prefer slightly higher or lower action, adjust it as you like, but please be aware that higher action will make the instrument physically more difficult to play, while lower action may result in excessive fret buzz, depending on your technique or playing style. 21",
+        "score": 0.5551538467407227,
+        "id": "S3"
+      },
+      {
+        "source": "PDF:3675-WoodSteel-Product-Guide-2023.pdf, str. 2, úryvok 1",
+        "text": "H Hello! Thanks for your interest in the Taylor guitar line. We created this guitar guide with one overarching goal: to help you find a guitar that fits your needs and inspires you to play. With so many brands, models and price points to choose from, how do you find the right guitar? That’s what our guide is for. Whether you’re a beginner or a sea- soned player, in the pages ahead, we’ll share helpful tips on what qualities to look for in an acoustic guitar. We’ll explain how our different acoustic body styles and the woods used for them help create the musical personality of a guitar. We’ll also walk you through the framework of our guitar line. But ultimately, nothing beats the experience of seeing, holding and playing a guitar in person — of paying atten- tion to how it feels and sounds in your hands, and how it invites you to express yourself musically. So we highly encourage you to play and compare different Taylor mod- els at your favorite Taylor dealer. And don’t be shy about",
+        "score": 0.552826464176178,
+        "id": "S4"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-02T11:46:18",
+    "question": "Odporuč mi gitaru do 100 eur.",
+    "mode": "Bez RAG",
+    "provider": "Gemini API",
+    "model": "gemini-3.5-flash-lite",
+    "answer": "Keďže rozpočet do 100 eur je pre novú gitaru mimoriadne nízky, je veľmi ťažké nájsť nástroj, ktorý by sa dal dobre naladiť a pohodlne na ňom hrať. Väčšia časť gitár v tejto cene sú nekvalitné hračky (často označované ako „preglejkové klince“), ktoré rýchlo ladia a môžu ťa od hrania odradiť.\n\nAk predsa len hľadáš niečo v tejto cenovej kategórii, odporúčam:\n\n1. **Bazár (najlepšia voľba):** Skús pozrieť stránky ako Bazoš. Za 100 eur vieš v bazáre kúpiť používanú gitaru (napr. značky **Yamaha C40** pre klasickú gitaru alebo **Epiphone/Squier** pre akustiku/elektriku), ktorá nová stojí 150 až 200 eur a bude vovšeobecne oveľa hrateľnejšia.\n2. **Najlacnejšie nové modely (ak bazár neprichádza do úvahy):** \n   - **Yamaha C40** (klasická/španielska guitara s nylonovými strunami) – táto sa nová pohybuje mierne nad 100 eur (okolo 110–130 eur), ale je to absolútne minimum, čo sa dá označiť za hudobný nástroj pre začiatočníkov.\n\nIné konkrétne nové modely gitár do 100 eur, ktoré by stáli za to, aktuálne nepoznám a nechcem si ich vymýšľať. Ak máš možnosť našetriť aspoň 130–150 eur, výber sa výrazne rozšíri.",
+    "generation_s": 3.21,
+    "retrieval_s": 0,
+    "sources": []
+  },
+  {
+    "time": "2026-12-02T11:53:22",
+    "question": "Ake su symptomy suchej gitary?",
+    "mode": "OWL + PDF",
+    "provider": "Gemini API",
+    "model": "gemini-3.5-flash-lite",
+    "answer": "Na základe poskytnutých zdrojov môže suchá gitara (v dôsledku vystavenia nízkej vlhkosti) vykazovať niektoré alebo všetky nasledujúce symptómy:\n\n1. Nízky dohmat (Low action) – struny sú veľmi blízko hmatníka [S6, S7].\n2. Vydutie (hrb) na hmatníku v mieste, kde sa krk spája s telom [S6, S7].\n3. Pri krkoch typu NT, mierna medzera okolo predĺženia hmatníka [S6].\n4. Prepadnutá predná doska (top) naprieč rezonančnou doskou medzi kobylkou a hmatníkom [S6].\n5. Zadná strana gitary vyzerá veľmi plochá, keď je vysušená [S6].\n6. Ostré konce pražcov presahujú okraj hmatníka [S6].\n7. Rovina uhla krku na suchej gitare smeruje nad hornú časť kobylky (prípadne, ak nie je upravený krk a telo ešte nie je zvlhčené, kobylka stále sedí pod správnou rovinou uhla krku) [S6, S8].",
+    "generation_s": 2.56,
+    "retrieval_s": 7.94,
+    "sources": [
+      {
+        "source": "OWL:katalóg (SPARQL)",
+        "text": "[{\"Produkt\": \"Demo nylonové struny\", \"Typ\": \"nylonové struny\", \"Cena EUR\": 9.0, \"Sklad\": 20}, {\"Produkt\": \"Demo oceľové struny\", \"Typ\": \"oceľové struny\", \"Cena EUR\": 12.0, \"Sklad\": 18}, {\"Produkt\": \"Demo chromatická ladička\", \"Typ\": \"ladička\", \"Cena EUR\": 15.0, \"Sklad\": 12}, {\"Produkt\": \"Demo sustain pedál\", \"Typ\": \"pedál\", \"Cena EUR\": 25.0, \"Sklad\": 8}, {\"Produkt\": \"Demo puzdro na klasickú gitaru\", \"Typ\": \"puzdro\", \"Cena EUR\": 29.0, \"Sklad\": 6}, {\"Produkt\": \"Demo štúdiové slúchadlá\", \"Typ\": \"slúchadlá\", \"Cena EUR\": 59.0, \"Sklad\": 7}, {\"Produkt\": \"Demo dynamický mikrofón\", \"Typ\": \"dynamický mikrofón\", \"Cena EUR\": 69.0, \"Sklad\": 9}, {\"Produkt\": \"Demo cajon\", \"Typ\": \"cajón\", \"Cena EUR\": 79.0, \"Sklad\": 0}, {\"Produkt\": \"Yamaha C40\", \"Typ\": \"Yamaha C40\", \"Cena EUR\": 89.0, \"Sklad\": 8}, {\"Produkt\": \"Demo MIDI klaviatúra\", \"Typ\": \"MIDI kontrolér\", \"Cena EUR\": 109.0, \"Sklad\": 5}, {\"Produkt\": \"Demo USB zvuková karta\", \"Typ\": \"zvuková karta\", \"Cena EUR\": 129.0, \"Sklad\": 4}, {\"Produkt\": \"Demo gitarový zosilňovač\", \"Typ\": \"zosilňovač\", \"Cena EUR\": 149.0, \"Sklad\": 3}, {\"Produkt\": \"Demo akustická gitara\", \"Typ\": \"akustická gitara\", \"Cena EUR\": 159.0, \"Sklad\": 5}, {\"Produkt\": \"Demo priečna flauta\", \"Typ\": \"flauta\", \"Cena EUR\": 199.0, \"Sklad\": 3}, {\"Produkt\": \"Demo basgitara\", \"Typ\": \"basová gitara\", \"Cena EUR\": 249.0, \"Sklad\": 3}, {\"Produkt\": \"Demo elektronické bicie\", \"Typ\": \"elektronické bicie\", \"Cena EUR\": 499.0, \"Sklad\": 2}, {\"Produkt\": \"Roland FP-30X\", \"Typ\": \"Roland FP-30X\", \"Cena EUR\": 799.0, \"Sklad\": 4}, {\"Produkt\": \"Fender Stratocaster\", \"Typ\": \"Fender Stratocaster\", \"Cena EUR\": 1199.0, \"Sklad\": 2}]",
+        "score": null,
+        "id": "S1"
+      },
+      {
+        "source": "OWL:zaciatocnik",
+        "text": "Začiatočník | prichádzajúci vzťah vhodný pre od Demo akustická gitara; prichádzajúci vzťah vhodný pre od Demo basgitara; prichádzajúci vzťah vhodný pre od Demo cajon; prichádzajúci vzťah vhodný pre od Demo chromatická ladička; prichádzajúci vzťah vhodný pre od Demo dynamický mikrofón; prichádzajúci vzťah vhodný pre od Demo elektronické bicie; prichádzajúci vzťah vhodný pre od Demo gitarový zosilňovač; prichádzajúci vzťah vhodný pre od Demo nylonové struny; prichádzajúci vzťah vhodný pre od Demo priečna flauta; prichádzajúci vzťah vhodný pre od Demo puzdro na klasickú gitaru; prichádzajúci vzťah vhodný pre od Demo sustain pedál; prichádzajúci vzťah vhodný pre od Demo štúdiové slúchadlá; prichádzajúci vzťah vhodný pre od Roland FP-30X; prichádzajúci vzťah vhodný pre od Yamaha C40; type: úroveň hráča",
+        "score": 0.4729052782058716,
+        "id": "S2"
+      },
+      {
+        "source": "OWL:p_amp",
+        "text": "Demo gitarový zosilňovač | cena: 149; je modelový údaj: true; kód produktu: P_AMP; mena: EUR; má značku: Demo Music; názov: Demo gitarový zosilňovač; patrí do kategórie: Audio; popis produktu: Zosilňovač elektrickej gitary.; počet na sklade: 3; type: zosilňovač; vhodný pre: Začiatočník",
+        "score": 0.47127991914749146,
+        "id": "S3"
+      },
+      {
+        "source": "OWL:ElektrickaGitara",
+        "text": "elektrická gitara; nadradené triedy: gitara",
+        "score": 0.4711126387119293,
+        "id": "S4"
+      },
+      {
+        "source": "OWL:Gitara",
+        "text": "gitara; nadradené triedy: strunový nástroj",
+        "score": 0.46778416633605957,
+        "id": "S5"
+      },
+      {
+        "source": "PDF:10_SymptomsofaDryGuitar.pdf, str. 2, úryvok 4",
+        "text": "can exhibit some or all of the following symptoms: 1. Low action. Strings are very close to the fret- board. 2. Hump on fretboard where neck joins body. 3. On NT necks, a slight gap around the fretboard extension. 4. Sunken top across the soundboard between bridge and fingerboard. 5. Back of guitar looks very flat when it is dried out. 6. Sharp fret ends extend beyond the edge of fret- board. 7. The plane of the neck angle on a dry guitar hits above the top of the bridge. 6",
+        "score": 0.6732471585273743,
+        "id": "S6"
+      },
+      {
+        "source": "PDF:10_SymptomsofaDryGuitar.pdf, str. 2, úryvok 3",
+        "text": "people. The relative humidity within your store will vary from area to area, accord- ing to changes in temperature. If you have high ceilings, do not display your solid-wood acoustic guitars up there, where heat accumulates. Instead, put them lower, where the temperature is more normal. Keeping them away from outside doors will help protect them from the drying effects of weather. There are inexpensive ways to de-stratify the temperature layers in your building. Feel free to call us for advice on this matter. One final note: Please instruct your customers to store their guitars in their cases. The case will protect the guitar from most of the ravages of low humidity. Copyright 2010 Taylor Guitars. All Rights Reserved. 1980 Gi l l e s p i e Wa y • el Ca j o n , Ca 92020-1096 • 800-943-6782 1 7 3 4 5 2 A dry guitar can exhibit some or all of the following symptoms: 1. Low action. Strings are very close to the fret- board. 2. Hump on fretboard where neck joins body. 3. On",
+        "score": 0.630143940448761,
+        "id": "S7"
+      },
+      {
+        "source": "PDF:10_SymptomsofaDryGuitar.pdf, str. 1, úryvok 1",
+        "text": "TAYLOR GUITARS TECH SHEET/PAGE 1 O f 2 Symptoms of a Dry Guitar Photo 1. Dry guitar with an unadjusted neck. The guitar became “dry” due to exposure to low humidity. After weigh- ing it on a gram scale, we found its total “dry” weight to be 2,162 grams. It appears to have a defective neck. Photo 2. Dry guitar with the neck adjusted straight. However, because the guitar body has not been humidified yet, the bridge still sits below the correct plane of the neck angle. Notice how close the strings are to the fretboard. Re-humidifying the body will cause the top of the guitar body to swell, the bridge to rise, and ideally the string action will be back to factory specs. Photo 3. The same guitar properly humidified and with the truss rod correctly adjusted. A Dampit was installed inside the guitar, which was placed in its case for four days. The case was opened only to re-wet the Dampit. The guitar again was weighed on a gram scale. Its total weight now was 2,187 grams, indicating",
+        "score": 0.6003261208534241,
+        "id": "S8"
+      },
+      {
+        "source": "PDF:AG General Owner's Manual_1407.pdf, str. 1, úryvok 10",
+        "text": "relèvent de l’instru- mentiste, reportez-vous au mode d’emploi fourni. ● Lorsque vous jouez, soyez attentif au niveau sonore. En particulier le soir, tenez compte de la présence de vos voisins et veillez à ne pas les importuner. ● La rupture du manche est souvent le résultat d’un accident tel que la chute de la guitare ou d’un choc pendant le transport. Lorsque vous n’utilisez pas la guitare, posez-la sur un support solide et stable duquel elle ne peut pas tomber, ou rangez- la dans sa boîte. ● Soyez soigneux de l’instrument, ne le heurtez pas avec des objets, ne le laissez pas tomber, etc. Veillez également à ne pas exercer une force excessive sur les interrupteurs et les boutons de commande ou de réglage, etc. Tout cela peut se traduire par des dommages. ● Nettoyez l’instrument à l’aide d’un chiffon doux et sec. Veillez à ne vaporiser aucun insecticide à proximité de l’instrument. Dans le cas contraire, vous endommageriez la finition de l’instrument. ● Die Gitarre wurde vor der Auslieferung werkseitig vorschriftsmäßig eingestellt. Sollte eine Einstellung erforderlich sein, wenden Sie",
+        "score": 0.5709909200668335,
+        "id": "S9"
+      }
+    ]
+  },
+  {
+    "time": "2026-12-02T11:53:47",
+    "question": " Koľko stojí Yamaha C40?\n",
+    "mode": "OWL + PDF",
+    "provider": "Gemini API",
+    "model": "gemini-3.5-flash-lite",
+    "answer": "Yamaha C40 stojí 89 EUR [S1, S2].",
+    "generation_s": 1.22,
+    "retrieval_s": 2.72,
+    "sources": [
+      {
+        "source": "OWL:katalóg (SPARQL)",
+        "text": "[{\"Produkt\": \"Demo nylonové struny\", \"Typ\": \"nylonové struny\", \"Cena EUR\": 9.0, \"Sklad\": 20}, {\"Produkt\": \"Demo oceľové struny\", \"Typ\": \"oceľové struny\", \"Cena EUR\": 12.0, \"Sklad\": 18}, {\"Produkt\": \"Demo chromatická ladička\", \"Typ\": \"ladička\", \"Cena EUR\": 15.0, \"Sklad\": 12}, {\"Produkt\": \"Demo sustain pedál\", \"Typ\": \"pedál\", \"Cena EUR\": 25.0, \"Sklad\": 8}, {\"Produkt\": \"Demo puzdro na klasickú gitaru\", \"Typ\": \"puzdro\", \"Cena EUR\": 29.0, \"Sklad\": 6}, {\"Produkt\": \"Demo štúdiové slúchadlá\", \"Typ\": \"slúchadlá\", \"Cena EUR\": 59.0, \"Sklad\": 7}, {\"Produkt\": \"Demo dynamický mikrofón\", \"Typ\": \"dynamický mikrofón\", \"Cena EUR\": 69.0, \"Sklad\": 9}, {\"Produkt\": \"Demo cajon\", \"Typ\": \"cajón\", \"Cena EUR\": 79.0, \"Sklad\": 0}, {\"Produkt\": \"Yamaha C40\", \"Typ\": \"Yamaha C40\", \"Cena EUR\": 89.0, \"Sklad\": 8}, {\"Produkt\": \"Demo MIDI klaviatúra\", \"Typ\": \"MIDI kontrolér\", \"Cena EUR\": 109.0, \"Sklad\": 5}, {\"Produkt\": \"Demo USB zvuková karta\", \"Typ\": \"zvuková karta\", \"Cena EUR\": 129.0, \"Sklad\": 4}, {\"Produkt\": \"Demo gitarový zosilňovač\", \"Typ\": \"zosilňovač\", \"Cena EUR\": 149.0, \"Sklad\": 3}, {\"Produkt\": \"Demo akustická gitara\", \"Typ\": \"akustická gitara\", \"Cena EUR\": 159.0, \"Sklad\": 5}, {\"Produkt\": \"Demo priečna flauta\", \"Typ\": \"flauta\", \"Cena EUR\": 199.0, \"Sklad\": 3}, {\"Produkt\": \"Demo basgitara\", \"Typ\": \"basová gitara\", \"Cena EUR\": 249.0, \"Sklad\": 3}, {\"Produkt\": \"Demo elektronické bicie\", \"Typ\": \"elektronické bicie\", \"Cena EUR\": 499.0, \"Sklad\": 2}, {\"Produkt\": \"Roland FP-30X\", \"Typ\": \"Roland FP-30X\", \"Cena EUR\": 799.0, \"Sklad\": 4}, {\"Produkt\": \"Fender Stratocaster\", \"Typ\": \"Fender Stratocaster\", \"Cena EUR\": 1199.0, \"Sklad\": 2}]",
+        "score": null,
+        "id": "S1"
+      },
+      {
+        "source": "OWL:p_c40",
+        "text": "Yamaha C40 | cena: 89; je modelový údaj: true; krajina pôvodu: Indonézia; kód produktu: P_C40; mena: EUR; má značku: Yamaha; názov: Yamaha C40; patrí do kategórie: Gitary; popis produktu: Klasická gitara s nylonovými strunami.; počet na sklade: 8; počet strún: 6; prichádzajúci vzťah je kompatibilný s od Demo chromatická ladička; prichádzajúci vzťah je kompatibilný s od Demo nylonové struny; prichádzajúci vzťah je kompatibilný s od Demo puzdro na klasickú gitaru; prichádzajúci vzťah je recenziou produktu od Modelová recenzia C40; prichádzajúci vzťah odkazuje na produkt od položka 001; type: Yamaha C40; vhodný na žáner: Klasická hudba; vhodný pre: Začiatočník",
+        "score": 0.6976218223571777,
+        "id": "S2"
+      },
+      {
+        "source": "OWL:recenzia_001",
+        "text": "Modelová recenzia C40 | hodnotenie: 5; je recenziou produktu: Yamaha C40; napísal zákazník: zákazník 001; text recenzie: Ilustračná recenzia: vhodná na prvé cvičenia.; type: recenzia",
+        "score": 0.593379557132721,
+        "id": "S3"
+      },
+      {
+        "source": "OWL:Yamaha_C40",
+        "text": "Yamaha C40; nadradené triedy: akustická gitara",
+        "score": 0.5894535779953003,
+        "id": "S4"
+      },
+      {
+        "source": "OWL:yamaha",
+        "text": "Yamaha | prichádzajúci vzťah má značku od Yamaha C40; type: Yamaha",
+        "score": 0.5758417844772339,
+        "id": "S5"
+      },
+      {
+        "source": "PDF:KTN3_reference_eng02_W.pdf, str. 22, úryvok 3",
+        "text": "(W) x 248 (D) x 515 (H) mm 24-13/16 (W) x 9-13/16 (D) x 20-5/16 (H) inches Weight 19 kg 41 lbs 15 oz Accessories Startup Guide, Power cord, GA-FC sticker Options (sold separately) Footswitch: FS-5L, FS-6, FS-7 Expression pedal: EV-30, FV-500L, FV-500H, Roland EV-5 GA FOOT CONTROLLER (GA-FC, GA-FC EX) Bluetooth® Audio MIDI Dual Adaptor (Model: BT-DUAL) Amplifier Stand: BAS-1 * 0 dBu = 0.775 Vrms",
+        "score": 0.4535360336303711,
+        "id": "S6"
+      },
+      {
+        "source": "PDF:KTN3_reference_eng02_W.pdf, str. 23, úryvok 3",
+        "text": "(D) x 11-21/32 (H) inches Weight 12.4 kg 27 lbs 5.4 oz Accessories Startup Guide, Power cord, GA-FC sticker Options (sold separately) Footswitch: FS-5L, FS-6, FS-7 Expression pedal: EV-30, FV-500L, FV-500H, Roland EV-5 GA FOOT CONTROLLER (GA-FC, GA-FC EX) Bluetooth® Audio MIDI Dual Adaptor (Model: BT-DUAL) * 0 dBu = 0.775 Vrms",
+        "score": 0.45264020562171936,
+        "id": "S7"
+      },
+      {
+        "source": "PDF:FP-30X_eng02_W.pdf, str. 15, úryvok 1",
+        "text": "15 ° Main Specifications Roland FP-30X: Digital Piano Sound generator Piano Sound: SuperNATURAL Piano Keyboard 88 keys (PHA-4 Standard Keyboard: with Escapement and Ivory Feel) Power Supply AC Adaptor Power consumption 16 W (When using the included AC adaptor) * Approximate power consumption when playing the piano at medium volume: 4 W Power consumption when sound has not been played after power-on: 3 W Dimensions With music rest detached: 1,300 (W) x 284 (D) x 151 (H) mm 51-3/16 (W) x 11-3/16 (D) x 6 (H) inches With music rest and dedicated stand KSC-70: 1,300 (W) x 344 (D) x 931 (H) mm 51-3/16 (W) x 13-9/16 (D) x 36-11/16 (H) inches Weight 14.8 kg, 32 lbs 11 oz (with music rest) 23.0 kg, 50 lbs 12 oz (with KSC-70, KPD-70 and music rest) Accessories Owner’s Manual Leaflet “USING THE UNIT SAFELY” Music Rest AC Adaptor Power Cord (for connecting AC Adaptor) Pedal switch (DP-2) Options Dedicated stand: KSC-70 Dedicated pedal board: KPD-70 Keyboard stand: KS-10Z, KS-12, KS-20X Damper pedal: DP series Carrying Bag: CB-88RL, CB-76RL, CB-B88V2, SC-G76W3 Headphones *",
+        "score": 0.4435897469520569,
+        "id": "S8"
+      },
+      {
+        "source": "PDF:FP-10_eng03_W.pdf, str. 1, úryvok 2",
+        "text": "x 745 (H) mm 50-7/8 (W) x 13-9/16 (D) x 29-3/8 (H) inches Weight With music rest detached 12.6 kg 27 lbs 13 oz With music rest and dedicated stand KSCFP10 20.0 kg 44 lbs 2 oz Accessories Owner’s Manual, Music Rest, AC Adaptor, Power Cord (for connecting AC Adaptor), Pedal switch Options (Sold Separately) Dedicated Stand (KSCFP10), Keyboard Stand (KS-12, KS-20X, KS-10Z), Damper Pedal (DP-10), Carrying Bag (CB-88RL, CB-76RL), Headphones * This document explains the specifications of the product at the time that the document was issued. For the latest information, refer to the Roland website. Owner’s Manual (this document) Read this first. It explains the basic things you need to know in order to use the FP-10. Reference Manual (PDF Manual) This explains all the functions of the unit. It also contains “Troubleshooting” and “List of Internal Songs.” To obtain the PDF manual 1. Enter the following URL in your computer. http://www.roland.com/manuals/ 2. Choose “FP-10” as the product name. “Before using this unit, carefully read “USING THE UNIT SAFELY” and “IMPORTANT NOTES” (the leaflet “USING THE UNIT SAFELY”",
+        "score": 0.4435744881629944,
+        "id": "S9"
+      }
+    ]
+  }
+]

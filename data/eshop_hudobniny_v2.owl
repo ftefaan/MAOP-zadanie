@@ -1,0 +1,1459 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:eshop="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#jack">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#TypKonektora"/>
+    <rdfs:label xml:lang="sk">Jack 6,35 mm</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#p_nylon">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#NylonoveStruny"/>
+    <rdfs:label xml:lang="sk">Demo nylonové struny</rdfs:label>
+    <eshop:nazov>Demo nylonové struny</eshop:nazov>
+    <eshop:cena rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">9</eshop:cena>
+    <eshop:pocetNaSklade rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">20</eshop:pocetNaSklade>
+    <eshop:maZnacku rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zn_demo"/>
+    <eshop:patriDoKategorie rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#kat_prisl"/>
+    <eshop:vhodnyPre rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zaciatocnik"/>
+    <eshop:popis>Súprava pre klasickú gitaru.</eshop:popis>
+    <eshop:sku>P_NYLON</eshop:sku>
+    <eshop:mena>EUR</eshop:mena>
+    <eshop:jeModelovyUdaj rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</eshop:jeModelovyUdaj>
+    <eshop:maMaterial rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#nylon"/>
+    <eshop:jeKompatibilnyS rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#p_c40"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Trubka">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">trúbka</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#DychovyNastroj"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Kabel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">kábel</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Prislusenstvo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Prislusenstvo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">príslušenstvo</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#profesional">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#UrovenHraca"/>
+    <rdfs:label xml:lang="sk">Profesionál</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#pouzivaSposobDorucenia">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="sk">používa spôsob doručenia</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Dorucenie"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#SposobDorucenia"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#MixaznyPult">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">mixážny pult</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#AudioTechnika"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#KategoriaAudio">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">kategória audio</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Kategoria"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#p_amp">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Zosilnovac"/>
+    <rdfs:label xml:lang="sk">Demo gitarový zosilňovač</rdfs:label>
+    <eshop:nazov>Demo gitarový zosilňovač</eshop:nazov>
+    <eshop:cena rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">149</eshop:cena>
+    <eshop:pocetNaSklade rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</eshop:pocetNaSklade>
+    <eshop:maZnacku rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zn_demo"/>
+    <eshop:patriDoKategorie rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#kat_audio"/>
+    <eshop:vhodnyPre rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zaciatocnik"/>
+    <eshop:popis>Zosilňovač elektrickej gitary.</eshop:popis>
+    <eshop:sku>P_AMP</eshop:sku>
+    <eshop:mena>EUR</eshop:mena>
+    <eshop:jeModelovyUdaj rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</eshop:jeModelovyUdaj>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#pouzivaSposobPlatby">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="sk">používa spôsob platby</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Platba"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#SposobPlatby"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#osobne">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#SposobDorucenia"/>
+    <rdfs:label xml:lang="sk">Osobný odber</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#jeModelovyUdaj">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="sk">je modelový údaj</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#KategoriaPrislusenstvo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">kategória príslušenstvo</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Kategoria"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#p_midi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#MidiKontroler"/>
+    <rdfs:label xml:lang="sk">Demo MIDI klaviatúra</rdfs:label>
+    <eshop:nazov>Demo MIDI klaviatúra</eshop:nazov>
+    <eshop:cena rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">109</eshop:cena>
+    <eshop:pocetNaSklade rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</eshop:pocetNaSklade>
+    <eshop:maZnacku rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zn_demo"/>
+    <eshop:patriDoKategorie rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#kat_klavesy"/>
+    <eshop:vhodnyPre rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#pokrocily"/>
+    <eshop:popis>Ovládanie hudobného softvéru.</eshop:popis>
+    <eshop:sku>P_MIDI</eshop:sku>
+    <eshop:mena>EUR</eshop:mena>
+    <eshop:jeModelovyUdaj rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</eshop:jeModelovyUdaj>
+    <eshop:pocetKlavesov rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">49</eshop:pocetKlavesov>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#maKonektor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="sk">má konektor</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#TypKonektora"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#p_tuner">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Ladicka"/>
+    <rdfs:label xml:lang="sk">Demo chromatická ladička</rdfs:label>
+    <eshop:nazov>Demo chromatická ladička</eshop:nazov>
+    <eshop:cena rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">15</eshop:cena>
+    <eshop:pocetNaSklade rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</eshop:pocetNaSklade>
+    <eshop:maZnacku rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zn_demo"/>
+    <eshop:patriDoKategorie rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#kat_prisl"/>
+    <eshop:vhodnyPre rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zaciatocnik"/>
+    <eshop:popis>Ladenie nástroja.</eshop:popis>
+    <eshop:sku>P_TUNER</eshop:sku>
+    <eshop:mena>EUR</eshop:mena>
+    <eshop:jeModelovyUdaj rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</eshop:jeModelovyUdaj>
+    <eshop:jeKompatibilnyS rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#p_c40"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#p_cajon">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Cajon"/>
+    <rdfs:label xml:lang="sk">Demo cajon</rdfs:label>
+    <eshop:nazov>Demo cajon</eshop:nazov>
+    <eshop:cena rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">79</eshop:cena>
+    <eshop:pocetNaSklade rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</eshop:pocetNaSklade>
+    <eshop:maZnacku rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zn_demo"/>
+    <eshop:patriDoKategorie rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#kat_bicie"/>
+    <eshop:vhodnyPre rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zaciatocnik"/>
+    <eshop:popis>Akustický perkusný nástroj.</eshop:popis>
+    <eshop:sku>P_CAJON</eshop:sku>
+    <eshop:mena>EUR</eshop:mena>
+    <eshop:jeModelovyUdaj rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</eshop:jeModelovyUdaj>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zadalObjednavku">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="sk">zadal objednávku</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Zakaznik"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Objednavka"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zadalZakaznik"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#p_strat">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Fender_Stratocaster"/>
+    <rdfs:label xml:lang="sk">Fender Stratocaster</rdfs:label>
+    <eshop:nazov>Fender Stratocaster</eshop:nazov>
+    <eshop:cena rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1199</eshop:cena>
+    <eshop:pocetNaSklade rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</eshop:pocetNaSklade>
+    <eshop:maZnacku rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#fender"/>
+    <eshop:patriDoKategorie rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#kat_gitary"/>
+    <eshop:vhodnyPre rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#pokrocily"/>
+    <eshop:popis>Elektrická gitara.</eshop:popis>
+    <eshop:sku>P_STRAT</eshop:sku>
+    <eshop:mena>EUR</eshop:mena>
+    <eshop:jeModelovyUdaj rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</eshop:jeModelovyUdaj>
+    <eshop:krajinaPovodu>USA</eshop:krajinaPovodu>
+    <eshop:pocetStrun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</eshop:pocetStrun>
+    <eshop:vhodnyNaZaner rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#rock"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#karta">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#SposobPlatby"/>
+    <rdfs:label xml:lang="sk">Platobná karta</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#p_fp30">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Roland_FP-30X"/>
+    <rdfs:label xml:lang="sk">Roland FP-30X</rdfs:label>
+    <eshop:nazov>Roland FP-30X</eshop:nazov>
+    <eshop:cena rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">799</eshop:cena>
+    <eshop:pocetNaSklade rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</eshop:pocetNaSklade>
+    <eshop:maZnacku rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#roland"/>
+    <eshop:patriDoKategorie rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#kat_klavesy"/>
+    <eshop:vhodnyPre rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zaciatocnik"/>
+    <eshop:popis>Digitálne piano.</eshop:popis>
+    <eshop:sku>P_FP30</eshop:sku>
+    <eshop:mena>EUR</eshop:mena>
+    <eshop:jeModelovyUdaj rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</eshop:jeModelovyUdaj>
+    <eshop:krajinaPovodu>Malajzia</eshop:krajinaPovodu>
+    <eshop:pocetKlavesov rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">88</eshop:pocetKlavesov>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Flauta">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">flauta</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#DychovyNastroj"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#xlr">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#TypKonektora"/>
+    <rdfs:label xml:lang="sk">XLR</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#patriDoKategorie">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="sk">patrí do kategórie</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Kategoria"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#obsahujeProdukt"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#KategoriaDychove">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">kategória dychové nástroje</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Kategoria"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#platba_001">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Platba"/>
+    <rdfs:label xml:lang="sk">Platba 001</rdfs:label>
+    <eshop:pouzivaSposobPlatby rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#karta"/>
+    <eshop:maStavPlatby rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#uhradena"/>
+    <eshop:sumaPlatby rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">89</eshop:sumaPlatby>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#KategoriaGitary">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">kategória Gitary</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Kategoria"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Material">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">materiál</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#kat_audio">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#KategoriaAudio"/>
+    <rdfs:label xml:lang="sk">Audio</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#BubenickaSuprava">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">bubenícka súprava</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#BicieNastroje"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#objednavka_001">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Objednavka"/>
+    <rdfs:label xml:lang="sk">objednávka 001</rdfs:label>
+    <eshop:zadalZakaznik rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zakaznik_001"/>
+    <eshop:maPolozku rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#polozka_001"/>
+    <eshop:datumObjednavky rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-09-30T10:00:00</eshop:datumObjednavky>
+    <eshop:maPlatbu rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#platba_001"/>
+    <eshop:maDorucenie rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#dorucenie_001"/>
+    <eshop:maStavObjednavky rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#vybavujeSa"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#HudobnyNastroj">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">hudobný nástroj</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#p_acoustic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#AkustickaGitara"/>
+    <rdfs:label xml:lang="sk">Demo akustická gitara</rdfs:label>
+    <eshop:nazov>Demo akustická gitara</eshop:nazov>
+    <eshop:cena rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">159</eshop:cena>
+    <eshop:pocetNaSklade rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</eshop:pocetNaSklade>
+    <eshop:maZnacku rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zn_demo"/>
+    <eshop:patriDoKategorie rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#kat_gitary"/>
+    <eshop:vhodnyPre rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zaciatocnik"/>
+    <eshop:popis>Akustická gitara s oceľovými strunami.</eshop:popis>
+    <eshop:sku>P_ACOUSTIC</eshop:sku>
+    <eshop:mena>EUR</eshop:mena>
+    <eshop:jeModelovyUdaj rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</eshop:jeModelovyUdaj>
+    <eshop:pocetStrun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</eshop:pocetStrun>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#p_bass">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#BasovaGitara"/>
+    <rdfs:label xml:lang="sk">Demo basgitara</rdfs:label>
+    <eshop:nazov>Demo basgitara</eshop:nazov>
+    <eshop:cena rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">249</eshop:cena>
+    <eshop:pocetNaSklade rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</eshop:pocetNaSklade>
+    <eshop:maZnacku rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zn_demo"/>
+    <eshop:patriDoKategorie rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#kat_gitary"/>
+    <eshop:vhodnyPre rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zaciatocnik"/>
+    <eshop:popis>Štvorstrunová basgitara.</eshop:popis>
+    <eshop:sku>P_BASS</eshop:sku>
+    <eshop:mena>EUR</eshop:mena>
+    <eshop:jeModelovyUdaj rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</eshop:jeModelovyUdaj>
+    <eshop:pocetStrun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</eshop:pocetStrun>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0f7b8d935cb54db2ae82af3800661ef7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#vhodnyPre"/>
+    <owl:hasValue rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zaciatocnik"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#DigitalnyKlavir">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">digitálny klavír</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#KlavesovyNastroj"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#StavPlatby">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">stav platby</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#MidiKontroler">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">MIDI kontrolér</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#KlavesovyNastroj"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#p_interface">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#ZvukovaKarta"/>
+    <rdfs:label xml:lang="sk">Demo USB zvuková karta</rdfs:label>
+    <eshop:nazov>Demo USB zvuková karta</eshop:nazov>
+    <eshop:cena rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">129</eshop:cena>
+    <eshop:pocetNaSklade rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</eshop:pocetNaSklade>
+    <eshop:maZnacku rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zn_demo"/>
+    <eshop:patriDoKategorie rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#kat_audio"/>
+    <eshop:vhodnyPre rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#pokrocily"/>
+    <eshop:popis>Prepojenie mikrofónu a počítača.</eshop:popis>
+    <eshop:sku>P_INTERFACE</eshop:sku>
+    <eshop:mena>EUR</eshop:mena>
+    <eshop:jeModelovyUdaj rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</eshop:jeModelovyUdaj>
+    <eshop:maKonektor rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#usb"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Slachadla">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">slúchadlá</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#AudioTechnika"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#kurier">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#SposobDorucenia"/>
+    <rdfs:label xml:lang="sk">Kuriér</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#p_c40">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Yamaha_C40"/>
+    <rdfs:label xml:lang="sk">Yamaha C40</rdfs:label>
+    <eshop:nazov>Yamaha C40</eshop:nazov>
+    <eshop:cena rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">89</eshop:cena>
+    <eshop:pocetNaSklade rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</eshop:pocetNaSklade>
+    <eshop:maZnacku rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#yamaha"/>
+    <eshop:patriDoKategorie rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#kat_gitary"/>
+    <eshop:vhodnyPre rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zaciatocnik"/>
+    <eshop:popis>Klasická gitara s nylonovými strunami.</eshop:popis>
+    <eshop:sku>P_C40</eshop:sku>
+    <eshop:mena>EUR</eshop:mena>
+    <eshop:jeModelovyUdaj rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</eshop:jeModelovyUdaj>
+    <eshop:krajinaPovodu>Indonézia</eshop:krajinaPovodu>
+    <eshop:pocetStrun rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</eshop:pocetStrun>
+    <eshop:vhodnyNaZaner rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#klasika"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#roland">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Roland"/>
+    <rdfs:label xml:lang="sk">Roland</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N831653e7fc4944bdb680232709a68bf6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#maZnacku"/>
+    <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Roland"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na72857a537eb4a6685f0d7c87a21eb24">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#krajinaPovodu"/>
+    <owl:hasValue>USA</owl:hasValue>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#hmotnostKg">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="sk">hmotnosť v kg</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Fender_Stratocaster">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">Fender Stratocaster</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#ElektrickaGitara"/>
+    <rdfs:subClassOf rdf:nodeID="N2bab414b3c7141479aef4f5f015a2aff"/>
+    <rdfs:subClassOf rdf:nodeID="N138e5d1b4cca48719de9f97bf885880f"/>
+    <rdfs:subClassOf rdf:nodeID="Na72857a537eb4a6685f0d7c87a21eb24"/>
+    <rdfs:subClassOf rdf:nodeID="Nd0aeb5e8bd5845e688ceee0697c15d9a"/>
+    <rdfs:subClassOf rdf:nodeID="N95785c4409d743b7826d8d291e2476cb"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#maMaterial">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="sk">má materiál</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Material"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#p_pedal">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Pedal"/>
+    <rdfs:label xml:lang="sk">Demo sustain pedál</rdfs:label>
+    <eshop:nazov>Demo sustain pedál</eshop:nazov>
+    <eshop:cena rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">25</eshop:cena>
+    <eshop:pocetNaSklade rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</eshop:pocetNaSklade>
+    <eshop:maZnacku rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zn_demo"/>
+    <eshop:patriDoKategorie rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#kat_prisl"/>
+    <eshop:vhodnyPre rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zaciatocnik"/>
+    <eshop:popis>Pedál pre kompatibilný digitálny klavír.</eshop:popis>
+    <eshop:sku>P_PEDAL</eshop:sku>
+    <eshop:mena>EUR</eshop:mena>
+    <eshop:jeModelovyUdaj rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</eshop:jeModelovyUdaj>
+    <eshop:jeKompatibilnyS rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#p_fp30"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#mena">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="sk">mena</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Noty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">noty</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+    <rdfs:comment xml:lang="sk">Noty a učebnice.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#maDodavatela">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="sk">má dodávateľa</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Dodavatel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#p_case">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Puzdro"/>
+    <rdfs:label xml:lang="sk">Demo puzdro na klasickú gitaru</rdfs:label>
+    <eshop:nazov>Demo puzdro na klasickú gitaru</eshop:nazov>
+    <eshop:cena rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">29</eshop:cena>
+    <eshop:pocetNaSklade rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</eshop:pocetNaSklade>
+    <eshop:maZnacku rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zn_demo"/>
+    <eshop:patriDoKategorie rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#kat_prisl"/>
+    <eshop:vhodnyPre rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zaciatocnik"/>
+    <eshop:popis>Ochrana pri prenášaní.</eshop:popis>
+    <eshop:sku>P_CASE</eshop:sku>
+    <eshop:mena>EUR</eshop:mena>
+    <eshop:jeModelovyUdaj rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</eshop:jeModelovyUdaj>
+    <eshop:jeKompatibilnyS rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#p_c40"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#HudobnyZaner">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">hudobný žáner</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Husle">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">husle</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#StrunovyNastroj"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#OceloveStruny">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">oceľové struny</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Struny"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#p_flute">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Flauta"/>
+    <rdfs:label xml:lang="sk">Demo priečna flauta</rdfs:label>
+    <eshop:nazov>Demo priečna flauta</eshop:nazov>
+    <eshop:cena rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">199</eshop:cena>
+    <eshop:pocetNaSklade rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</eshop:pocetNaSklade>
+    <eshop:maZnacku rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zn_demo"/>
+    <eshop:patriDoKategorie rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#kat_dych"/>
+    <eshop:vhodnyPre rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zaciatocnik"/>
+    <eshop:popis>Dychový nástroj.</eshop:popis>
+    <eshop:sku>P_FLUTE</eshop:sku>
+    <eshop:mena>EUR</eshop:mena>
+    <eshop:jeModelovyUdaj rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</eshop:jeModelovyUdaj>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc6b8b26736bc4af283f8af3e7f97bd80">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Nf1fad5ba83984ebea240c6ce634ab129"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#ocel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Material"/>
+    <rdfs:label xml:lang="sk">Oceľ</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#p_drums">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#ElektronickeBicie"/>
+    <rdfs:label xml:lang="sk">Demo elektronické bicie</rdfs:label>
+    <eshop:nazov>Demo elektronické bicie</eshop:nazov>
+    <eshop:cena rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">499</eshop:cena>
+    <eshop:pocetNaSklade rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</eshop:pocetNaSklade>
+    <eshop:maZnacku rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zn_demo"/>
+    <eshop:patriDoKategorie rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#kat_bicie"/>
+    <eshop:vhodnyPre rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zaciatocnik"/>
+    <eshop:popis>Elektronická súprava na cvičenie.</eshop:popis>
+    <eshop:sku>P_DRUMS</eshop:sku>
+    <eshop:mena>EUR</eshop:mena>
+    <eshop:jeModelovyUdaj rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</eshop:jeModelovyUdaj>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#CD">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">CD</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#HudobneNosice"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#LacnyProdukt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">lacný produkt</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+    <owl:equivalentClass rdf:nodeID="N6d0b05adb3284dd6ad798da4d88eb568"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Yamaha">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">Yamaha</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Znacka"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#napisalZakaznik">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="sk">napísal zákazník</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Recenzia"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Zakaznik"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">produkt</rdfs:label>
+    <rdfs:comment xml:lang="sk">Všetko, čo e-shop predáva.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label xml:lang="sk">E-shop s hudobninami</rdfs:label>
+    <owl:versionInfo>2.0 – rozšírená školská ontológia</owl:versionInfo>
+    <rdfs:comment xml:lang="sk">Ceny, zásoby, recenzie a kompatibility sú modelové školské údaje, nie aktuálna ponuka predajcu.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#maPolozku">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="sk">má položku</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Objednavka"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#PolozkaObjednavky"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#jePolozkouObjednavky"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N30a0db1db9014dea9bb6203c8dc5042b">
+    <xsd:maxExclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">100</xsd:maxExclusive>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Saxofon">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">saxofón</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#DychovyNastroj"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#kat_prisl">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#KategoriaPrislusenstvo"/>
+    <rdfs:label xml:lang="sk">Príslušenstvo</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#recenzia_001">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Recenzia"/>
+    <rdfs:label xml:lang="sk">Modelová recenzia C40</rdfs:label>
+    <eshop:hodnotenie rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</eshop:hodnotenie>
+    <eshop:textRecenzie>Ilustračná recenzia: vhodná na prvé cvičenia.</eshop:textRecenzie>
+    <eshop:napisalZakaznik rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zakaznik_001"/>
+    <eshop:jeRecenziouProduktu rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#p_c40"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9bf3e33de7754bf6a3667267702e0dc5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#maZnacku"/>
+    <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Yamaha"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#jeZnackouProduktu">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="sk">je značkou produktu</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Znacka"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#maZnacku"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#dorucenie_001">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Dorucenie"/>
+    <rdfs:label xml:lang="sk">Doručenie 001</rdfs:label>
+    <eshop:pouzivaSposobDorucenia rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#osobne"/>
+    <eshop:cenaDorucenia rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</eshop:cenaDorucenia>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#odkazujeNaProdukt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="sk">odkazuje na produkt</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#PolozkaObjednavky"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#p_steel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#OceloveStruny"/>
+    <rdfs:label xml:lang="sk">Demo oceľové struny</rdfs:label>
+    <eshop:nazov>Demo oceľové struny</eshop:nazov>
+    <eshop:cena rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">12</eshop:cena>
+    <eshop:pocetNaSklade rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">18</eshop:pocetNaSklade>
+    <eshop:maZnacku rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zn_demo"/>
+    <eshop:patriDoKategorie rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#kat_prisl"/>
+    <eshop:vhodnyPre rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#pokrocily"/>
+    <eshop:popis>Súprava pre oceľovú akustickú gitaru.</eshop:popis>
+    <eshop:sku>P_STEEL</eshop:sku>
+    <eshop:mena>EUR</eshop:mena>
+    <eshop:jeModelovyUdaj rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</eshop:jeModelovyUdaj>
+    <eshop:maMaterial rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#ocel"/>
+    <eshop:jeKompatibilnyS rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#p_acoustic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#sumaPlatby">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="sk">suma platby</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Platba"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Thomann">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">Thomann</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Dodavatel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N915f5f2abeab4aff9d699496da646899">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#krajinaPovodu"/>
+    <owl:hasValue>Malajzia</owl:hasValue>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#UstnaHarmonika">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">ústna harmonika</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#DychovyNastroj"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#PolozkaObjednavky">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">položka objednávky</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#kat_gitary">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#KategoriaGitary"/>
+    <rdfs:label xml:lang="sk">Gitary</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#sku">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="sk">kód produktu</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#drevo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Material"/>
+    <rdfs:label xml:lang="sk">Drevo</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd0aeb5e8bd5845e688ceee0697c15d9a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#cena"/>
+    <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1199</owl:hasValue>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zadalZakaznik">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label xml:lang="sk">zadal zákazník</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Objednavka"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Zakaznik"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zadalObjednavku"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#obsahujeProdukt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="sk">obsahuje produkt</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Kategoria"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#patriDoKategorie"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#uhradena">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#StavPlatby"/>
+    <rdfs:label xml:lang="sk">Uhradená</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N21133fb69c5b485aa1cced7b978f3a59">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#patriDoKategorie"/>
+    <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#KategoriaGitary"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#SposobPlatby">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">spôsob platby</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#ElektrickaGitara">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">elektrická gitara</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Gitara"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Fender">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">Fender</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Znacka"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#cena">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="sk">cena</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N95785c4409d743b7826d8d291e2476cb">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#pocetStrun"/>
+    <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</owl:hasValue>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#datumObjednavky">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="sk">dátum objednávky</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Objednavka"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#pocetNaSklade">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="sk">počet na sklade</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#p_mic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#DynamickyMikrofon"/>
+    <rdfs:label xml:lang="sk">Demo dynamický mikrofón</rdfs:label>
+    <eshop:nazov>Demo dynamický mikrofón</eshop:nazov>
+    <eshop:cena rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">69</eshop:cena>
+    <eshop:pocetNaSklade rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</eshop:pocetNaSklade>
+    <eshop:maZnacku rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zn_demo"/>
+    <eshop:patriDoKategorie rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#kat_audio"/>
+    <eshop:vhodnyPre rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zaciatocnik"/>
+    <eshop:popis>Mikrofón na spev.</eshop:popis>
+    <eshop:sku>P_MIC</eshop:sku>
+    <eshop:mena>EUR</eshop:mena>
+    <eshop:jeModelovyUdaj rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</eshop:jeModelovyUdaj>
+    <eshop:maKonektor rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#xlr"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#krajinaPovodu">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="sk">krajina pôvodu</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Dorucenie">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">doručenie</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9bca2ac9e5504133b6f806983517d681">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N3cf1a0b936194b0783416e7538a65519"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9ad6f46640c44e90bf2a9e3b1397a6bf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N7bee483ff5a94cd3bdc5d1b6a5345809"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#ZvukovaKarta">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">zvuková karta</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#AudioTechnika"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Struny">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">struny</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Prislusenstvo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#nazov">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="sk">názov</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#textRecenzie">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="sk">text recenzie</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Recenzia"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#cenaDorucenia">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="sk">cena doručenia</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Dorucenie"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#KlasickaGitara">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">klasická gitara</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#AkustickaGitara"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#klasika">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#HudobnyZaner"/>
+    <rdfs:label xml:lang="sk">Klasická hudba</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Kategoria">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">kategória</rdfs:label>
+    <rdfs:comment xml:lang="sk">Kategória produktov v e-shope.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#p_headphones">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Slachadla"/>
+    <rdfs:label xml:lang="sk">Demo štúdiové slúchadlá</rdfs:label>
+    <eshop:nazov>Demo štúdiové slúchadlá</eshop:nazov>
+    <eshop:cena rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">59</eshop:cena>
+    <eshop:pocetNaSklade rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</eshop:pocetNaSklade>
+    <eshop:maZnacku rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zn_demo"/>
+    <eshop:patriDoKategorie rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#kat_audio"/>
+    <eshop:vhodnyPre rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zaciatocnik"/>
+    <eshop:popis>Monitoring pri nahrávaní.</eshop:popis>
+    <eshop:sku>P_HEADPHONES</eshop:sku>
+    <eshop:mena>EUR</eshop:mena>
+    <eshop:jeModelovyUdaj rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</eshop:jeModelovyUdaj>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndbe3c69460ca46de8f9001de9ae50354">
+    <rdf:first rdf:nodeID="N83bd8ec1368c49a4a1a06344b2fe54ad"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#StrunovyNastroj">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">strunový nástroj</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#HudobnyNastroj"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#maDorucenie">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="sk">má doručenie</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Objednavka"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Dorucenie"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbe81490c6bd544caae59b272b74fcf7c">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <owl:withRestrictions rdf:nodeID="Ndbe3c69460ca46de8f9001de9ae50354"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Violoncelo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">violončelo</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#StrunovyNastroj"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd5b2434c22b249db8901e2e5470b965a">
+    <rdf:first rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+    <rdf:rest rdf:nodeID="N88cdd04e4691447082c7c8627f3b1d96"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#maStavPlatby">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="sk">má stav platby</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Platba"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#StavPlatby"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Objednavka">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">objednávka</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#ElektroakustickaGitara">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">elektroakustická gitara</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#AkustickaGitara"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#TechnickyList">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">technický list</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Dokument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Recenzia">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">recenzia</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Zosilnovac">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">zosilňovač</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#AudioTechnika"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N406ac7cfb81b4ec99ceade8c9d0e128b">
+    <rdf:first rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Prislusenstvo"/>
+    <rdf:rest rdf:nodeID="N069b7044d4904e56852b6a71706e940f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#maZnacku">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="sk">má značku</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Znacka"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#jeZnackouProduktu"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#hodnotenie">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="sk">hodnotenie</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Recenzia"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#maPrislusenstvo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="sk">má príslušenstvo</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#HudobnyNastroj"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Prislusenstvo"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#jeKompatibilnyS"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#popisujeProdukt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="sk">popisuje produkt</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Dokument"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#vybavujeSa">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#StavObjednavky"/>
+    <rdfs:label xml:lang="sk">Vybavuje sa</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfd52c9403a024862a6558284f0ea4708">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#patriDoKategorie"/>
+    <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#KategoriaKlavesy"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#email">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="sk">e-mail</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Zakaznik"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#maStavObjednavky">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="sk">má stav objednávky</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Objednavka"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#StavObjednavky"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#nazovDokumentu">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="sk">názov dokumentu</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Dokument"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#DychovyNastroj">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">dychový nástroj</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#HudobnyNastroj"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#jePolozkouObjednavky">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="sk">je položkou objednávky</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#PolozkaObjednavky"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Objednavka"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#maPolozku"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6d0b05adb3284dd6ad798da4d88eb568">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N61e22c40d3cd43bda5368ecefe6f7f53"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#ProduktPreZaciatocnika">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">produkt pre začiatočníka</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+    <owl:equivalentClass rdf:nodeID="N198277b5cc99436e9069b03afea9e4ce"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#popis">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="sk">popis produktu</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#pocetStrun">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="sk">počet strún</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#StrunovyNastroj"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#kat_klavesy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#KategoriaKlavesy"/>
+    <rdfs:label xml:lang="sk">Klávesy</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#kat_dych">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#KategoriaDychove"/>
+    <rdfs:label xml:lang="sk">Dychové nástroje</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Kapodaster">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">kapodaster</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Prislusenstvo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#urlDokumentu">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="sk">URL dokumentu</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Dokument"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#AudioTechnika">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">audiotechnika</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zakaznik_001">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Zakaznik"/>
+    <rdfs:label xml:lang="sk">zákazník 001</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#PremiovyProdukt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">prémiový produkt</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+    <owl:equivalentClass rdf:nodeID="N9ad6f46640c44e90bf2a9e3b1397a6bf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#SkladomProdukt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">produkt skladom</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+    <owl:equivalentClass rdf:nodeID="N9bca2ac9e5504133b6f806983517d681"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#ElektronickeBicie">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">elektronické bicie</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#BicieNastroje"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N227a1d6514e34a70accc6297826320ad">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#krajinaPovodu"/>
+    <owl:hasValue>Indonézia</owl:hasValue>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zn_demo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Znacka"/>
+    <rdfs:label xml:lang="sk">Demo Music</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbe5c848317e847748e5b5dc46d2dced1">
+    <rdf:first rdf:nodeID="Na8934d08e32740338b80ad7b3a39e7dd"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Cinel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">činel</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#BicieNastroje"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Syntezator">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">syntetizátor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#KlavesovyNastroj"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#jeRecenziouProduktu">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="sk">je recenziou produktu</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Recenzia"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#maRecenziu"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Dokument">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">odborný dokument</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#vhodnyPre">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="sk">vhodný pre</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#UrovenHraca"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N396f62235ccc43f993925f66319067fd">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#cena"/>
+    <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">89</owl:hasValue>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N398ca9826911419ba54889876024fba4">
+    <rdf:first rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Noty"/>
+    <rdf:rest rdf:nodeID="Nd377b7fe8875443788dfa4baf9af5d6b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N95884f31579e454e8b91011dace73185">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#cena"/>
+    <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">799</owl:hasValue>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#odoslana">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#StavObjednavky"/>
+    <rdfs:label xml:lang="sk">Odoslaná</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#TypKonektora">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">typ konektora</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N06f77b719f3549dbb0a08e215d272413">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#cena"/>
+    <owl:someValuesFrom rdf:nodeID="N100749efa648493b9ce42e730311c37f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Platba">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">platba</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Yamaha_C40">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">Yamaha C40</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#AkustickaGitara"/>
+    <rdfs:subClassOf rdf:nodeID="N9bf3e33de7754bf6a3667267702e0dc5"/>
+    <rdfs:subClassOf rdf:nodeID="N21133fb69c5b485aa1cced7b978f3a59"/>
+    <rdfs:subClassOf rdf:nodeID="N227a1d6514e34a70accc6297826320ad"/>
+    <rdfs:subClassOf rdf:nodeID="N396f62235ccc43f993925f66319067fd"/>
+    <rdfs:subClassOf rdf:nodeID="N67a3eb007d9b448db1cdecb04e4de808"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#jazz">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#HudobnyZaner"/>
+    <rdfs:label xml:lang="sk">Jazz</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#maDokument">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="sk">má dokument</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Dokument"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#popisujeProdukt"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#mnozstvo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="sk">množstvo</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#PolozkaObjednavky"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3cf1a0b936194b0783416e7538a65519">
+    <rdf:first rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+    <rdf:rest rdf:nodeID="Nbe5c848317e847748e5b5dc46d2dced1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#usb">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#TypKonektora"/>
+    <rdfs:label xml:lang="sk">USB</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N198277b5cc99436e9069b03afea9e4ce">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Nd5b2434c22b249db8901e2e5470b965a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Roland_FP-30X">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">Roland FP-30X</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#DigitalnyKlavir"/>
+    <rdfs:subClassOf rdf:nodeID="N831653e7fc4944bdb680232709a68bf6"/>
+    <rdfs:subClassOf rdf:nodeID="Nfd52c9403a024862a6558284f0ea4708"/>
+    <rdfs:subClassOf rdf:nodeID="N915f5f2abeab4aff9d699496da646899"/>
+    <rdfs:subClassOf rdf:nodeID="N95884f31579e454e8b91011dace73185"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Dodavatel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">dodávateľ</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#kat_bicie">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#KategoriaBicie"/>
+    <rdfs:label xml:lang="sk">Bicie</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#fender">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Fender"/>
+    <rdfs:label xml:lang="sk">Fender</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#nylon">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Material"/>
+    <rdfs:label xml:lang="sk">Nylon</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N138e5d1b4cca48719de9f97bf885880f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#patriDoKategorie"/>
+    <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#KategoriaGitary"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#StavObjednavky">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">stav objednávky</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Mikrofon">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">mikrofón</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#AudioTechnika"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb9ef2b7668be4dd288221d6d27dd3934">
+    <rdf:first rdf:nodeID="Nbe558b23567c44e0b7d80398be2cd968"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#KategoriaKlavesy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">kategória Klávesy</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Kategoria"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N069b7044d4904e56852b6a71706e940f">
+    <rdf:first rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#AudioTechnika"/>
+    <rdf:rest rdf:nodeID="N398ca9826911419ba54889876024fba4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#StudiovyMonitor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">štúdiový monitor</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#AudioTechnika"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#KategoriaBicie">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">kategória Bicie</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Kategoria"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#polozka_001">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#PolozkaObjednavky"/>
+    <rdfs:label xml:lang="sk">položka 001</rdfs:label>
+    <eshop:mnozstvo rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</eshop:mnozstvo>
+    <eshop:odkazujeNaProdukt rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#p_c40"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N67a3eb007d9b448db1cdecb04e4de808">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#pocetStrun"/>
+    <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</owl:hasValue>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#rock">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#HudobnyZaner"/>
+    <rdfs:label xml:lang="sk">Rock</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Cajon">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">cajón</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#BicieNastroje"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#pocetKlavesov">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="sk">počet klávesov</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#KlavesovyNastroj"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Zakaznik">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">zákazník</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N88cdd04e4691447082c7c8627f3b1d96">
+    <rdf:first rdf:nodeID="N0f7b8d935cb54db2ae82af3800661ef7"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#DynamickyMikrofon">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">dynamický mikrofón</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Mikrofon"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9cb6509436be4757b0adab9d38000984">
+    <rdf:first rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Pedal">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">pedál</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Prislusenstvo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#HudobneNosice">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">hudobný nosič</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Klavir">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">klavír</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#KlavesovyNastroj"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Popruh">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">popruh</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Prislusenstvo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#BasovaGitara">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">basová gitara</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Gitara"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Klarinet">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">klarinet</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#DychovyNastroj"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Manual">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">používateľský manuál</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Dokument"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N10ab5e42adb842cbb755a2cbb14716a7">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <owl:withRestrictions rdf:nodeID="Nb9ef2b7668be4dd288221d6d27dd3934"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf1fad5ba83984ebea240c6ce634ab129">
+    <rdf:first rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#HudobnyNastroj"/>
+    <rdf:rest rdf:nodeID="N406ac7cfb81b4ec99ceade8c9d0e128b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zarukaMesiace">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="sk">záruka (mesiace)</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#maPlatbu">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="sk">má platbu</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Objednavka"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Platba"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#jeKompatibilnyS">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="sk">je kompatibilný s</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Prislusenstvo"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#HudobnyNastroj"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#KlavesovyNastroj">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">klávesový nástroj</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#HudobnyNastroj"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7bee483ff5a94cd3bdc5d1b6a5345809">
+    <rdf:first rdf:nodeID="Ne5758f5724a043eb8b41b9efc6345598"/>
+    <rdf:rest rdf:nodeID="N490c02351a6d4559ad596e9ededd8768"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#KondenzatorovyMikrofon">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">kondenzátorový mikrofón</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Mikrofon"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#maRecenziu">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="sk">má recenziu</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Recenzia"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#jeRecenziouProduktu"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Roland">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">Roland</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Znacka"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N61e22c40d3cd43bda5368ecefe6f7f53">
+    <rdf:first rdf:nodeID="N06f77b719f3549dbb0a08e215d272413"/>
+    <rdf:rest rdf:nodeID="N9cb6509436be4757b0adab9d38000984"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na8934d08e32740338b80ad7b3a39e7dd">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#pocetNaSklade"/>
+    <owl:someValuesFrom rdf:nodeID="N10ab5e42adb842cbb755a2cbb14716a7"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Stojan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">stojan</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Prislusenstvo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Mandolina">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">mandolína</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#StrunovyNastroj"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#zaciatocnik">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#UrovenHraca"/>
+    <rdfs:label xml:lang="sk">Začiatočník</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N490c02351a6d4559ad596e9ededd8768">
+    <rdf:first rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Produkt"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#pokrocily">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#UrovenHraca"/>
+    <rdfs:label xml:lang="sk">Pokročilý</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#thomann">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Thomann"/>
+    <rdfs:label xml:lang="sk">Thomann</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Gitara">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">gitara</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#StrunovyNastroj"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#UrovenHraca">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">úroveň hráča</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#yamaha">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Yamaha"/>
+    <rdfs:label xml:lang="sk">Yamaha</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Ukulele">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">ukulele</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#StrunovyNastroj"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2bab414b3c7141479aef4f5f015a2aff">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#maZnacku"/>
+    <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Fender"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd377b7fe8875443788dfa4baf9af5d6b">
+    <rdf:first rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#HudobneNosice"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbe558b23567c44e0b7d80398be2cd968">
+    <xsd:minExclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</xsd:minExclusive>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#SposobDorucenia">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">spôsob doručenia</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Znacka">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">značka</rdfs:label>
+    <rdfs:comment xml:lang="sk">Značka / výrobca.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#dobierka">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#SposobPlatby"/>
+    <rdfs:label xml:lang="sk">Dobierka</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N884f00fac1094f308c33072fd1dc127c">
+    <rdf:first rdf:nodeID="N30a0db1db9014dea9bb6203c8dc5042b"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#NylonoveStruny">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">nylonové struny</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Struny"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#BicieNastroje">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">bicí nástroj</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#HudobnyNastroj"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#GramofonovaPlatna">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">gramofónová platňa</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#HudobneNosice"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N100749efa648493b9ce42e730311c37f">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <owl:withRestrictions rdf:nodeID="N884f00fac1094f308c33072fd1dc127c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Trsatko">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">trsátko</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Prislusenstvo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Ladicka">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">ladička</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Prislusenstvo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#vhodnyNaZaner">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="sk">vhodný na žáner</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#HudobnyNastroj"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#HudobnyZaner"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Puzdro">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">puzdro</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Prislusenstvo"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne5758f5724a043eb8b41b9efc6345598">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#cena"/>
+    <owl:someValuesFrom rdf:nodeID="Nbe81490c6bd544caae59b272b74fcf7c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#AkustickaGitara">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="sk">akustická gitara</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/fecik/ontologies/2026/9/eshop-hudobniny#Gitara"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N83bd8ec1368c49a4a1a06344b2fe54ad">
+    <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1000</xsd:minInclusive>
+  </rdf:Description>
+</rdf:RDF>
