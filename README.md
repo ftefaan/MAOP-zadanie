@@ -30,7 +30,7 @@ Otvoriť http://localhost:8501. Ollama musí bežať na localhost:11434. Over `o
 - Na karte Asistent zvoľ OWL + PDF, Iba OWL, Iba PDF alebo Bez RAG. Porovnanie vykoná až štyri generovania nad tou istou otázkou. Výsledky, časy a získané úryvky sa zobrazia pod odpoveďou.
 - Ontológia zobrazuje štatistiky, katalóg cez SPARQL a okolie vybranej inštancie v grafe. História ukladá samostatné otázky, odpovede a zdroje lokálne do JSON; možno ju exportovať a vymazať.
 
-## Dokumentácia – návrh na obhajobu
+## Dokumentácia
 
 Cieľ: využiť doménovú OWL ontológiu a odborné manuály pri odpovediach na otázky o hudobninách. Hybridná architektúra: lokálny retrieval cez Ollamu a BGE-M3, generovanie cez Gemini API alebo lokálneho poskytovateľa Ollama.
 
@@ -55,11 +55,3 @@ Obmedzenia: PDF sa spracúvajú textovo, bez OCR, obrázkov a zvuku. Nejde o pln
 Porovnaj odpovede štyroch režimov pri rovnakom LLM, zhodnoť vecnú správnosť, zdroje a časy. Skutočné výsledky zaznamenaj až po spustení na vlastnom PC. História umožňuje export experimentov.
 
 Automatické testy backendu: `python -m unittest -v test_core`. Päť testov kontroluje skutočnú ontológiu, SPARQL, izoláciu režimov, retrieval s umelými vektormi, cache a prázdny PDF. Celá aplikácia nebola v tomto prostredí spustená s reálnym Gemini/Ollama, Streamlit nebol dostupný. Testy nenahrádzajú integráciu na počítači používateľa.
-
-## Obhajoba (5–7 min)
-
-1. Ukáž pôvodný problém a rozšírenú ontológiu v Protégé.
-2. Vysvetli RDF trojice, SPARQL, chunky, embeddingy a kosínusovú podobnosť.
-3. Predveď správu PDF a graf inštancie.
-4. Polož rovnakú otázku v štyroch režimoch; porovnaj výsledky.
-5. Ukáž zdroje a negatívny test, vysvetli cloudové generovanie a obmedzenia. RAG nie je trénovanie LLM.
