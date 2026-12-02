@@ -1,1 +1,0 @@
-# MAOP-zadanie
